@@ -1,0 +1,15 @@
+FilePath,FunctionName,Status,Runs,TestMode,Batch
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts,loadConfigurationTargetMap,NoRaceObserved,100,ControlledConcurrency,runtime_batch_v2
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts,loadToolchains,NoRaceObserved,100,ControlledConcurrency,runtime_batch_v2
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-debug/src/processTree.ts,getProcessTree,NoRaceObserved,100,ControlledConcurrency,runtime_batch_v2
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/qjebbs-vscode-plantuml/src/plantuml/intellisense/languageCompletion/index.ts,LanguageCompletionItems,RaceCandidate,1,ControlledConcurrency,runtime_batch_v2
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/shd101wyy-vscode-markdown-preview-enhanced/src/vscode-fs.ts,wrapVSCodeFSAsApi,NoRaceObserved,100,ControlledConcurrency,runtime_batch_v2
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/hexDiffModel.ts,build,NoRaceObserved,100,ControlledConcurrency,runtime_expansion
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Dart-Code-Dart-Code/src/extension/lsp/test_discoverer.ts,performSuiteDiscovery,NoRaceObserved,100,ControlledConcurrency,runtime_expansion
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-livepreview/src/manager.ts,_getServerGroupingFromWorkspace,RaceCandidate,1,ControlledConcurrency,runtime_expansion
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-livepreview/src/manager.ts,_getServerPicks,NoRaceObserved,100,SequentialOnly,runtime_expansion
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/json-schema-cache.ts,putSchema,RaceCandidate,1,ControlledConcurrency,runtime_batch3
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/exponent/exponentHelper.ts,lazilyInitialize,RaceCandidate,1,ControlledConcurrency,runtime_batch3
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/streetsidesoftware-vscode-spell-checker/packages/__utils/src/logFile.ts,close,RaceCandidate,3,ControlledConcurrency,runtime_batch3
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/misogi-vscode-ruby-rubocop/src/taskQueue.ts,kick,NoRaceObserved,100,ControlledConcurrency,runtime_batch3
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/parser.ts,Parser.SetRegex,RaceCandidate,3,ControlledConcurrency,parser_race_pilot

@@ -1,0 +1,909 @@
+{
+  "Repository": "clinyong-vscode-css-modules",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/index.ts",
+      "TestCaseName": "getAllClassNames_1",
+      "FunctionName": "getAllClassNames",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "Error: ENOENT: no such file or directory, stat 'x'",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/index.ts",
+      "TestCaseName": "getAllClassNames_1",
+      "FunctionName": "getAllClassNames",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "Error: ENOENT: no such file or directory, stat 'x'",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "keyword"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/index.ts",
+      "TestCaseName": "getAllClassNames_2",
+      "FunctionName": "getAllClassNames",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "Error: ENOENT: no such file or directory, stat ''",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/index.ts",
+      "TestCaseName": "getAllClassNames_2",
+      "FunctionName": "getAllClassNames",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "Error: ENOENT: no such file or directory, stat ''",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "keyword"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_1",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_1",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_2",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_2",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"{@^\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_3",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_3",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"_de\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_4",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_4",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_5",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_5",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_6",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_6",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"l:3jVM\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_7",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_7",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"E2}N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_8",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_8",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_9",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_9",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_10",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_10",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"aC!AFt[\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_11",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_11",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"gyh\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_12",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_12",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"7~ri\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_13",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_13",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Fkkmru4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_14",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_14",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V&A\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_15",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_15",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"U{\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_16",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_16",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rh+x cb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_17",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_17",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"pLMd5DC'3>\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_18",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_18",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UHpq^LR3sB\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_19",
+      "FunctionName": "findImportModule",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "SyntaxError: Invalid regular expression: /\\s~:]~)W(d\\s+(?:from\\s+|=\\s+require(?:<any>)?\\()[\"'](.+\\.(\\S{1,2}ss|stylus|styl))[\"']\\)?/: Unmatched ')'",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_19",
+      "FunctionName": "findImportModule",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~:]~)W(d\"",
+      "ErrorMessage": "SyntaxError: Invalid regular expression: /\\s~:]~)W(d\\s+(?:from\\s+|=\\s+require(?:<any>)?\\()[\"'](.+\\.(\\S{1,2}ss|stylus|styl))[\"']\\)?/: Unmatched ')'",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_20",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_20",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_21",
+      "FunctionName": "findImportModule",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "SyntaxError: Invalid regular expression: /\\s)W(d\\s+(?:from\\s+|=\\s+require(?:<any>)?\\()[\"'](.+\\.(\\S{1,2}ss|stylus|styl))[\"']\\)?/: Unmatched ')'",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_21",
+      "FunctionName": "findImportModule",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\")W(d\"",
+      "ErrorMessage": "SyntaxError: Invalid regular expression: /\\s)W(d\\s+(?:from\\s+|=\\s+require(?:<any>)?\\()[\"'](.+\\.(\\S{1,2}ss|stylus|styl))[\"']\\)?/: Unmatched ')'",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_22",
+      "FunctionName": "findImportModule",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "SyntaxError: Invalid regular expression: /\\s(d\\s+(?:from\\s+|=\\s+require(?:<any>)?\\()[\"'](.+\\.(\\S{1,2}ss|stylus|styl))[\"']\\)?/: Unterminated group",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_22",
+      "FunctionName": "findImportModule",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"(d\"",
+      "ErrorMessage": "SyntaxError: Invalid regular expression: /\\s(d\\s+(?:from\\s+|=\\s+require(?:<any>)?\\()[\"'](.+\\.(\\S{1,2}ss|stylus|styl))[\"']\\)?/: Unterminated group",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_23",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_23",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"d\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_24",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_24",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" d\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_25",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_25",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$d\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_26",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_26",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"&d\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_27",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_27",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"'d\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_28",
+      "FunctionName": "findImportModule",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "SyntaxError: Invalid regular expression: /\\s(\\s+(?:from\\s+|=\\s+require(?:<any>)?\\()[\"'](.+\\.(\\S{1,2}ss|stylus|styl))[\"']\\)?/: Unterminated group",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_28",
+      "FunctionName": "findImportModule",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"(\"",
+      "ErrorMessage": "SyntaxError: Invalid regular expression: /\\s(\\s+(?:from\\s+|=\\s+require(?:<any>)?\\()[\"'](.+\\.(\\S{1,2}ss|stylus|styl))[\"']\\)?/: Unterminated group",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_29",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_29",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_30",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_30",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_31",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_31",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_32",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_32",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_33",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "TestCaseName": "findImportModule_33",
+      "FunctionName": "findImportModule",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "key"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/CompletionProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/DefinitionProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/constants.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/options.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/path-alias.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/test/constant.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/test/fixtures/sample.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/test/fixtures/sample.tsx",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/test/runTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/test/suite/CompletionProvider.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/test/suite/DefinitionProvider.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/test/suite/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/test/suite/ts-alias.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/test/utils.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/index.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: Promise<string[]>",
+      "Cases": 2
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: string",
+      "Cases": 33
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/ts-alias.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/index.ts",
+      "FunctionName": "getAllClassNames",
+      "seed": 6710,
+      "path": "0:0",
+      "counterexample": "[[\"\",\"\"]]",
+      "numRuns": 1,
+      "numShrinks": 1,
+      "ExpectedValue": "Return type contract: Promise<string[]>"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+      "FunctionName": "findImportModule",
+      "seed": 6710,
+      "path": "18:1:0:5",
+      "counterexample": "[[\"\",\"(\"]]",
+      "numRuns": 19,
+      "numShrinks": 3,
+      "ExpectedValue": "Return type contract: string"
+    }
+  ]
+}

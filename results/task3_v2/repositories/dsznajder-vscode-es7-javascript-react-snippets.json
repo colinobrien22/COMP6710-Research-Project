@@ -1,0 +1,1236 @@
+{
+  "Repository": "dsznajder-vscode-es7-javascript-react-snippets",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_1",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_2",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_3",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_4",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_5",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_6",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_7",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_8",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_9",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_10",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_11",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_12",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_13",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_14",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_15",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_16",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_17",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_18",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_19",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_20",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_21",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_22",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_23",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_24",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_25",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_26",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_27",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_28",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_29",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_30",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_31",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_32",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_33",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_34",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_35",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_36",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_37",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_38",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_39",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_40",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_41",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_42",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_43",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_44",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_45",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_46",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_47",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_48",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_49",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_50",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_51",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_52",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_53",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_54",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_55",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_56",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_57",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_58",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_59",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_60",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_61",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_62",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_63",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_64",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_65",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_66",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_67",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_68",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_69",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_70",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_71",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_72",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_73",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_74",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_75",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_76",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_77",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_78",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_79",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_80",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_81",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_82",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_83",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_84",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_85",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_86",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_87",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_88",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_89",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_90",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_91",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_92",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_93",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_94",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_95",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_96",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_97",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_98",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_99",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "TestCaseName": "replaceSnippetPlaceholders_100",
+      "FunctionName": "replaceSnippetPlaceholders",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "snippetString"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/extensionConfig.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/formatters.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/generateSnippets.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/getPrettierConfig.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/parseSnippetToBody.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/replaceOrRemoveReactImport.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetPlaceholders.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: string",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/helpers/snippetSearch.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/index.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/components.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/console.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/hooks.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/imports.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/others.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/propTypes.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/reactNative.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/redux.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/sharedSnippets.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/tests.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/sourceSnippets/typescript.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dsznajder-vscode-es7-javascript-react-snippets/src/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

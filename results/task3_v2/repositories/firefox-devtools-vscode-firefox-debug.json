@@ -1,0 +1,567 @@
+{
+  "Repository": "firefox-devtools-vscode-firefox-debug",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/addonManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/breakpoint.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/breakpointsManager.ts",
+      "Status": "SetupFailure",
+      "Reason": "convertLogpointMessage: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/consoleAPICall.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/dataBreakpointsManager.ts",
+      "Status": "SetupFailure",
+      "Reason": "encodeDataId: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/descriptor.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/environment.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/eventBreakpointsManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/frame.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/getterValue.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/objectGrip.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/preview.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/registry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/scope.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/skipFilesManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/source.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/sourcesManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/thread.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/variable.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/adapter/variablesProvider.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/configuration.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/debugAdapterBase.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/addons.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/base.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/breakpointList.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/console.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/descriptor.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/device.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/frame.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/interface.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/longString.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/objectGrip.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/preference.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/root.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/source.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/target.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/thread.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/threadConfiguration.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/actorProxy/watcher.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/connection.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/launch.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/sourceMaps/info.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/sourceMaps/manager.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/sourceMaps/source.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/sourceMaps/thread.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefox/transport.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefoxDebugAdapter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefoxDebugSession.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/location.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/util/delayedTask.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/util/forkedLauncher.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/util/fs.ts",
+      "Status": "SetupFailure",
+      "Reason": "normalizePath: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/util/log.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/util/misc.ts",
+      "Status": "SetupFailure",
+      "Reason": "pathsAreEqual: Error: Compiled module not found; accessorExpression: Error: Compiled module not found; findAddonId: Error: Compiled module not found; compareStrings: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/util/net.ts",
+      "Status": "SetupFailure",
+      "Reason": "urlBasename: Error: Compiled module not found; urlDirname: Error: Compiled module not found; getUri: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/util/pathMapper.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/util/pendingRequests.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/common/configuration.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/common/customEvents.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/common/deferredMap.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/common/util.ts",
+      "Status": "SetupFailure",
+      "Reason": "delay: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/addPathMapping.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/debugConfigurationProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/eventBreakpointsProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/loadedScripts/fileNode.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/loadedScripts/nonLeafNode.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/loadedScripts/provider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/loadedScripts/rootNode.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/loadedScripts/sessionNode.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/loadedScripts/treeNode.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/main.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/pathMappingWizard.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/extension/popupAutohideManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/setup.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/sourceMapUtil.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testAccessorProperties.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testConfigurationParser.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testConsole.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testDataBreakpoints.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testDebugAddons.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testDebugWebWorkers.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testEvaluate.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testGulpSourceMaps.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testHitBreakpoints.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testInspectVariables.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testSetBreakpoints.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testSkipFiles.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testSourceActorCollection.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testStepThrough.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testTerminateAndCleanup.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/testWebpackSourceMaps.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/test/util.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/testdata/web/exception-sourcemap.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

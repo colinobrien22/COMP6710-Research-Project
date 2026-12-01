@@ -1,0 +1,5 @@
+FilePath,FunctionName,Status,Runs,Reason
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/json-schema-cache.ts,putSchema,RaceCandidate,1,
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/exponent/exponentHelper.ts,lazilyInitialize,RaceCandidate,1,
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/streetsidesoftware-vscode-spell-checker/packages/__utils/src/logFile.ts,close,RaceCandidate,3,
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/misogi-vscode-ruby-rubocop/src/taskQueue.ts,kick,NoRaceObserved,100,

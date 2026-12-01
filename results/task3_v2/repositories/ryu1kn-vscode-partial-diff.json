@@ -1,0 +1,297 @@
+{
+  "Repository": "ryu1kn-vscode-partial-diff",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/adaptors/command.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/adaptors/text-editor.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/adaptors/window.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/adaptors/workspace.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/bootstrapper-factory.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/bootstrapper.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/command-factory.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/command-wrapper.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/commands/command.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/commands/compare-selection-with-clipboard.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/commands/compare-selection-with-text1.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/commands/compare-visible-editors.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/commands/save-text-1.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/commands/toggle-normalisation-rules.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/const.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/content-provider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/diff-presenter.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/diff-title-builder.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/normalisation-rule-picker.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/normalisation-rule-store.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/selection-info-registry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/telemetry-reporter.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/text-process-rule-applier.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/text-title-builder.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/types/logger.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/types/normalisation-rule.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/types/selection-info.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/types/vscode.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/utils/collections.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/lib/utils/text-resource.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/helpers.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/adaptors/text-editor.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/adaptors/workspace.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/command-wrapper.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/commands/compare-selection-with-clipboard.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/commands/compare-selection-with-text1.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/commands/compare-visible-editors.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/commands/save-text-1.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/commands/toggle-normalisation-rules.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/content-provider.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/diff-presenter.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/diff-title.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/normalisation-rule-picker.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/normalisation-rule-store.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/text-process-rule-applier.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/text-resource-util.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ryu1kn-vscode-partial-diff/src/test/lib/text-title-builder.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

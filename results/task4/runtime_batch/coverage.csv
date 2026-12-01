@@ -1,0 +1,6 @@
+FilePath,FunctionName,Status,Runs,Reason
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts,loadConfigurationTargetMap,SetupFailure,0,list index out of range
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts,loadToolchains,NoRaceObserved,100,
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-debug/src/processTree.ts,getProcessTree,NoRaceObserved,100,
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/qjebbs-vscode-plantuml/src/plantuml/intellisense/languageCompletion/index.ts,LanguageCompletionItems,RaceCandidate,1,
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/shd101wyy-vscode-markdown-preview-enhanced/src/vscode-fs.ts,wrapVSCodeFSAsApi,NoRaceObserved,100,

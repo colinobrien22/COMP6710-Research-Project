@@ -1,0 +1,99 @@
+{
+  "Repository": "amir9480-vscode-laravel-extra-intellisense",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/AssetProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/AuthProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Ambiguous source location; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/BladeProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ConfigProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/EloquentProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Ambiguous source location; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/EnvProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/MiddlewareProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/MixProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/RouteProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/TranslationProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ValidationProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ViewProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ViteProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Lifecycle or constructor requires context; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/helpers.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

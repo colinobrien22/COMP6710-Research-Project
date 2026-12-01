@@ -1,0 +1,8 @@
+CSV rows: 27616
+Failed rows: 1305
+Unique failed case identifiers: 499
+Unique failed files: 70
+Counterexample records: 70
+Failure categories: {'PropertyViolation': 26, 'Timeout': 34, 'StringLengthLimit': 128, 'RegexSizeLimit': 64, 'InputValidationError': 10, 'URIOrResourceError': 66, 'MissingFile': 22, 'UndefinedValueAccess': 891, 'MissingDependency': 6, 'RegexSyntaxError': 16, 'UnclassifiedException': 42}
+Review statuses: {'PreviouslyVerified': 1, 'NeedsReview': 59, 'PrioritySourceReview': 10}
+Categories describe symptoms, not proven root causes. Status values and raw files preserved. PreviouslyVerified refers to prior manual SQLite validation, not a new execution.

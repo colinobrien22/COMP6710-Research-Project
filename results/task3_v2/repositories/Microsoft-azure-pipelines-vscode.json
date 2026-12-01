@@ -1,0 +1,117 @@
+{
+  "Repository": "Microsoft-azure-pipelines-vscode",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/clients/devOps/organizationsClient.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/extensionApis.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/helpers/azureDevOpsHelper.ts",
+      "Status": "SetupFailure",
+      "Reason": "isAzureReposUrl: SyntaxError: Cannot use import statement outside a module",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/helpers/controlProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/helpers/telemetryHelper.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/helpers/telemetryKeys.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/logger.ts",
+      "Status": "SetupFailure",
+      "Reason": "log: SyntaxError: Cannot use import statement outside a module",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/messages.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/schema-association-service-1espt.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/schema-association-service.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/schema-contributor.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/test/helper.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/test/suite/completion.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/test/suite/configuration.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/test/suite/diagnostics.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/src/test/suite/fromserver.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-azure-pipelines-vscode/tools/extract-yaml-testcases/src/main.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

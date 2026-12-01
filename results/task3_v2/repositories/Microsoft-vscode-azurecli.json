@@ -1,0 +1,89 @@
+{
+  "Repository": "Microsoft-vscode-azurecli",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azurecli/src/utils.ts",
+      "TestCaseName": "realpath_1",
+      "FunctionName": "realpath",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "Error: ENOENT: no such file or directory, lstat '/workspace/x'",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "path"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azurecli/src/utils.ts",
+      "TestCaseName": "realpath_2",
+      "FunctionName": "realpath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "path"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azurecli/src/utils.ts",
+      "TestCaseName": "realpath_3",
+      "FunctionName": "realpath",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "Error: ENOENT: no such file or directory, lstat '/workspace/ '",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "path"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azurecli/src/utils.ts",
+      "TestCaseName": "realpath_4",
+      "FunctionName": "realpath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "path"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azurecli/src/azService.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azurecli/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location; Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azurecli/src/parser.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azurecli/src/utils.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: Promise<string>",
+      "Cases": 4
+    }
+  ],
+  "counterexamples": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azurecli/src/utils.ts",
+      "FunctionName": "realpath",
+      "seed": 6710,
+      "path": "0:1",
+      "counterexample": "[[\" \"]]",
+      "numRuns": 1,
+      "numShrinks": 1,
+      "ExpectedValue": "Return type contract: Promise<string>"
+    }
+  ]
+}

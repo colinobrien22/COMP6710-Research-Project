@@ -1,0 +1,57 @@
+[
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-livepreview/src/utils/pathUtil.ts",
+    "FunctionName": "EscapePathParts",
+    "property": "Raw filename percent character must be encoded",
+    "status": "CandidateReproduced",
+    "seed": 6710,
+    "path": "0:0:0",
+    "numRuns": 1,
+    "numShrinks": 2,
+    "executions": 3,
+    "counterexample": "a%.html",
+    "expected": "a%25.html",
+    "observed": {
+      "error": "URIError: URI malformed"
+    },
+    "baseline": {
+      "value": "example.html"
+    }
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+    "FunctionName": "findImportModule",
+    "property": "Valid JavaScript identifier with dollar sign matches literal import",
+    "status": "CandidateReproduced",
+    "seed": 6710,
+    "path": "0:0:0",
+    "numRuns": 1,
+    "numShrinks": 2,
+    "executions": 3,
+    "counterexample": "a$",
+    "expected": "./style.css",
+    "observed": {
+      "value": ""
+    },
+    "baseline": {
+      "value": "./style.css"
+    }
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/njqdev-vscode-python-typehint/src/typeSearch.ts",
+    "FunctionName": "classWithSameName",
+    "property": "Valid Unicode Python class identifier matches its declaration",
+    "status": "Passed",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0,
+    "executions": 100,
+    "counterexample": null,
+    "expected": null,
+    "observed": null,
+    "baseline": {
+      "value": "Example"
+    }
+  }
+]

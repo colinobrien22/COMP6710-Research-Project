@@ -1,0 +1,14 @@
+COMP 6710 - Repository Execution Summary
+=============================================
+Qualifying repositories: 299
+Repositories processed: 299
+Repositories remaining: 0
+
+BuildFailure: 56
+BuildSuccessful: 2
+DeclarativeExtension: 4
+DependencyFailure: 24
+ManualReview: 16
+Runnable: 115
+RuntimeFailure: 47
+Timeout: 35

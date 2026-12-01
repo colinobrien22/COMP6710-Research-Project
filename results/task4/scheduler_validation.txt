@@ -1,0 +1,17 @@
+{
+  "implementation": "unsafe",
+  "failed": true,
+  "numRuns": 1,
+  "seed": 6710,
+  "path": "0",
+  "numShrinks": 0
+}
+{
+  "implementation": "safe",
+  "failed": false,
+  "numRuns": 100,
+  "seed": 6710,
+  "path": null,
+  "numShrinks": 0
+}
+Scheduler controls passed

@@ -1,0 +1,230 @@
+[
+  {
+    "repository": "redhat-developer-vscode-yaml",
+    "relativePath": "src/json-schema-cache.ts",
+    "functionName": "putSchema",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/json-schema-cache.ts",
+    "status": "RaceCandidate",
+    "seed": 6710,
+    "path": "0:0",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "witness": {
+      "actual": {
+        "tags": [
+          "a",
+          null
+        ],
+        "persisted": [
+          "a",
+          null
+        ],
+        "errors": []
+      },
+      "expected": {
+        "tags": [
+          "a",
+          "b"
+        ],
+        "persisted": [
+          "a",
+          "b"
+        ],
+        "errors": []
+      },
+      "valid": false,
+      "baseline": {
+        "actual": {
+          "tags": [
+            "a",
+            "b"
+          ],
+          "persisted": [
+            "a",
+            "b"
+          ],
+          "errors": []
+        },
+        "expected": {
+          "tags": [
+            "a",
+            "b"
+          ],
+          "persisted": [
+            "a",
+            "b"
+          ],
+          "errors": []
+        },
+        "valid": true
+      },
+      "input": 0,
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "ensureDir"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 2,
+          "label": "ensureDir"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 4,
+          "label": "directory snapshot",
+          "outputValue": "[]"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 5,
+          "label": "persist metadata"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 3,
+          "label": "directory snapshot",
+          "outputValue": "[]"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 6,
+          "label": "write /fixture/schemas_cache/c142573054ccb51e727b4fe176c5f08c"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 8,
+          "label": "persist metadata"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 7,
+          "label": "persist metadata"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 9,
+          "label": "write /fixture/schemas_cache/775448a861c6dcca6c061eadeb60a7e2"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 10,
+          "label": "persist metadata"
+        }
+      ]
+    }
+  },
+  {
+    "repository": "microsoft-vscode-react-native",
+    "relativePath": "src/extension/exponent/exponentHelper.ts",
+    "functionName": "lazilyInitialize",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/exponent/exponentHelper.ts",
+    "status": "RaceCandidate",
+    "seed": 6710,
+    "path": "0:0",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "witness": {
+      "actual": [
+        false,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "valid": false,
+      "baseline": {
+        "actual": [
+          true,
+          true
+        ],
+        "expected": [
+          true,
+          true
+        ],
+        "valid": true
+      },
+      "input": 0,
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "preload dependency",
+          "outputValue": "0"
+        }
+      ]
+    }
+  },
+  {
+    "repository": "streetsidesoftware-vscode-spell-checker",
+    "relativePath": "packages/__utils/src/logFile.ts",
+    "functionName": "close",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/streetsidesoftware-vscode-spell-checker/packages/__utils/src/logFile.ts",
+    "status": "RaceCandidate",
+    "seed": 6710,
+    "path": "2:0",
+    "numRuns": 3,
+    "numShrinks": 1,
+    "witness": {
+      "actual": {
+        "written": false,
+        "error": true
+      },
+      "expected": {
+        "written": true,
+        "error": false
+      },
+      "valid": false,
+      "baseline": {
+        "actual": {
+          "written": true,
+          "error": false
+        },
+        "expected": {
+          "written": true,
+          "error": false
+        },
+        "valid": true
+      },
+      "input": 0,
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 2,
+          "label": "close completion"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "write completion"
+        }
+      ]
+    }
+  },
+  {
+    "repository": "misogi-vscode-ruby-rubocop",
+    "relativePath": "src/taskQueue.ts",
+    "functionName": "kick",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/misogi-vscode-ruby-rubocop/src/taskQueue.ts",
+    "status": "NoRaceObserved",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0
+  }
+]

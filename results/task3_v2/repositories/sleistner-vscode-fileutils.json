@@ -1,0 +1,1368 @@
+{
+  "Repository": "sleistner-vscode-fileutils",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_1",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_2",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_3",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_4",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_5",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_6",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_7",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_8",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_9",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_10",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_11",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_12",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_13",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_14",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_15",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_16",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_17",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_18",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_19",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_20",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_21",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_22",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_23",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_24",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_25",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_26",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_27",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_28",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_29",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_30",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_31",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_32",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_33",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_34",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_35",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_36",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_37",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_38",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_39",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_40",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_41",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_42",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_43",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_44",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_45",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_46",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_47",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_48",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_49",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_50",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_51",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_52",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_53",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_54",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_55",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_56",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_57",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_58",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_59",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_60",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_61",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_62",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_63",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_64",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_65",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_66",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_67",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_68",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_69",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_70",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_71",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_72",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_73",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_74",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_75",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_76",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_77",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_78",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_79",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_80",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_81",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_82",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_83",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_84",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_85",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_86",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_87",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_88",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_89",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_90",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_91",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_92",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_93",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_94",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_95",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_96",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_97",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_98",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_99",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "TestCaseName": "getDirectoriesAtSourcePath_100",
+      "FunctionName": "getDirectoriesAtSourcePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "sourcePath"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/main.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/FileItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/command/BaseCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/command/Command.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/command/CopyFileNameCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/command/DuplicateFileCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/command/MoveFileCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/command/NewFileCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/command/NewFolderCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/command/RemoveFileCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/command/RenameFileCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/command/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/BaseFileController.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/CopyFileNameController.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/DuplicateFileController.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/FileController.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/MoveFileController.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/NewFileController.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/RemoveFileController.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/RenameFileController.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/TypeAheadController.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: Promise<string[]>",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/controller/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/lib/Cache.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/lib/TreeWalker.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/src/lib/config.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/command/CopyFileNameCommand.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/command/DuplicateFileCommand.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/command/MoveFileCommand.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/command/NewFileCommand.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/command/RemoveFileCommand.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/command/RenameFileCommand.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/helper/callbacks.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/helper/environment.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/helper/functions.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/helper/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/helper/steps/describe.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/helper/steps/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/helper/steps/it.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/helper/steps/types.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/helper/stubs.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sleistner-vscode-fileutils/test/runTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

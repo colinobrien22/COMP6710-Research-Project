@@ -1,0 +1,33 @@
+{
+  "Repository": "IHunte-Laravel-Blade-Wrapper",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/IHunte-Laravel-Blade-Wrapper/src/test/runTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/IHunte-Laravel-Blade-Wrapper/src/test/suite/extension.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/IHunte-Laravel-Blade-Wrapper/src/test/suite/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/IHunte-Laravel-Blade-Wrapper/src/wrapper.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type; Lifecycle or constructor requires context",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

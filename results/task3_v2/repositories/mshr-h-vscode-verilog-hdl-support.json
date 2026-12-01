@@ -1,0 +1,7 @@
+{
+  "Repository": "mshr-h-vscode-verilog-hdl-support",
+  "Status": "SetupFailure",
+  "Reason": "Command '['npx', '--no-install', 'tsx', 'task3/select_functions.ts']' timed out after 300 seconds",
+  "rows": [],
+  "coverage": []
+}

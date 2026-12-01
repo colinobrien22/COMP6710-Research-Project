@@ -1,0 +1,1212 @@
+{
+  "Repository": "editorconfig-editorconfig-vscode",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_1",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_2",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_3",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_4",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_5",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_6",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_7",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_8",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_9",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_10",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_11",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_12",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_13",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_14",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_15",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_16",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_17",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_18",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_19",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_20",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_21",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_22",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_23",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_24",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_25",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_26",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_27",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_28",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_29",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_30",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_31",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_32",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_33",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_34",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_35",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_36",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_37",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_38",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_39",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_40",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_41",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_42",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_43",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_44",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_45",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_46",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_47",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_48",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_49",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_50",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_51",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_52",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_53",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_54",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_55",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_56",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_57",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_58",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_59",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_60",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_61",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_62",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_63",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_64",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_65",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_66",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_67",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_68",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_69",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_70",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_71",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_72",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_73",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_74",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_75",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_76",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_77",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_78",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_79",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_80",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_81",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_82",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_83",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_84",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_85",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_86",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_87",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_88",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_89",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_90",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_91",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_92",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_93",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_94",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_95",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_96",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_97",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_98",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_99",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "TestCaseName": "trimTrailingWhitespace_100",
+      "FunctionName": "trimTrailingWhitespace",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "input"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/DocumentWatcher.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/EditorConfigCompletionProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/api.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/commands/generateEditorConfig.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/editorConfigMain.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/test/runTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/test/suite/api.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/test/suite/index.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/test/suite/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/test/testUtils.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/test/untitled-suite/index.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/test/untitled-suite/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/InsertFinalNewline.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/PreSaveTransformation.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/SetEndOfLine.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/TrimTrailingWhitespace.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: string",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/editorconfig-editorconfig-vscode/src/transformations/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

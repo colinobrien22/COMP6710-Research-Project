@@ -1,0 +1,9 @@
+Function evaluations: 14
+Unique files evaluated: 12
+Reported runs: 810
+Controlled concurrency runs: 710
+Function statuses: {'NoRaceObserved': 8, 'RaceCandidate': 6}
+File results: {'N': 6, 'Y': 6}
+Files omitted from submission CSV: 0
+Y = observed controlled race candidate; N = no race observed in tested scenarios, not proof of absence.
+Untested files are not classified as N.

@@ -1,0 +1,3448 @@
+{
+  "Repository": "sql-formatter-org-sql-formatter",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_1",
+      "FunctionName": "expandPhrases",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"LHZ)TR=\"]",
+      "ErrorMessage": "Error: Unexpected \")\"",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_2",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_3",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_4",
+      "FunctionName": "expandPhrases",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\")TR=\"]",
+      "ErrorMessage": "Error: Unexpected \")\"",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_5",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_6",
+      "FunctionName": "expandPhrases",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"R=\"]",
+      "ErrorMessage": "Error: Unexpected \"=\"",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_7",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_8",
+      "FunctionName": "expandPhrases",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"=\"]",
+      "ErrorMessage": "Error: Unexpected \"=\"",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_9",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_10",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_11",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\" \"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_12",
+      "FunctionName": "expandPhrases",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"/\"]",
+      "ErrorMessage": "Error: Unexpected \"/\"",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_13",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_14",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_15",
+      "FunctionName": "expandPhrases",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"(\"]",
+      "ErrorMessage": "Error: Unexpected \"(\"",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_16",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_17",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_18",
+      "FunctionName": "expandPhrases",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"$\"]",
+      "ErrorMessage": "Error: Unexpected \"$\"",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_19",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_20",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_21",
+      "FunctionName": "expandPhrases",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\\\"\"]",
+      "ErrorMessage": "Error: Unexpected \"\"\"",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_22",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_23",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_24",
+      "FunctionName": "expandPhrases",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"!\"]",
+      "ErrorMessage": "Error: Unexpected \"!\"",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_25",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_26",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "TestCaseName": "expandPhrases_27",
+      "FunctionName": "expandPhrases",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\" \"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "phrases"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_1",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_2",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_3",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_4",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_5",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_6",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_7",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_8",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_9",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_10",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_11",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_12",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_13",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_14",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_15",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_16",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_17",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_18",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_19",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_20",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_21",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_22",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_23",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_24",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_25",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_26",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_27",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_28",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_29",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_30",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_31",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_32",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_33",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_34",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_35",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_36",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_37",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_38",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_39",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_40",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_41",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_42",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_43",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_44",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_45",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_46",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_47",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_48",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_49",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_50",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_51",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_52",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_53",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_54",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_55",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_56",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_57",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_58",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_59",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_60",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_61",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_62",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_63",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_64",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_65",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_66",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_67",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_68",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_69",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_70",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_71",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_72",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_73",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_74",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_75",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_76",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_77",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_78",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_79",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_80",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_81",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_82",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_83",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_84",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_85",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_86",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_87",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_88",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_89",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_90",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_91",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_92",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_93",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_94",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_95",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_96",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_97",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_98",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_99",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "TestCaseName": "escapeRegExp_100",
+      "FunctionName": "escapeRegExp",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "string"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_1",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"LHZ)TR=\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_2",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"^V-^ZC{@\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_3",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"QsTGA*:_l\",\"\",\"\",\"F*URoE6}$1\",\"1:W<^>y\",\"\",\"x\\\\W&\",\"'~H<aY\",\"6\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_4",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"Ne6\",\"\",\"Uie1l]I\",\"~5S[u03|\",\"n\",\"v6/JMadG\\\\D\",\"1w\\\"q,K\",\"{<G0z\",\"@0n>\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_5",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_6",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_7",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"d[\",\"gO`=oE]2\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_8",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_9",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\",\"\",\"/WDM~\",\"-APn\",\"g3*sd\",\"iCpcL=X6\",\"ZK\",\"zK\",\"ql'^Ql,\",\"p8>?bZ\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_10",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"AB`G6xl\",\"[ahCzO&lA\",\"F>ty[\",\"/+\",\"p=r{&Hv;\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_11",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"l}gyh\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_12",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"9V\",\"Yxu\",\"TD9\",\"}na\",\"7~ri\",\"ref\",\"vm(T`k]c\",\"Un.J\",\"n\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_13",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"UJGg1OQFk\",\"r\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_14",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"'KK\",\"V&A\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_15",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_16",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"J\",\"8+rr\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_17",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"#CdD3pLM\",\"5\",\"C'3\",\"z5F^G:N@\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_18",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_19",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_20",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"*R#I0DmL=\",\"mwh\",\"Uh\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_21",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"m.jUeQH\",\"[\",\"1'Avy!\",\"s<A@N\",\"\",\"nrcT|>r\\\\\",\"G6O;s\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_22",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\",\"qVG{#;Ni\",\"h8JQ.>{K\",\"VIf\",\",,1H\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_23",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"u&.\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_24",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\",\"_v]ZtMV&b\",\"sJ<\",\")c\",\"P@n\",\"*+4xj:|\",\",=RTH\",\"C\",\"K-Q>]|4y\",\"2Kz\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_25",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"GK\",\"p\",\"b@\",\"9w\\\";~G\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_26",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"!3\",\"G$CVv$V\",\"\",\"\\\"EQ:e\\\\*2\",\"call\",\"K1*sU1w*uq\",\"OvQ{YD,p{\",\"e\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_27",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"9d\",\"(C4'.Y\",\"U3N\",\"5BvUSN;\",\"f\\\"_QT\",\"eeA>=\",\"IIDh\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_28",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"pe\",\"&\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_29",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"e@<Iql}'~\",\"bIhj\",\"70?\",\"\",\"WVvCfl\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_30",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\\\\qymdt<F+@\",\"\",\"5r9\",\"\\\\\\\\]\",\"\",\"K\",\"aBES[mYI|<\",\"!bTZK\",\"F,}JSp\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_31",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"<@F\",\"E0x{}qp\",\"$(C_7I_b\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_32",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"y<P&uE\",\"4\",\"M44\\\"bo@O&\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_33",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"=%B\",\"]\",\"\",\"@(\",\"7qMMf-#M\",\"@\",\"YwQS,o.\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_34",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"2\",\"f8%lji^c ~\",\"2!:HJU!nI1\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_35",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"hl:u>|xb\",\"sD{\",\"O\",\"D\",\"c4kti]w%Q\",\"45~<p][*C\",\"fc>Xj!0\",\"AC\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_36",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"W\",\"Sx<,64np:f\",\"6d\",\"$7_\",\"qc9Qi|T:MK\",\"B\",\"` bku&X'\",\"uG|ev\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_37",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"aCc%/w?O\",\"$S<\",\"{pU\",\"X(\",\"Oy'\",\"K'Y+`\\\\p\",\"F0pob@SzD\",\"^+XC^^\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_38",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"ur`e\",\"@@]s\",\"$\",\"0}name\",\"?\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_39",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_40",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"zC-Q}^t\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_41",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"%Rf\",\"k1=.O\",\"ry>dE\\\\\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_42",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"EsT\",\"\\\"23Q\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_43",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"6eFgp\\\"IxF]\",\"z E\",\"\",\">uqe~{\\\\[t\",\"-qL{x&O|D\",\"a\",\"TK?4j\",\"j|pbeKh1_=\",\"$U|ON~t\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_44",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_45",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"z\",\"\",\"v\",\"SbYlmFHf|\",\"$gcr%x9M;\",\"\",\"\",\"dx7\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_46",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"K\\\"\\\\g*F&U\",\"a)I.]%@5~D\",\"7R'n=)e\",\"~\",\"valueOf\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_47",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"x\",\"re\",\"k\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_48",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"(p*{O\",\"F<\",\"dQxo1l\",\"?H\",\"!1j0%\",\"DG?=\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_49",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"twZ]g8.\",\"$f\",\"\\\"$w{59\",\"P\",\"`HDGfMo/op\",\"[i7eC^^\",\"\",\"t;jn]\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_50",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"HDgh.nSpZ\\\\\",\"M\",\"q*-V[-W\",\"vCNX\",\"L\",\"\",\")\",\"%t/\",\"2~-P.DmYx\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_51",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_52",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\\\\4:o4\",\"in\",\"_RXbEp R`\",\"Z*+hBT\",\"\",\"AmS6ETe}k/\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_53",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\",\"Vks\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_54",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_55",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"JWAmB)hm\",\"4t*\\\"<5K\\\\'y\",\"Q\\\"N%j~\",\"_D\",\"\",\"|>2\",\"`F&\\\\(<_FK\",\"v__def\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_56",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_57",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_58",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\".&<\",\"M4Y \",\")wL$TWW(a=\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_59",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\",\"ne{m&7D\\\"\",\"l?\",\"-PmBBsd\",\"  d2A0pbd>\",\"}sc~VQ^Zk\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_60",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_61",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"D\",\"5/'HtH~J\",\"j6h,)k|\",\")\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_62",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\",\"a\",\">A$SA\",\"|e3?^h:z\",\"\",\"m-R@#S\",\"~ 5X\",\"/kNseGQkD-\",\"k-RxX4|/_\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_63",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_64",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"L5u%N\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_65",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"2;RY\",\"f y?x\",\"qdbIa<a\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_66",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"$ET\",\"8M1\",\"[\",\"\",\">\",\">(<'\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_67",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"Og$Bn\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_68",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\".\",\"~|.e\\\"_4*Pp\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_69",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"'/qEJ.\",\"SiEN\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_70",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"*1Pi*Qf.J\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_71",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"V'UZ3\\\">ep:\",\"6V.g+I7\",\"d~E(\",\"Ohk2cZa2x\",\"&\",\"]H&4~`D\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_72",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"%3,\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_73",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"P\\\"\",\"CDF#}nK\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_74",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_75",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"kwx) @h\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_76",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_77",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"|54#?}r \",\"|tk-$8n\",\"wqh!/!k\\\\g:\",\"9zAZRmO|\",\"GHcPe\",\"RS7&N+\",\" -2\",\"p'O1v}.\",\"'Im14\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_78",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_79",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"$N\",\"t2VEL2TGdT\",\"A@hgawQOY\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_80",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"{Lo(Aur=]\",\"(a\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_81",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"V\",\"z{&\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_82",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"_[w48 p\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_83",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"&RT\",\"QX,]&r\",\"m24d|nq\",\"nv:_28c7S\",\"Tw;wKs$\",\"w5`)}\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_84",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"5fq$p5Ctvf\",\"d\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_85",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"9d:Px\",\"%Y^~=<\",\"g'G>fTfc\",\"M :\",\"Q+\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_86",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"wnw&}=,\",\"\",\"v\",\"6\",\".\",\"=J-%\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_87",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"V0\",\"O]Q!#ewwS\",\"f0\",\"ehO2A\",\"g^pW\",\"4&8wi%5 P\",\"QEQ6UHoK\",\"7\\\\7*x)eZ\",\"HgJqe,,\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_88",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"@!u_{f:\",\"^gA)*I\",\"\\\"[~;|S\",\"Y{\",\"NZde0=/\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_89",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\":1:/kT;\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_90",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"Jp?<yu#2\",\"3Yl]!+C AO\",\"2*>)[)\",\"&I\",\" #;6O44\",\"0Hp0\",\"RfEV7i\",\"5S\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_91",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"N%-\",\"[(*?AS\",\"~z3C\",\"Z$H.\",\"ftZ&hS>\",\")\",\"KD#L,vsO\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_92",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"&8xi\",\"28{+**\",\")?+Otxnx\\\"/\",\"/^\",\"aPc\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_93",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"$y~@m'N\",\"\",\"\\\"P\",\"D*t!6&\",\"_}.][:7>\",\"%R>'7Z\",\"\",\"=e(J!R2\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_94",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"1d,^L\",\"95<{hI$&1\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_95",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\",\"xrA-wzH&a\",\"{m/U\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_96",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_97",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"3O-%&Ff\",\"<xZx>\",\"\",\"2irQV*\",\"QF8g\\\\)\",\"D+F_:\",\"vg`3$\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_98",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"M\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_99",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"LN`(h(R\",\"dn\\\\jW`b>j\",\"3x'\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "TestCaseName": "dedupe_100",
+      "FunctionName": "dedupe",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string[]",
+      "ProvidedValue": "[\"\",\"zR\",\"&\",\";[2\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "arr"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/FormatOptions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/allDialects.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/dialect.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: string[]",
+      "Cases": 27
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/formatter/ExpressionFormatter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/formatter/Formatter.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/formatter/Indentation.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/formatter/InlineLayout.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/formatter/Layout.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/formatter/Params.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/formatter/config.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/formatter/tabularStyle.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/bigquery/bigquery.formatter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/bigquery/bigquery.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/bigquery/bigquery.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/db2/db2.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/db2/db2.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/db2/db2.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/db2i/db2i.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/db2i/db2i.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/db2i/db2i.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/hive/hive.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/hive/hive.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/hive/hive.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/mariadb/likeMariaDb.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/mariadb/mariadb.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/mariadb/mariadb.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/mariadb/mariadb.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/mysql/mysql.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/mysql/mysql.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/mysql/mysql.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/n1ql/n1ql.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/n1ql/n1ql.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/n1ql/n1ql.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/plsql/plsql.formatter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/plsql/plsql.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/plsql/plsql.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/postgresql/postgresql.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/postgresql/postgresql.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/postgresql/postgresql.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/redshift/redshift.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/redshift/redshift.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/redshift/redshift.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/singlestoredb/singlestoredb.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/singlestoredb/singlestoredb.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/singlestoredb/singlestoredb.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/snowflake/snowflake.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/snowflake/snowflake.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/snowflake/snowflake.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/spark/spark.formatter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/spark/spark.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/spark/spark.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/sql/sql.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/sql/sql.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/sql/sql.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/sqlite/sqlite.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/sqlite/sqlite.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/sqlite/sqlite.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/tidb/tidb.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/tidb/tidb.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/tidb/tidb.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/transactsql/transactsql.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/transactsql/transactsql.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/transactsql/transactsql.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/trino/trino.formatter.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/trino/trino.functions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/languages/trino/trino.keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/NestedComment.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/Tokenizer.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/TokenizerEngine.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/TokenizerOptions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/disambiguateTokens.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/lineColFromIndex.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexFactory.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/regexUtil.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: string",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/lexer/token.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/parser/LexerAdapter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/parser/ast.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/parser/createParser.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/sqlFormatter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/utils.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: string[]",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/validateConfig.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/behavesLikeDb2Formatter.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/behavesLikeMariaDbFormatter.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/behavesLikeSqlFormatter.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/bigquery.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/db2.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/db2i.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/alterTable.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/arrayAndMapAccessors.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/arrayLiterals.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/between.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/case.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/commentOn.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/comments.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/constraints.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/createTable.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/createView.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/deleteFrom.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/disableComment.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/dropTable.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/identifiers.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/insertInto.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/isDistinctFrom.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/join.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/limiting.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/mergeInto.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/numbers.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/onConflict.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/operators.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/returning.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/schema.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/setOperations.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/strings.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/truncateTable.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/update.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/window.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/windowFunctions.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/features/with.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/hive.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/mariadb.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/mysql.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/n1ql.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/dataTypeCase.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/expressionWidth.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/functionCase.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/identifierCase.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/indentStyle.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/keywordCase.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/linesBetweenQueries.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/logicalOperatorNewline.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/newlineBeforeSemicolon.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/param.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/paramTypes.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/tabWidth.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/options/useTabs.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/plsql.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/postgresql.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/redshift.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/singlestoredb.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/snowflake.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/spark.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/sql.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/sqlFormatter.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/sqlite.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/tidb.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/transactsql.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/trino.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/unit/Layout.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/unit/NestedComment.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/unit/Parser.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/unit/Tokenizer.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/unit/expandPhrases.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/test/unit/tabularStyle.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+      "FunctionName": "expandPhrases",
+      "seed": 6710,
+      "path": "0:2:1:1:3:2:2:2:2",
+      "counterexample": "[[[\"!\"]]]",
+      "numRuns": 1,
+      "numShrinks": 8,
+      "ExpectedValue": "Return type contract: string[]"
+    }
+  ]
+}

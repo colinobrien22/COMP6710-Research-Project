@@ -1,0 +1,147 @@
+{
+  "Repository": "glenn2223-vscode-live-sass-compiler",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/rollup.config.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Enums/OutputLevel.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Enums/SassConfirmationType.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Helpers/Autoprefix.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Helpers/Autoprefix.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Helpers/FileHelper.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Helpers/FileHelper.ts",
+      "Status": "SetupFailure",
+      "Reason": "MakeDirIfNotAvailable: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Helpers/SassHelper.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Helpers/SassHelper.ts",
+      "Status": "SetupFailure",
+      "Reason": "charOfLength: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Helpers/SettingsHelper.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Interfaces/IFormat.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/Interfaces/ISassCompileResult.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/VsCode/ErrorLogger.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/VsCode/LogEvent.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/VsCode/OutputWindow.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/VsCode/StatusbarUi.ts",
+      "Status": "SetupFailure",
+      "Reason": "init: Error: Compiled module not found; working: Error: Compiled module not found; customMessage: Error: Compiled module not found; compilationSuccess: Error: Compiled module not found; compilationError: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/VsCode/WindowPopout.ts",
+      "Status": "SetupFailure",
+      "Reason": "Inform: Error: Compiled module not found; Warn: Error: Compiled module not found; Alert: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/announcement/index.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/appModel.ts",
+      "Status": "SetupFailure",
+      "Reason": "stripLeadingSlash: Error: Compiled module not found; stripAnyLeadingSlashes: Error: Compiled module not found; getSassFiles: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/extension.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/test/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/test/runTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

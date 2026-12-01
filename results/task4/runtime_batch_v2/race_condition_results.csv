@@ -1,0 +1,5 @@
+FilePath,Found,Location,ObservedConsequence
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-debug/src/processTree.ts,N,NA,NA
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts,N,NA,NA
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/qjebbs-vscode-plantuml/src/plantuml/intellisense/languageCompletion/index.ts,Y,17,"Overlapping initialization under controlled responses left dictionary ['word0_0', 'word1_0'] inconsistent with cache ['word1_0']."
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/shd101wyy-vscode-markdown-preview-enhanced/src/vscode-fs.ts,N,NA,NA

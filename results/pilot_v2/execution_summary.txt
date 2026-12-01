@@ -1,0 +1,10 @@
+COMP 6710 - Repository Execution Summary
+=============================================
+Qualifying repositories: 299
+Repositories processed: 5
+Repositories remaining: 294
+
+BuildSuccessful: 1
+DependencyFailure: 1
+ManualReview: 2
+RuntimeFailure: 1

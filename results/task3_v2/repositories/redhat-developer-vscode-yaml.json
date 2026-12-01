@@ -1,0 +1,1400 @@
+{
+  "Repository": "redhat-developer-vscode-yaml",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/extension.ts",
+      "TestCaseName": "logToExtensionOutputChannel_1",
+      "FunctionName": "logToExtensionOutputChannel",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "TypeError: Cannot read properties of undefined (reading 'outputChannel')",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/extension.ts",
+      "TestCaseName": "logToExtensionOutputChannel_2",
+      "FunctionName": "logToExtensionOutputChannel",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "TypeError: Cannot read properties of undefined (reading 'outputChannel')",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/paths.ts",
+      "TestCaseName": "normalizePath_1",
+      "FunctionName": "normalizePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "[\"LHZ)TR=\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "parts"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/paths.ts",
+      "TestCaseName": "normalizePath_2",
+      "FunctionName": "normalizePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "[\"^V-^ZC{@\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "parts"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/paths.ts",
+      "TestCaseName": "normalizePath_3",
+      "FunctionName": "normalizePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "[\"QsTGA*:_l\",\"\",\"\",\"F*URoE6}$1\",\"1:W<^>y\",\"\",\"x\\\\W&\",\"'~H<aY\",\"6\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "parts"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/paths.ts",
+      "TestCaseName": "normalizePath_4",
+      "FunctionName": "normalizePath",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "[\"Ne6\",\"\",\"Uie1l]I\",\"~5S[u03|\",\"n\",\"v6/JMadG\\\\D\",\"1w\\\"q,K\",\"{<G0z\",\"@0n>\",\"\"]",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "parts"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/paths.ts",
+      "TestCaseName": "normalizePath_5",
+      "FunctionName": "normalizePath",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "TypeError: Cannot read properties of undefined (reading 'length')",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "parts"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_1",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_2",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_3",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_4",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_5",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_6",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_7",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_8",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_9",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_10",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_11",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_12",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_13",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_14",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_15",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_16",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_17",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_18",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_19",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_20",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_21",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_22",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_23",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_24",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_25",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_26",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_27",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_28",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_29",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_30",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_31",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_32",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_33",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_34",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_35",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_36",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_37",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_38",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_39",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_40",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_41",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_42",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_43",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_44",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_45",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_46",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_47",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_48",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_49",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_50",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_51",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_52",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_53",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_54",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_55",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_56",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_57",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_58",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_59",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_60",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_61",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_62",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_63",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_64",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_65",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_66",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_67",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_68",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_69",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_70",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_71",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_72",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_73",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_74",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_75",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_76",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_77",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_78",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_79",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_80",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_81",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_82",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_83",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_84",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_85",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_86",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_87",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_88",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_89",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_90",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_91",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_92",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_93",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_94",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_95",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_96",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_97",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_98",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_99",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "TestCaseName": "isNeedToSkip_100",
+      "FunctionName": "isNeedToSkip",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/extension.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: void",
+      "Cases": 2
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/extensionConflicts.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/json-schema-cache.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/json-schema-content-provider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/node/yamlClientMain.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/paths.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: string",
+      "Cases": 5
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/recommendation/handler.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/recommendation/handlerImpl.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/recommendation/index.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/recommendation/openShiftToolkit.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/schema-extension-api.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/schema-status-bar-item.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/telemetry.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: boolean",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/webworker/yamlClientMain.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/completion.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/helper.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/json-schema-cache.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/json-schema-selection.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/json-shema-content-provider.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/schemaModification.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/schemaProvider.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/telemetry.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/testRunner.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/ui-test/allTestsSuite.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/ui-test/autocompletionTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/ui-test/common/YAMLConstants.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/ui-test/contentAssistTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/ui-test/customTagsTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/ui-test/extensionUITest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/ui-test/schemaIsSetTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/test/ui-test/util/utility.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/extension.ts",
+      "FunctionName": "logToExtensionOutputChannel",
+      "seed": 6710,
+      "path": "0:0",
+      "counterexample": "[[\"\"]]",
+      "numRuns": 1,
+      "numShrinks": 1,
+      "ExpectedValue": "Return type contract: void"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/paths.ts",
+      "FunctionName": "normalizePath",
+      "seed": 6710,
+      "path": "4",
+      "counterexample": "[[[]]]",
+      "numRuns": 5,
+      "numShrinks": 0,
+      "ExpectedValue": "Return type contract: string"
+    }
+  ]
+}

@@ -1,0 +1,986 @@
+[
+  {
+    "repository": "Microsoft-vscode-java-debug",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-debug/src/processPicker.ts",
+    "relativePath": "src/processPicker.ts",
+    "functionName": "pickJavaProcess",
+    "line": 49,
+    "async": true,
+    "awaits": 2,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [],
+    "status": "ExportedReview",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 52,
+        "expression": "getProcesses((pid: number, _ppid: number, command: string, args: string, _date: number) => {\r\n            const javaProcess = convertToJavaProcess(pid, command, args);\r\n            if (javaProcess) {\r\n                javaProcesses.push(javaProcess);\r\n            }\r\n        })"
+      },
+      {
+        "line": 77,
+        "expression": "window.showQuickPick(items, {\r\n        placeHolder: \"Pick Java process to attach to\",\r\n    })"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "Microsoft-vscode-makefile-tools",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-makefile-tools/src/configuration.ts",
+    "relativePath": "src/configuration.ts",
+    "functionName": "readMakefileConfigurations",
+    "line": 1410,
+    "async": true,
+    "awaits": 3,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [],
+    "status": "ExportedReview",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 1462,
+        "expression": "workspaceConfiguration.update(\r\n      \"configurations\",\r\n      makefileConfigurations\r\n    )"
+      },
+      {
+        "line": 1470,
+        "expression": "util.getExpandedSetting<MakefileConfiguration[]>(\r\n      \"configurations\"\r\n    )"
+      },
+      {
+        "line": 1506,
+        "expression": "setConfigurationByName(\"Default\")"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "Microsoft-vscode-makefile-tools",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-makefile-tools/src/configuration.ts",
+    "relativePath": "src/configuration.ts",
+    "functionName": "selectTarget",
+    "line": 2432,
+    "async": true,
+    "awaits": 4,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [],
+    "status": "ExportedReview",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 2452,
+        "expression": "make.configure(\r\n        make.TriggeredBy.configureBeforeTargetChange\r\n      )"
+      },
+      {
+        "line": 2482,
+        "expression": "vscode.window.showQuickPick(\r\n    buildTargets\r\n  )"
+      },
+      {
+        "line": 2492,
+        "expression": "setTargetByName(chosen)"
+      },
+      {
+        "line": 2502,
+        "expression": "make.cleanConfigure(\r\n        make.TriggeredBy.configureAfterTargetChange,\r\n        false\r\n      )"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "microsoft-vscode-cmake-tools",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/installs/visualStudio.ts",
+    "relativePath": "src/installs/visualStudio.ts",
+    "functionName": "vsInstallations",
+    "line": 58,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [],
+    "status": "ExportedReview",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 71,
+        "expression": "proc.execute(`${sys32Path}\\\\cmd.exe`, vswhereArgs, null, { silent: true, encoding: 'utf8', shell: true }).result"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "streetsidesoftware-vscode-spell-checker",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/streetsidesoftware-vscode-spell-checker/packages/_server/src/server.mts",
+    "relativePath": "packages/_server/src/server.mts",
+    "functionName": "run",
+    "line": 94,
+    "async": false,
+    "awaits": 27,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [],
+    "status": "ExportedReview",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 227,
+        "expression": "getActiveSettings(doc)"
+      },
+      {
+        "line": 352,
+        "expression": "documentSettings.resetSettings()"
+      },
+      {
+        "line": 376,
+        "expression": "waitFor"
+      },
+      {
+        "line": 386,
+        "expression": "getActiveUriSettings(params.uri)"
+      },
+      {
+        "line": 406,
+        "expression": "getSettingsToUseForDocument(doc)"
+      },
+      {
+        "line": 407,
+        "expression": "getActiveUriSettings(uri)"
+      },
+      {
+        "line": 408,
+        "expression": "documentSettings.findCSpellConfigurationFilesForUri(uri)"
+      },
+      {
+        "line": 409,
+        "expression": "calculateConfigTargets(settingsRaw, workspaceConfig, configFiles)"
+      },
+      {
+        "line": 410,
+        "expression": "calcIncludeExcludeInfo(settingsRaw, params)"
+      },
+      {
+        "line": 438,
+        "expression": "getActiveUriSettings(uri)"
+      },
+      {
+        "line": 439,
+        "expression": "documentSettings.findCSpellConfigurationFilesForUri(uri)"
+      },
+      {
+        "line": 440,
+        "expression": "calculateConfigTargets(settingsRaw, workspaceConfig, configFiles)"
+      },
+      {
+        "line": 452,
+        "expression": "docValidationController.getDocumentValidator(doc)"
+      },
+      {
+        "line": 477,
+        "expression": "documentSettings.calcExcludedBy(uri)"
+      },
+      {
+        "line": 519,
+        "expression": "isUriExcluded(uri)"
+      },
+      {
+        "line": 572,
+        "expression": "calcFileIncludeExclude(uri)"
+      },
+      {
+        "line": 575,
+        "expression": "getExcludedBy(uri)"
+      },
+      {
+        "line": 576,
+        "expression": "documentSettings.matchingFoldersForUri(uriUsed)"
+      },
+      {
+        "line": 598,
+        "expression": "calcFileIncludeExclude(uri)"
+      },
+      {
+        "line": 607,
+        "expression": "getActiveSettings(doc)"
+      },
+      {
+        "line": 612,
+        "expression": "getBaseSettings(doc)"
+      },
+      {
+        "line": 640,
+        "expression": "shouldValidateDocument(doc, settings)"
+      },
+      {
+        "line": 646,
+        "expression": "getSettingsToUseForDocument(doc)"
+      },
+      {
+        "line": 659,
+        "expression": "Validator.validateTextDocument(doc, settings)"
+      },
+      {
+        "line": 671,
+        "expression": "validate()"
+      },
+      {
+        "line": 705,
+        "expression": "connection.workspace.getConfiguration([\n                { section: 'cSpell.logLevel' },\n                { section: 'cSpell.logFile' },\n            ])"
+      },
+      {
+        "line": 738,
+        "expression": "connection.workspace.getWorkspaceFolders()"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "streetsidesoftware-vscode-spell-checker",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/streetsidesoftware-vscode-spell-checker/packages/_serverPatternMatcher/src/server.mts",
+    "relativePath": "packages/_serverPatternMatcher/src/server.mts",
+    "functionName": "run",
+    "line": 12,
+    "async": false,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [],
+    "status": "ExportedReview",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 56,
+        "expression": "patternMatcher.matchPatternsInText(patterns, text, settings)"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "microsoft-vscode-cmake-tools",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/cmakeExecutable.ts",
+    "relativePath": "src/cmakeExecutable.ts",
+    "functionName": "getCMakeExecutableInformation",
+    "line": 27,
+    "async": true,
+    "awaits": 4,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "path",
+        "type": "string"
+      }
+    ],
+    "status": "ExportedReview",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 43,
+        "expression": "setCMakeDebuggerAvailableContext(\n                    cmakeExe.isDebuggerSupported?.valueOf() ?? false\n                )"
+      },
+      {
+        "line": 54,
+        "expression": "proc.execute(path, ['--version'], null, execOpt).result"
+      },
+      {
+        "line": 71,
+        "expression": "proc.execute(path, ['-E', 'capabilities'], null, execOpt).result"
+      },
+      {
+        "line": 76,
+        "expression": "setCMakeDebuggerAvailableContext(\n                    cmake.isDebuggerSupported?.valueOf() ?? false\n                )"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "qjebbs-vscode-plantuml",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/qjebbs-vscode-plantuml/src/plantuml/urlMaker/urlDocument.ts",
+    "relativePath": "src/plantuml/urlMaker/urlDocument.ts",
+    "functionName": "makeDocumentURL",
+    "line": 10,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "all",
+        "type": "boolean"
+      }
+    ],
+    "status": "ExportedReview",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 23,
+        "expression": "vscode.window.showQuickPick(plantumlServer.formats())"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "rust-lang-vscode-rust",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/client.ts",
+    "relativePath": "rust-analyzer/editors/code/src/client.ts",
+    "functionName": "createClient",
+    "line": 24,
+    "async": false,
+    "awaits": 1,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "serverPath",
+        "type": "string"
+      },
+      {
+        "name": "cwd",
+        "type": "string"
+      }
+    ],
+    "status": "ExportedReview",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 48,
+        "expression": "next(document, token)"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "Dart-Code-Dart-Code",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Dart-Code-Dart-Code/src/extension/dart/tooling_daemon.ts",
+    "relativePath": "src/extension/dart/tooling_daemon.ts",
+    "functionName": "register",
+    "line": 170,
+    "async": true,
+    "awaits": 9,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "AccessReview",
+    "functionKind": "MethodDeclaration",
+    "className": "EditorServices",
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [
+      [
+        {
+          "name": "daemon",
+          "type": "DartToolingDaemon"
+        },
+        {
+          "name": "deviceManager",
+          "type": "any"
+        }
+      ]
+    ],
+    "awaitSites": [
+      {
+        "line": 173,
+        "expression": "this.deviceManager?.getSupportedPlatformsForWorkspace()"
+      },
+      {
+        "line": 181,
+        "expression": "this.deviceManager?.getSupportedPlatformsForWorkspace()"
+      },
+      {
+        "line": 200,
+        "expression": "Promise.all([\r\n\t\t\tthis.deviceManager\r\n\t\t\t\t? this.daemon.registerService(Service.Editor, \"getDevices\", undefined, async () => {\r\n\t\t\t\t\tconst supportedTypes = await this.deviceManager?.getSupportedPlatformsForWorkspace();\r\n\t\t\t\t\tconst isSupported = (d: Device) => this.deviceManager?.isSupported(supportedTypes, d) ?? true;\r\n\t\t\t\t\treturn {\r\n\t\t\t\t\t\tdevices: this.deviceManager?.getDevicesSortedByName().map((d) => this.asDtdEditorDevice(d, isSupported(d))) ?? [],\r\n\t\t\t\t\t\tselectedDeviceId: this.deviceManager?.currentDevice?.id,\r\n\t\t\t\t\t\ttype: \"GetDevicesResult\",\r\n\t\t\t\t\t};\r\n\t\t\t\t})\r\n\t\t\t\t: undefined,\r\n\t\t\tthis.daemon.registerService(Service.Editor, \"getDebugSessions\", undefined, () => ({\r\n\t\t\t\tdebugSessions: debugSessions.map((d) => this.asDtdEditorDebugSession(d)),\r\n\t\t\t\ttype: \"GetDebugSessionsResult\",\r\n\t\t\t})),\r\n\t\t\tthis.deviceManager\r\n\t\t\t\t? this.daemon.registerService(Service.Editor, \"selectDevice\", undefined, async (params: SelectDeviceParams) => {\r\n\t\t\t\t\tawait this.deviceManager?.selectDeviceById(params.deviceId);\r\n\t\t\t\t\treturn { type: \"Success\" };\r\n\t\t\t\t})\r\n\t\t\t\t: undefined,\r\n\t\t\tthis.deviceManager\r\n\t\t\t\t? this.daemon.registerService(Service.Editor, \"enablePlatformType\", undefined, async (params: EnablePlatformTypeParams) => {\r\n\t\t\t\t\tawait this.deviceManager?.enablePlatformType(params.platformType);\r\n\t\t\t\t\treturn { type: \"Success\" };\r\n\t\t\t\t})\r\n\t\t\t\t: undefined, ,\r\n\t\t\tthis.daemon.registerService(Service.Editor, \"hotReload\", undefined, async (params: HotReloadParams) => {\r\n\t\t\t\tconst session = debugSessions.find((s) => s.session.id === params.debugSessionId);\r\n\t\t\t\tif (session)\r\n\t\t\t\t\tawait session.session.customRequest(\"hotReload\", { reason: restartReasonManual });\r\n\t\t\t\treturn { type: \"Success\" };\r\n\t\t\t}),\r\n\t\t\tthis.daemon.registerService(Service.Editor, \"hotRestart\", undefined, async (params: HotRestartParams) => {\r\n\t\t\t\tconst session = debugSessions.find((s) => s.session.id === params.debugSessionId);\r\n\t\t\t\tif (session)\r\n\t\t\t\t\tawait session.session.customRequest(\"hotRestart\", { reason: restartReasonManual });\r\n\t\t\t\treturn { type: \"Success\" };\r\n\t\t\t}),\r\n\t\t\tthis.daemon.registerService(\r\n\t\t\t\tService.Editor, \"openDevToolsPage\",\r\n\t\t\t\t{\r\n\t\t\t\t\tsupportsForceExternal: true,\r\n\t\t\t\t},\r\n\t\t\t\tasync (params: OpenDevToolsPageParams) => {\r\n\t\t\t\t\tconst location: DevToolsLocation | undefined = params.forceExternal ? \"external\" : undefined;\r\n\t\t\t\t\tawait commands.executeCommand(\r\n\t\t\t\t\t\t\"dart.openDevTools\",\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tcommandSource: CommandSource.dtdServiceRequest,\r\n\t\t\t\t\t\t\tdebugSessionId: params.debugSessionId,\r\n\t\t\t\t\t\t\tlocation,\r\n\t\t\t\t\t\t\tpageId: params.page,\r\n\t\t\t\t\t\t\tprefersDebugSession: params.prefersDebugSession,\r\n\t\t\t\t\t\t\trequiresDebugSession: params.requiresDebugSession,\r\n\t\t\t\t\t\t});\r\n\t\t\t\t\treturn { type: \"Success\" };\r\n\t\t\t\t},\r\n\t\t\t),\r\n\t\t])"
+      },
+      {
+        "line": 203,
+        "expression": "this.deviceManager?.getSupportedPlatformsForWorkspace()"
+      },
+      {
+        "line": 218,
+        "expression": "this.deviceManager?.selectDeviceById(params.deviceId)"
+      },
+      {
+        "line": 224,
+        "expression": "this.deviceManager?.enablePlatformType(params.platformType)"
+      },
+      {
+        "line": 231,
+        "expression": "session.session.customRequest(\"hotReload\", { reason: restartReasonManual })"
+      },
+      {
+        "line": 237,
+        "expression": "session.session.customRequest(\"hotRestart\", { reason: restartReasonManual })"
+      },
+      {
+        "line": 247,
+        "expression": "commands.executeCommand(\r\n\t\t\t\t\t\t\"dart.openDevTools\",\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tcommandSource: CommandSource.dtdServiceRequest,\r\n\t\t\t\t\t\t\tdebugSessionId: params.debugSessionId,\r\n\t\t\t\t\t\t\tlocation,\r\n\t\t\t\t\t\t\tpageId: params.page,\r\n\t\t\t\t\t\t\tprefersDebugSession: params.prefersDebugSession,\r\n\t\t\t\t\t\t\trequiresDebugSession: params.requiresDebugSession,\r\n\t\t\t\t\t\t})"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "Dart-Code-Dart-Code",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Dart-Code-Dart-Code/src/extension/lsp/test_discoverer.ts",
+    "relativePath": "src/extension/lsp/test_discoverer.ts",
+    "functionName": "performSuiteDiscovery",
+    "line": 46,
+    "async": true,
+    "awaits": 3,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "InstanceReview",
+    "functionKind": "MethodDeclaration",
+    "className": "TestDiscoverer",
+    "classExported": true,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [
+      [
+        {
+          "name": "logger",
+          "type": "Logger"
+        },
+        {
+          "name": "fileTracker",
+          "type": "FileTracker"
+        },
+        {
+          "name": "model",
+          "type": "TestModel"
+        }
+      ]
+    ],
+    "awaitSites": [
+      {
+        "line": 73,
+        "expression": "vs.window.withProgress(\r\n\t\t\t{\r\n\t\t\t\tlocation: vs.ProgressLocation.Window,\r\n\t\t\t\ttitle: \"Discovering Tests\u2026\",\r\n\t\t\t},\r\n\t\t\tasync () => {\r\n\t\t\t\ttry {\r\n\t\t\t\t\tconst projectFoldersAndExclusions = await getAllProjectFoldersAndExclusions(this.logger, getExcludedFolders, { requirePubspec: true, searchDepth: config.projectSearchDepth });\r\n\t\t\t\t\tconst projectFolders = projectFoldersAndExclusions.projectFolders;\r\n\t\t\t\t\tconst excludedFolders = projectFoldersAndExclusions.excludedFolders;\r\n\t\t\t\t\tawait Promise.all(projectFolders.map((folder) => this.discoverTestSuites(folder, excludedFolders)));\r\n\t\t\t\t} catch (e) {\r\n\t\t\t\t\tthis.logger.error(`Failed to discover tests: ${e}`);\r\n\t\t\t\t}\r\n\t\t\t},\r\n\t\t)"
+      },
+      {
+        "line": 80,
+        "expression": "getAllProjectFoldersAndExclusions(this.logger, getExcludedFolders, { requirePubspec: true, searchDepth: config.projectSearchDepth })"
+      },
+      {
+        "line": 83,
+        "expression": "Promise.all(projectFolders.map((folder) => this.discoverTestSuites(folder, excludedFolders)))"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "DonJayamanne-gitHistoryVSCode",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/repository/git.ts",
+    "relativePath": "src/adapter/repository/git.ts",
+    "functionName": "loadDereferenceHashes",
+    "line": 161,
+    "async": true,
+    "awaits": 3,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "InstanceReview",
+    "functionKind": "MethodDeclaration",
+    "className": "Git",
+    "classExported": true,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [
+      [
+        {
+          "name": "repo",
+          "type": "Repository"
+        },
+        {
+          "name": "serviceContainer",
+          "type": "IServiceContainer"
+        },
+        {
+          "name": "gitCmdExecutor",
+          "type": "IGitCommandExecutor"
+        },
+        {
+          "name": "logParser",
+          "type": "ILogParser"
+        },
+        {
+          "name": "gitArgsService",
+          "type": "IGitArgsService"
+        }
+      ]
+    ],
+    "awaitSites": [
+      {
+        "line": 170,
+        "expression": "this.repo.getRefs({})"
+      },
+      {
+        "line": 189,
+        "expression": "Promise.all(\r\n                tagNamesChunks.map(tagNamesChunk => this.exec(...['rev-parse', ...tagNamesChunk])),\r\n            ).then(resultChunks => resultChunks.join(''))"
+      },
+      {
+        "line": 193,
+        "expression": "this.exec(...['rev-parse', ...tagNames])"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "Microsoft-vscode-azureresourcegroups",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/grouping/GroupingItem.ts",
+    "relativePath": "src/tree/azure/grouping/GroupingItem.ts",
+    "functionName": "getChildren",
+    "line": 75,
+    "async": true,
+    "awaits": 3,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "InstanceReview",
+    "functionKind": "MethodDeclaration",
+    "className": "GroupingItem",
+    "classExported": true,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [
+      [
+        {
+          "name": "options",
+          "type": "GroupingItemOptions"
+        },
+        {
+          "name": "factoryOptions",
+          "type": "GroupingItemFactoryOptions"
+        }
+      ]
+    ],
+    "awaitSites": [
+      {
+        "line": 101,
+        "expression": "Promise.all(Array.from(subscriptionGroupingMap.keys()).map(\r\n            async (subscription) => {\r\n                const items: ResourceGroupsItem[] = [];\r\n\r\n                if (!this.options?.hideSeparators && subscriptionGroupingMap.size > 1) {\r\n                    items.push(new GenericItem('', { description: subscription.name }));\r\n                }\r\n\r\n                await Promise.allSettled((subscriptionGroupingMap.get(subscription) ?? []).map(async (resource): Promise<void> => {\r\n                    try {\r\n                        const branchDataProvider = this.branchDataProviderFactory(resource);\r\n                        const resourceItem = await branchDataProvider.getResourceItem(resource);\r\n                        const options: BranchDataItemOptions = {\r\n                            contextValues: ['azureResource'],\r\n                            defaultId: resource.id,\r\n                            defaults: {\r\n                                iconPath: getIconPath(resource.resourceType)\r\n                            },\r\n                            portalUrl: resourceItem.portalUrl ?? createPortalUrl(resource.subscription, resource.id),\r\n                            viewProperties: resourceItem.viewProperties ?? {\r\n                                label: resource.name,\r\n                                data: resource.raw\r\n                            },\r\n                            // prefix child items with the account and tenant id\r\n                            idPrefix: getAccountAndTenantPrefix(resource.subscription),\r\n                        };\r\n\r\n                        items.push(this.resourceItemFactory(resource, resourceItem, branchDataProvider, this, options));\r\n                    } catch (e) {\r\n                        const parsedError = parseError(e);\r\n                        ext.outputChannel.appendLog(localize('errorResolving', 'Error resolving resource item for {0}: {1}', resource.id, parsedError.message));\r\n                        items.push(new InvalidAzureResourceItem(resource, e));\r\n                        throw parsedError;\r\n                    }\r\n                }));\r\n\r\n                return items.sort((a, b) => (a.id.split('/').pop() ?? '').localeCompare((b.id.split('/').pop() ?? '')));\r\n            }))"
+      },
+      {
+        "line": 109,
+        "expression": "Promise.allSettled((subscriptionGroupingMap.get(subscription) ?? []).map(async (resource): Promise<void> => {\r\n                    try {\r\n                        const branchDataProvider = this.branchDataProviderFactory(resource);\r\n                        const resourceItem = await branchDataProvider.getResourceItem(resource);\r\n                        const options: BranchDataItemOptions = {\r\n                            contextValues: ['azureResource'],\r\n                            defaultId: resource.id,\r\n                            defaults: {\r\n                                iconPath: getIconPath(resource.resourceType)\r\n                            },\r\n                            portalUrl: resourceItem.portalUrl ?? createPortalUrl(resource.subscription, resource.id),\r\n                            viewProperties: resourceItem.viewProperties ?? {\r\n                                label: resource.name,\r\n                                data: resource.raw\r\n                            },\r\n                            // prefix child items with the account and tenant id\r\n                            idPrefix: getAccountAndTenantPrefix(resource.subscription),\r\n                        };\r\n\r\n                        items.push(this.resourceItemFactory(resource, resourceItem, branchDataProvider, this, options));\r\n                    } catch (e) {\r\n                        const parsedError = parseError(e);\r\n                        ext.outputChannel.appendLog(localize('errorResolving', 'Error resolving resource item for {0}: {1}', resource.id, parsedError.message));\r\n                        items.push(new InvalidAzureResourceItem(resource, e));\r\n                        throw parsedError;\r\n                    }\r\n                }))"
+      },
+      {
+        "line": 112,
+        "expression": "branchDataProvider.getResourceItem(resource)"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "Microsoft-vscode-chrome-debug-core",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-chrome-debug-core/src/chrome/chromeDebugAdapter.ts",
+    "relativePath": "src/chrome/chromeDebugAdapter.ts",
+    "functionName": "sendInitializedEvent",
+    "line": 588,
+    "async": true,
+    "awaits": 2,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "InstanceReview",
+    "functionKind": "MethodDeclaration",
+    "className": "ChromeDebugAdapter",
+    "classExported": true,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [
+      [
+        {
+          "name": "{ chromeConnection, lineColTransformer, sourceMapTransformer, pathTransformer, targetFilter, breakpoints, scriptContainer }",
+          "type": "IChromeDebugAdapterOpts"
+        },
+        {
+          "name": "session",
+          "type": "ChromeDebugSession"
+        }
+      ]
+    ],
+    "awaitSites": [
+      {
+        "line": 594,
+        "expression": "initialSourceMapsP"
+      },
+      {
+        "line": 598,
+        "expression": "Promise.all(this._earlyScripts.map(script => this.sendLoadedSourceEvent(script)))"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "Njanderson-resmon",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Njanderson-resmon/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "update",
+    "line": 270,
+    "async": true,
+    "awaits": 1,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "AccessReview",
+    "functionKind": "MethodDeclaration",
+    "className": "ResMon",
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [
+      []
+    ],
+    "awaitSites": [
+      {
+        "line": 291,
+        "expression": "Promise.all(pendingUpdates).then(finishedUpdates => {\r\n                // Remove nulls, join with delimiter\r\n                return finishedUpdates.filter(update => update !== null).join(this._delimiter);\r\n            })"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "firefox-devtools-vscode-firefox-debug",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/firefox-devtools-vscode-firefox-debug/src/adapter/firefoxDebugSession.ts",
+    "relativePath": "src/adapter/firefoxDebugSession.ts",
+    "functionName": "disconnectFirefoxAndCleanup",
+    "line": 326,
+    "async": true,
+    "awaits": 7,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "InstanceReview",
+    "functionKind": "MethodDeclaration",
+    "className": "FirefoxDebugSession",
+    "classExported": true,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [
+      [
+        {
+          "name": "config",
+          "type": "ParsedConfiguration"
+        },
+        {
+          "name": "sendEvent",
+          "type": "(ev: DebugProtocol.Event) => void"
+        }
+      ]
+    ],
+    "awaitSites": [
+      {
+        "line": 334,
+        "expression": "this.firefoxDebugConnection.disconnect()"
+      },
+      {
+        "line": 342,
+        "expression": "Promise.race([ this.firefoxClosedPromise, delay(1000) ])"
+      },
+      {
+        "line": 348,
+        "expression": "this.addonsActor.installAddon(terminatorPath)"
+      },
+      {
+        "line": 349,
+        "expression": "Promise.race([ this.firefoxDebugSocketClosedPromise, delay(1000) ])"
+      },
+      {
+        "line": 355,
+        "expression": "this.firefoxDebugConnection.disconnect()"
+      },
+      {
+        "line": 363,
+        "expression": "delay(500)"
+      },
+      {
+        "line": 367,
+        "expression": "Promise.all(this.config.launch.tmpDirs.map(\r\n\t\t\t\t\t(tmpDir) => fs.remove(tmpDir)))"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "glenn2223-vscode-live-sass-compiler",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/glenn2223-vscode-live-sass-compiler/src/appModel.ts",
+    "relativePath": "src/appModel.ts",
+    "functionName": "debugFileList",
+    "line": 1281,
+    "async": true,
+    "awaits": 6,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "InstanceReview",
+    "functionKind": "MethodDeclaration",
+    "className": "AppModel",
+    "classExported": true,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [
+      [
+        {
+          "name": "workplaceState",
+          "type": "vscode.Memento"
+        }
+      ]
+    ],
+    "awaitSites": [
+      {
+        "line": 1311,
+        "expression": "Promise.all(\r\n                    vscode.workspace.workspaceFolders!.map(\r\n                        async (folder, index) => {\r\n                            const folderOutput: string[] = [];\r\n\r\n                            folderOutput.push(\r\n                                \"--------------------\",\r\n                                `Checking workspace folder ${\r\n                                    index + 1\r\n                                } of ${workspaceCount}`,\r\n                                `Path: ${folder.uri.fsPath}`,\r\n                                \"--------------------\"\r\n                            );\r\n\r\n                            const exclusionList =\r\n                                SettingsHelper.getConfigSettings<string[]>(\r\n                                    \"excludeList\",\r\n                                    folder\r\n                                );\r\n\r\n                            folderOutput.push(\r\n                                \"--------------------\",\r\n                                \"Current Include/Exclude Settings\",\r\n                                \"--------------------\",\r\n                                `Include: [ ${\r\n                                    SettingsHelper.getConfigSettings<\r\n                                        string[] | null\r\n                                    >(\"includeItems\", folder)?.join(\", \") ??\r\n                                    \"NULL\"\r\n                                } ]`,\r\n                                `Exclude: [ ${exclusionList.join(\", \")} ]`\r\n                            );\r\n\r\n                            folderOutput.push(\r\n                                \"--------------------\",\r\n                                \"Included SASS Files\",\r\n                                \"--------------------\"\r\n                            );\r\n                            (await this.getSassFiles()).map((file) => {\r\n                                folderOutput.push(file);\r\n                            });\r\n\r\n                            folderOutput.push(\r\n                                \"--------------------\",\r\n                                \"Included Partial SASS Files\",\r\n                                \"--------------------\"\r\n                            );\r\n                            (\r\n                                await this.getSassFiles(\r\n                                    SettingsHelper.getConfigSettings<string[]>(\r\n                                        \"partialsList\",\r\n                                        folder\r\n                                    ),\r\n                                    true\r\n                                )\r\n                            ).map((file) => {\r\n                                folderOutput.push(file);\r\n                            });\r\n\r\n                            folderOutput.push(\r\n                                \"--------------------\",\r\n                                \"Excluded SASS Files\",\r\n                                \"--------------------\"\r\n                            );\r\n                            if (exclusionList.length > 0) {\r\n                                (\r\n                                    await this.getSassFiles(exclusionList, true)\r\n                                ).map((file) => {\r\n                                    folderOutput.push(file);\r\n                                });\r\n                            } else {\r\n                                folderOutput.push(\"NONE\");\r\n                            }\r\n\r\n                            outputInfo.push(...folderOutput);\r\n                        }\r\n                    )\r\n                )"
+      },
+      {
+        "line": 1349,
+        "expression": "this.getSassFiles()"
+      },
+      {
+        "line": 1359,
+        "expression": "this.getSassFiles(\r\n                                    SettingsHelper.getConfigSettings<string[]>(\r\n                                        \"partialsList\",\r\n                                        folder\r\n                                    ),\r\n                                    true\r\n                                )"
+      },
+      {
+        "line": 1377,
+        "expression": "this.getSassFiles(exclusionList, true)"
+      },
+      {
+        "line": 1402,
+        "expression": "this._logger.LogIssueWithAlert(\r\n                    `Unhandled error while checking the active file. Error message: ${err.message}`,\r\n                    {\r\n                        file: sassPath,\r\n                        error: ErrorLogger.PrepErrorForLogging(err),\r\n                    }\r\n                )"
+      },
+      {
+        "line": 1410,
+        "expression": "this._logger.LogIssueWithAlert(\r\n                    \"Unhandled error while compiling the active file. Error message: UNKNOWN (not Error type)\",\r\n                    {\r\n                        files: sassPath,\r\n                        error: JSON.stringify(err),\r\n                    }\r\n                )"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "microsoft-playwright-vscode",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-playwright-vscode/src/reusedBrowser.ts",
+    "relativePath": "src/reusedBrowser.ts",
+    "functionName": "_onRecord",
+    "line": 328,
+    "async": false,
+    "awaits": 1,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "InstanceReview",
+    "functionKind": "MethodDeclaration",
+    "className": "ReusedBrowser",
+    "classExported": true,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [
+      [
+        {
+          "name": "vscode",
+          "type": "vscodeTypes.VSCode"
+        },
+        {
+          "name": "settingsModel",
+          "type": "SettingsModel"
+        },
+        {
+          "name": "envProvider",
+          "type": "() => NodeJS.ProcessEnv"
+        }
+      ]
+    ],
+    "awaitSites": [
+      {
+        "line": 336,
+        "expression": "Promise.race([\r\n        new Promise<void>(f => token.onCancellationRequested(f)),\r\n        new Promise<void>(f => this._cancelRecording = f),\r\n      ])"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "microsoft-vscode-hexeditor",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/hexDiffModel.ts",
+    "relativePath": "shared/hexDiffModel.ts",
+    "functionName": "build",
+    "line": 88,
+    "async": true,
+    "awaits": 1,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "AccessReview",
+    "functionKind": "MethodDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 89,
+        "expression": "Promise.all([\r\n\t\t\t\tthis.original.promise,\r\n\t\t\t\tthis.modified.promise,\r\n\t\t\t])"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  },
+  {
+    "repository": "microsoft-vscode-livepreview",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-livepreview/src/manager.ts",
+    "relativePath": "src/manager.ts",
+    "functionName": "_getServerPicks",
+    "line": 709,
+    "async": true,
+    "awaits": 1,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [],
+    "status": "InstanceReview",
+    "functionKind": "MethodDeclaration",
+    "className": "Manager",
+    "classExported": true,
+    "staticMethod": false,
+    "topLevel": false,
+    "exported": false,
+    "constructors": [
+      [
+        {
+          "name": "_extensionUri",
+          "type": "vscode.Uri"
+        },
+        {
+          "name": "_reporter",
+          "type": "TelemetryReporter"
+        },
+        {
+          "name": "_userDataDir",
+          "type": "string | undefined"
+        }
+      ]
+    ],
+    "awaitSites": [
+      {
+        "line": 712,
+        "expression": "Promise.all(\r\n\t\t\tArray.from(this._serverGroupings.values()).map((grouping) =>\r\n\t\t\t\tthis._getServerPickFromGrouping(grouping)\r\n\t\t\t)\r\n\t\t)"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution"
+  }
+]

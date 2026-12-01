@@ -1,0 +1,12 @@
+FailureCategory,FailedRows
+UndefinedValueAccess,891
+StringLengthLimit,128
+URIOrResourceError,66
+RegexSizeLimit,64
+UnclassifiedException,42
+Timeout,34
+PropertyViolation,26
+MissingFile,22
+RegexSyntaxError,16
+InputValidationError,10
+MissingDependency,6

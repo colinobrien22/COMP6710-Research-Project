@@ -1,0 +1,89 @@
+[
+  {
+    "repository": "microsoft-vscode-hexeditor",
+    "relativePath": "shared/hexDiffModel.ts",
+    "functionName": "build",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/hexDiffModel.ts",
+    "status": "NoRaceObserved",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0
+  },
+  {
+    "repository": "Dart-Code-Dart-Code",
+    "relativePath": "src/extension/lsp/test_discoverer.ts",
+    "functionName": "performSuiteDiscovery",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Dart-Code-Dart-Code/src/extension/lsp/test_discoverer.ts",
+    "status": "NoRaceObserved",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0
+  },
+  {
+    "repository": "microsoft-vscode-livepreview",
+    "relativePath": "src/manager.ts",
+    "functionName": "_getServerGroupingFromWorkspace",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-livepreview/src/manager.ts",
+    "status": "RaceCandidate",
+    "seed": 6710,
+    "path": "0:0",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "witness": {
+      "actual": {
+        "same": false,
+        "created": 2,
+        "size": 1
+      },
+      "expected": {
+        "same": true,
+        "created": 1,
+        "size": 1
+      },
+      "valid": false,
+      "baseline": {
+        "actual": {
+          "same": true,
+          "created": 1,
+          "size": 1
+        },
+        "expected": {
+          "same": true,
+          "created": 1,
+          "size": 1
+        },
+        "valid": true
+      },
+      "input": 0,
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "connection",
+          "outputValue": "{\"workspace\":{\"uri\":fixture0,\"name\":\"fixture\"},\"onConnected\":onConnected(){},\"httpPort\":8000}"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 2,
+          "label": "connection",
+          "outputValue": "{\"workspace\":{\"uri\":fixture0,\"name\":\"fixture\"},\"onConnected\":onConnected(){},\"httpPort\":8000}"
+        }
+      ]
+    }
+  },
+  {
+    "repository": "microsoft-vscode-livepreview",
+    "relativePath": "src/manager.ts",
+    "functionName": "_getServerPicks",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-livepreview/src/manager.ts",
+    "status": "NoRaceObserved",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0
+  }
+]

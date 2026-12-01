@@ -1,0 +1,782 @@
+[
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/configuration.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/extension.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/parser.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/test/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/test/samples/typescript.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/test/samples/typescriptreact.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "aeschli-vscode-css-formatter",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aeschli-vscode-css-formatter/src/extension.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "aeschli-vscode-css-formatter",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aeschli-vscode-css-formatter/src/test/runTest.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "aeschli-vscode-css-formatter",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aeschli-vscode-css-formatter/src/test/suite/extension.test.ts",
+    "candidates": 4
+  },
+  {
+    "repository": "aeschli-vscode-css-formatter",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aeschli-vscode-css-formatter/src/test/suite/index-node.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "aeschli-vscode-css-formatter",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aeschli-vscode-css-formatter/src/test/suite/index-web.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/activatable.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+    "candidates": 4
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/commands.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/common/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/configuration/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/configurationChangeAware.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/constants/constants.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorer/explorerTreeProvider.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorer/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorer/treeItem.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorerCommandsHandler.ts",
+    "candidates": 4
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/extension.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/languageserver/completionProvider.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/languageserver/index.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/languageserver/keywords.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/logging/logger.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/outputChannelCommandsHandler.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/customview.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/api/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/api/vscodeapi.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/App.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/AppHeader.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Button.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Header.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Hideable.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/ArrowLeft.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/ArrowRight.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/ExportCsv.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/ExportHtml.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/ExportJson.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/Eye.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Pager.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Spinner.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Table.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/BtnExportCsv.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/BtnExportHtml.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/BtnExportJson.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/BtnShowHide.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/BtnSql.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/ResultSet.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/ResultSetHeader.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/ResultSetList.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Statement.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/constants.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/index.tsx",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/utils.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/index.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/runQueryCommandsHandler.ts",
+    "candidates": 5
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlDocumentCommandsHandler.ts",
+    "candidates": 4
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/cliDatabase.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/index.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/interfaces/database.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/interfaces/resultSet.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/interfaces/statement.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/queryExecutor.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/queryParser.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/schema.ts",
+    "candidates": 5
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/sqliteCommandValidation.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlworkspace/databaseStatusBarItem.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlworkspace/documentDatabaseBindings.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlworkspace/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/clipboard.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/inputbox.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/quickpick.ts",
+    "candidates": 8
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/windowMessage.ts",
+    "candidates": 3
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/workspace.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/workspaceTrustCommandsHandler.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/__mocks__/vscode.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/extension.test.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/fixtures/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/fixtureHelper.ts",
+    "candidates": 3
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/mockHelper.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/utils.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/vscodeHelper.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "candidates": 12
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "candidates": 11
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRefresh.test.ts",
+    "candidates": 5
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRemove.test.ts",
+    "candidates": 8
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandNewQuery.test.ts",
+    "candidates": 3
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandShowOutputChannel.test.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/matchers/treeToRepresent.ts",
+    "candidates": 3
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/configuration/configuration.skip.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/explorer/explorer.test.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/cliDatabase.skip.ts",
+    "candidates": 6
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/queryParser.test.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/sqliteCommandValidation.test.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlworkspace/databaseStatusBarItem.test.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/utils/utils.test.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/vscodewrapper/quickpick.test.ts",
+    "candidates": 8
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/AssetProvider.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/AuthProvider.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/BladeProvider.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ConfigProvider.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/EloquentProvider.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/EnvProvider.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/MiddlewareProvider.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/MixProvider.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/RouteProvider.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/TranslationProvider.ts",
+    "candidates": 3
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ValidationProvider.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ViewProvider.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ViteProvider.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/extension.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/helpers.ts",
+    "candidates": 6
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/scripts/generate-theme.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/extension.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/helpers/message.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/interface/TokenColor.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/interface/colors.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/interface/configuration.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/interface/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/Theme.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/ayu.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/darkModern.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/gnome.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/justBlack.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/nord.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/ocean.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/oneDarkPro.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/oneDarkProDarker.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/oneDarkProFlat.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/oneDarkProMix.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/oneDarkProNightFlat.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/panda.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/retro.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/shadow.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/solarized.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/solarizedFlat.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/tokyo.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/data/vscode.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/generator.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/themeData.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/utils/colorObjArr.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/utils/index.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/utils/reload-prompt.ts",
+    "candidates": 1
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/utils/updateCSS.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/utils/updateTheme.ts",
+    "candidates": 2
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/webviews/Changelog.ts",
+    "candidates": 0
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/webviews/Webview.ts",
+    "candidates": 1
+  }
+]

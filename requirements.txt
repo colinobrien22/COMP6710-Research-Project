@@ -1,0 +1,6 @@
+# COMP 6710 Software Quality Assurance Research Project
+# Python 3.13.7 used during experiments.
+# No third-party Python packages required.
+# JavaScript dependencies are listed in package.json.
+# Install JavaScript dependencies using npm ci.
+# Docker is required for isolated repository execution.

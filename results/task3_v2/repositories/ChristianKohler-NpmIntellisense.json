@@ -1,0 +1,133 @@
+{
+  "Repository": "ChristianKohler-NpmIntellisense",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/util.ts",
+      "TestCaseName": "readFilesFromDir_1",
+      "FunctionName": "readFilesFromDir",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "dir"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/util.ts",
+      "TestCaseName": "readFilesFromDir_2",
+      "FunctionName": "readFilesFromDir",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string[]>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "dir"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/NpmIntellisense.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/PackageCompletionItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/State.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/command-import.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/config.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/fs-functions.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/provide.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/shouldProvide.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/util.ts",
+      "Status": "Timeout",
+      "Reason": "Return type contract: Promise<string[]>",
+      "Cases": 2
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/test/runTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/test/suite/extension.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/test/suite/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/test/suite/provide.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/test/suite/shouldProvide.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/util.ts",
+      "FunctionName": "readFilesFromDir",
+      "seed": 6710,
+      "path": "0:0",
+      "counterexample": "[[\"\"]]",
+      "numRuns": 1,
+      "numShrinks": 1,
+      "ExpectedValue": "Return type contract: Promise<string[]>"
+    }
+  ]
+}

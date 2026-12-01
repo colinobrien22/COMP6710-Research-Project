@@ -1,0 +1,1296 @@
+{
+  "Repository": "janisdd-vscode-edit-csv",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_1",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_2",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_3",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_4",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_5",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_6",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_7",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_8",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_9",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_10",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_11",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_12",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_13",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_14",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_15",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_16",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_17",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_18",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_19",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_20",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_21",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_22",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_23",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_24",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_25",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_26",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_27",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_28",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_29",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_30",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_31",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_32",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_33",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_34",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_35",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_36",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_37",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_38",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_39",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_40",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_41",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_42",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_43",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_44",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_45",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_46",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_47",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_48",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_49",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_50",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_51",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_52",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_53",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_54",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_55",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_56",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_57",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_58",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_59",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_60",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_61",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_62",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_63",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_64",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_65",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_66",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_67",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_68",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_69",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_70",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_71",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_72",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_73",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_74",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_75",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_76",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_77",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_78",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_79",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_80",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_81",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_82",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_83",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_84",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_85",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_86",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_87",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_88",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_89",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_90",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_91",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_92",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_93",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_94",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_95",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_96",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_97",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_98",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_99",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "TestCaseName": "limitSingleCharacterString_100",
+      "FunctionName": "limitSingleCharacterString",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "value"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/autoFill.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/beforeDomLoaded.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/browser/afterDomLoadedBrowser.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/browser/beforeDomLoadedBrowser.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/browser/browser.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/browser/cookies.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/findWidget.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/io.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/main.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/progressbar.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/altKey.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/dates.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/endsWithFloat.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/endsWithInt.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/floats.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/groups.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/ints.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/justCopy.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/monthNames.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/setup.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/startsWithFloat.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/suite/autoFill/startsWithInt.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/test/vitest.config.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/ui.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/csvEditorHtml/util.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/configurationHelper.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Lifecycle or constructor requires context; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/getHtml.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/instanceManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/test/suite/extension.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/janisdd-vscode-edit-csv/src/util.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: string",
+      "Cases": 100
+    }
+  ],
+  "counterexamples": []
+}

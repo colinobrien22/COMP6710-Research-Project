@@ -1,0 +1,2244 @@
+{
+  "Repository": "DonJayamanne-gitHistoryVSCode",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_1",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_2",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_3",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_4",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_5",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_6",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_7",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_8",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_9",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_10",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_11",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_12",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_13",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_14",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_15",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_16",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_17",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_18",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_19",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_20",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_21",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_22",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_23",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_24",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_25",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_26",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_27",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_28",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_29",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_30",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_31",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_32",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_33",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_34",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_35",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_36",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_37",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_38",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_39",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_40",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_41",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_42",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_43",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_44",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_45",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_46",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_47",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_48",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_49",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_50",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_51",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_52",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_53",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_54",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_55",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_56",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_57",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_58",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_59",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_60",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_61",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_62",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_63",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_64",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_65",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_66",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_67",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_68",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_69",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_70",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_71",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_72",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_73",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_74",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_75",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_76",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_77",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_78",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_79",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_80",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_81",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_82",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_83",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_84",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_85",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_86",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_87",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_88",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_89",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_90",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_91",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_92",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_93",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_94",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_95",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_96",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_97",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_98",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_99",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "TestCaseName": "logInfo_100",
+      "FunctionName": "logInfo",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/.storybook/addons.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/.storybook/config.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/actions/copyText.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/actions/messagebus.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/actions/results.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/Dialog/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/Footer/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/Header/author/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/Header/branch/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/Header/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/BranchGraph/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/BranchGraph/svgGenerator.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/Commit/Author/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/Commit/Avatar/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/Commit/FileEntry/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/Commit/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/LogEntry/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/LogEntryList/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/LogView/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/Refs/Head.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/Refs/Remote.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/Refs/Tag.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/components/LogView/gitmojify.ts",
+      "Status": "SetupFailure",
+      "Reason": "gitmojify: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/constants/actions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/constants/resultActions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/containers/App/index.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/definitions.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/index.tsx",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/middleware/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/middleware/logger.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/reducers/authors.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/reducers/avatars.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/reducers/branches.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/reducers/graph.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/reducers/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/reducers/logEntries.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/reducers/settings.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/reducers/vscode.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/store/index.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/src/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/browser/stories/index.stories.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/avatar/base.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/avatar/github.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/avatar/gravatar.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/avatar/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/exec/gitCommandExec.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/exec/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/exec/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/helpers.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/parsers/actionDetails/parser.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/parsers/fileStat/parser.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/parsers/fileStatStatus/parser.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/parsers/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/parsers/log/parser.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/parsers/serviceRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/parsers/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/repository/constants.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/repository/factory.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/repository/git.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/repository/gitArgsService.ts",
+      "Status": "SetupFailure",
+      "Reason": "getCommitArgs: TypeError: Reflect.hasOwnMetadata is not a function; getCommitParentHashesArgs: TypeError: Reflect.hasOwnMetadata is not a function; getCommitWithNumStatArgs: TypeError: Reflect.hasOwnMetadata is not a function; getCommitNameStatusArgs: TypeError: Reflect.hasOwnMetadata is not a function; getCommitWithNumStatArgsForMerge: TypeError: Reflect.hasOwnMetadata is not a function; getCommitNameStatusArgsForMerge: TypeError: Reflect.hasOwnMetadata is not a function; getObjectHashArgs: TypeError: Reflect.hasOwnMetadata is not a function; getDiffCommitWithNumStatArgs: TypeError: Reflect.hasOwnMetadata is not a function; getDiffCommitNameStatusArgs: TypeError: Reflect.hasOwnMetadata is not a function; getPreviousCommitHashForFileArgs: TypeError: Reflect.hasOwnMetadata is not a function",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/repository/gitRemoteService.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/repository/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/repository/serviceRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/repository/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/serviceRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/adapter/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/applicationShell.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/commandManager.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/disposableRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/documentManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/serviceRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/stateStore.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/types/commandManager.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/types/disposableRegistry.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/types/documentManager.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/types/stateStore.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/types/workspace.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/application/workspace.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandFactories/commitFactory.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandFactories/fileCommitFactory.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandFactories/serviceRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandFactories/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/commit/commitViewExplorer.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/commit/compare.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/commit/compareViewExplorer.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/commit/gitCheckout.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/commit/gitCherryPick.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/commit/gitCommit.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/commit/gitCommitDetails.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/commit/gitMerge.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/commit/gitRebase.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/commit/revert.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/file/file.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/file/mimeTypes.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/fileCommit/fileCompare.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/fileCommit/fileHistory.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/gitHistory.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/handlerManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/ref/gitRef.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/registration.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/serviceRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commandHandlers/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/baseCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/baseCommitCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/baseFileCommitCommand.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/checkout.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/cherryPick.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/compare.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/createBranch.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/createTag.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/hideCommitViewExplorer.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/merge.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/rebase.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/revert.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/selectForComparion.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/commit/viewDetails.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/fileCommit/compareFile.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/fileCommit/compareFileAcrossCommits.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/fileCommit/compareFileWithPrevious.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/fileCommit/compareFileWithWorkspace.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/fileCommit/fileHistory.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/fileCommit/selectFileForComparison.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/fileCommit/viewFile.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/commands/fileCommit/viewPreviousFile.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/common/cache.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/common/constants.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/common/enumHelper.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/common/helpers.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/common/log.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/common/stopWatch.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/common/telemetry.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/common/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/common/uiLogger.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/common/uiService.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/constants.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/formatters/commitFormatter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/formatters/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/ioc/container.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/ioc/index.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/ioc/serviceManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/ioc/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/logger.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: void",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/nodes/factory.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/nodes/nodeBuilder.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/nodes/nodeIcons.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/nodes/serviceRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/nodes/treeNodes.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/nodes/types.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/platform/fileSystem.ts",
+      "Status": "SetupFailure",
+      "Reason": "createDirectoryAsync: TypeError: Reflect.hasOwnMetadata is not a function; getSubDirectoriesAsync: TypeError: Reflect.hasOwnMetadata is not a function",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/platform/platformService.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/platform/serviceRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/platform/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/server/apiController.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/server/htmlViewer.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/viewers/commitViewer.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/viewers/commitViewerFactory.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/viewers/serviceRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/src/viewers/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/common.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/extension/__mocks__/vscode.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/extension/branches.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/extension/repoSetup.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/extension/setup.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/extension/testRunner.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/mocks.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/arrays.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/charCode.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/extHostedTypes.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/htmlContent.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/position.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/range.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/selection.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/strings.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/telemetryReporter.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/uri.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vsc/uuid.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vscode-mock.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/__mocks__/vscode.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/adapter/parsers/actionDetails/parser.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/adapter/parsers/actionedDetailsParser.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/adapter/parsers/fileStat/parser.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/non-extension/adapter/parsers/fileStatus/parser.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/runTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/DonJayamanne-gitHistoryVSCode/test/setup.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

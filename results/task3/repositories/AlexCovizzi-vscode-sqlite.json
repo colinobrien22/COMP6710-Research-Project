@@ -1,0 +1,3895 @@
+{
+  "Repository": "AlexCovizzi-vscode-sqlite",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_1",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_2",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_3",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_4",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_5",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_6",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_7",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_8",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_9",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_10",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_11",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_12",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_13",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_14",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_15",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_16",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_17",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_18",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_19",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_20",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_21",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_22",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_23",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_24",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_25",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_26",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_27",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_28",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_29",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_30",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_31",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_32",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_33",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_34",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_35",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_36",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_37",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_38",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_39",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_40",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_41",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_42",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_43",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_44",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_45",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_46",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_47",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_48",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_49",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_50",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_51",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_52",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_53",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_54",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_55",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_56",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_57",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_58",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_59",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_60",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_61",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_62",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_63",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_64",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_65",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_66",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_67",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_68",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_69",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_70",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_71",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_72",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_73",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_74",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_75",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_76",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_77",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_78",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_79",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_80",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_81",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_82",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_83",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_84",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_85",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_86",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_87",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_88",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_89",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_90",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_91",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_92",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_93",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_94",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_95",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_96",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_97",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_98",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_99",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "TestCaseName": "copyToClipboard_100",
+      "FunctionName": "copyToClipboard",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "text"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/sqliteCommandValidation.ts",
+      "TestCaseName": "validateSqliteCommand_1",
+      "FunctionName": "validateSqliteCommand",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "Error: Unable to find a valid SQLite command. Fallback binary is not valid.",
+      "FailureCategory": "ExecutionException",
+      "InputParamater": "sqliteCommand"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/sqliteCommandValidation.ts",
+      "TestCaseName": "validateSqliteCommand_1",
+      "FunctionName": "validateSqliteCommand",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "Error: Unable to find a valid SQLite command. Fallback binary is not valid.",
+      "FailureCategory": "ExecutionException",
+      "InputParamater": "extensionPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_1",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_2",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_3",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_4",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_5",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_6",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_7",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_8",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_9",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_10",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_11",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_12",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_13",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_14",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_15",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_16",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_17",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_18",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_19",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_20",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_21",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_22",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_23",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_24",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_25",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_26",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_27",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_28",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_29",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_30",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_31",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_32",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_33",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_34",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_35",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_36",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_37",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_38",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_39",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_40",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_41",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_42",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_43",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_44",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_45",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_46",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_47",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_48",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_49",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_50",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_51",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_52",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_53",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_54",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_55",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_56",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_57",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_58",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_59",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_60",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_61",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_62",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_63",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_64",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_65",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_66",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_67",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_68",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_69",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_70",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_71",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_72",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_73",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_74",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_75",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_76",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_77",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_78",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_79",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_80",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_81",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_82",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_83",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_84",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_85",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_86",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_87",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_88",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_89",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_90",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_91",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_92",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_93",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_94",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_95",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_96",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_97",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_98",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_99",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "TestCaseName": "isDirectorySync_100",
+      "FunctionName": "isDirectorySync",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: boolean",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "filePath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_1",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_2",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_3",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_4",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_5",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_6",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_7",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_8",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_9",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_10",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_11",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_12",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_13",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_14",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_15",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_16",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_17",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_18",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_19",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_20",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_21",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_22",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_23",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_24",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_25",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_26",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_27",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_28",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_29",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_30",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_31",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_32",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_33",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_34",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_35",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_36",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_37",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_38",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_39",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_40",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_41",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_42",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_43",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_44",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_45",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_46",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_47",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_48",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_49",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_50",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_51",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_52",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_53",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_54",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_55",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_56",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_57",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_58",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_59",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_60",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_61",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_62",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_63",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_64",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_65",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_66",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_67",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_68",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_69",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_70",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_71",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_72",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_73",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_74",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_75",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_76",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_77",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_78",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_79",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_80",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_81",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_82",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_83",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_84",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_85",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_86",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_87",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_88",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_89",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_90",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_91",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_92",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_93",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_94",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_95",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_96",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_97",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_98",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_99",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "TestCaseName": "sanitizeStringForHtml_100",
+      "FunctionName": "sanitizeStringForHtml",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/activatable.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: Promise<void>",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/commands.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/common/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/configuration/index.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/configurationChangeAware.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/constants/constants.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorer/explorerTreeProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorer/index.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorer/treeItem.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorerCommandsHandler.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/languageserver/completionProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/languageserver/index.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/languageserver/keywords.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/logging/logger.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/outputChannelCommandsHandler.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/customview.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/api/index.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/api/vscodeapi.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/App.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/AppHeader.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Button.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Header.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Hideable.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/ArrowLeft.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/ArrowRight.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/ExportCsv.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/ExportHtml.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/ExportJson.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/Eye.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Icons/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Pager.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Spinner.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/Table.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Base/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/BtnExportCsv.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/BtnExportHtml.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/BtnExportJson.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/BtnShowHide.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/BtnSql.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/ResultSet.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/ResultSetHeader.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/ResultSetList.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/components/Statement.tsx",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/constants.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/index.tsx",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/utils.ts",
+      "Status": "SetupFailure",
+      "Reason": "Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/index.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/runQueryCommandsHandler.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlDocumentCommandsHandler.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/cliDatabase.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/index.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/interfaces/database.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/interfaces/resultSet.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/interfaces/statement.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/queryExecutor.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/queryParser.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/schema.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/sqliteCommandValidation.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: string",
+      "Cases": 1
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlworkspace/databaseStatusBarItem.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlworkspace/documentDatabaseBindings.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlworkspace/index.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/clipboard.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/files.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: boolean",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/utils.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: string",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/inputbox.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/quickpick.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/windowMessage.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/workspace.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/workspaceTrustCommandsHandler.ts",
+      "Status": "Unsupported",
+      "Reason": "No callable candidate with supported inputs and return oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/__mocks__/vscode.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/extension.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/fixtures/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/fixtureHelper.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/mockHelper.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/utils.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/vscodeHelper.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRefresh.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRemove.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandNewQuery.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandShowOutputChannel.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/matchers/treeToRepresent.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/configuration/configuration.skip.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/explorer/explorer.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/cliDatabase.skip.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/queryParser.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/sqliteCommandValidation.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlworkspace/databaseStatusBarItem.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/utils/utils.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/vscodewrapper/quickpick.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ]
+}

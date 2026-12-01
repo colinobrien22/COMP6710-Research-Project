@@ -1,0 +1,2858 @@
+[
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/configuration.ts",
+    "relativePath": "src/configuration.ts",
+    "functionName": "GetCommentConfiguration",
+    "line": 44,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "languageCode",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/parser.ts",
+    "relativePath": "src/parser.ts",
+    "functionName": "SetRegex",
+    "line": 47,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "languageCode",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/parser.ts",
+    "relativePath": "src/parser.ts",
+    "functionName": "setDelimiter",
+    "line": 233,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "languageCode",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 16,
+    "async": false,
+    "awaits": 18,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 59,
+    "async": true,
+    "awaits": 4,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/matchers/treeToRepresent.ts",
+    "relativePath": "tests/matchers/treeToRepresent.ts",
+    "functionName": "toRepresent",
+    "line": 16,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "treeDataProvider",
+        "type": "TreeDataProvider<any>"
+      },
+      {
+        "name": "databases",
+        "type": "Fixture.Database[]"
+      }
+    ]
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/TranslationProvider.ts",
+    "relativePath": "src/TranslationProvider.ts",
+    "functionName": "loadTranslations",
+    "line": 73,
+    "async": false,
+    "awaits": 1,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": []
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/TranslationProvider.ts",
+    "relativePath": "src/TranslationProvider.ts",
+    "functionName": "<anonymous>",
+    "line": 78,
+    "async": true,
+    "awaits": 1,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "result",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/webviews/Webview.ts",
+    "relativePath": "src/webviews/Webview.ts",
+    "functionName": "show",
+    "line": 21,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/schema.ts",
+    "relativePath": "src/sqlite/schema.ts",
+    "functionName": "build",
+    "line": 37,
+    "async": false,
+    "awaits": 2,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": true,
+    "score": 5,
+    "parameters": [
+      {
+        "name": "dbPath",
+        "type": "string"
+      },
+      {
+        "name": "sqlite3",
+        "type": "string"
+      },
+      {
+        "name": "options",
+        "type": "{ sql: string[]; }"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/schema.ts",
+    "relativePath": "src/sqlite/schema.ts",
+    "functionName": "<anonymous>",
+    "line": 38,
+    "async": false,
+    "awaits": 2,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": true,
+    "score": 5,
+    "parameters": [
+      {
+        "name": "resolve",
+        "type": "(value: Database | PromiseLike<Database>) => void"
+      },
+      {
+        "name": "reject",
+        "type": "(reason?: any) => void"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/schema.ts",
+    "relativePath": "src/sqlite/schema.ts",
+    "functionName": "<anonymous>",
+    "line": 64,
+    "async": false,
+    "awaits": 2,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": true,
+    "score": 5,
+    "parameters": [
+      {
+        "name": "rows",
+        "type": "any"
+      },
+      {
+        "name": "err",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/schema.ts",
+    "relativePath": "src/sqlite/schema.ts",
+    "functionName": "tryTableInfoPragma",
+    "line": 72,
+    "async": true,
+    "awaits": 2,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": true,
+    "score": 5,
+    "parameters": [
+      {
+        "name": "tableInfoPragma",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 13,
+    "async": false,
+    "awaits": 15,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": true,
+    "score": 5,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 45,
+    "async": true,
+    "awaits": 5,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": true,
+    "score": 5,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 65,
+    "async": true,
+    "awaits": 7,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": true,
+    "score": 5,
+    "parameters": []
+  },
+  {
+    "repository": "aeschli-vscode-css-formatter",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aeschli-vscode-css-formatter/src/test/runTest.ts",
+    "relativePath": "src/test/runTest.ts",
+    "functionName": "main",
+    "line": 5,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 4,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+    "relativePath": "src/clipboardCommandsHandler.ts",
+    "functionName": "onExplorerCopyName",
+    "line": 39,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "item",
+        "type": "ExplorerItemWithName"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+    "relativePath": "src/clipboardCommandsHandler.ts",
+    "functionName": "onExplorerCopyPath",
+    "line": 43,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "item",
+        "type": "ExplorerItemWithPath"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+    "relativePath": "src/clipboardCommandsHandler.ts",
+    "functionName": "onExplorerCopyRelativePath",
+    "line": 47,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "item",
+        "type": "ExplorerItemWithPath"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/index.ts",
+    "relativePath": "src/resultview/index.ts",
+    "functionName": "display",
+    "line": 19,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "resultSet",
+        "type": "Promise<any>"
+      },
+      {
+        "name": "recordsPerPage",
+        "type": "number"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlDocumentCommandsHandler.ts",
+    "relativePath": "src/sqlDocumentCommandsHandler.ts",
+    "functionName": "onUseDatabase",
+    "line": 54,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 4,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlDocumentCommandsHandler.ts",
+    "relativePath": "src/sqlDocumentCommandsHandler.ts",
+    "functionName": "onNewQuery",
+    "line": 67,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "database",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlDocumentCommandsHandler.ts",
+    "relativePath": "src/sqlDocumentCommandsHandler.ts",
+    "functionName": "onNewQuerySelect",
+    "line": 78,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "table",
+        "type": "Schema.Table"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlDocumentCommandsHandler.ts",
+    "relativePath": "src/sqlDocumentCommandsHandler.ts",
+    "functionName": "onNewQueryInsert",
+    "line": 90,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "table",
+        "type": "Schema.Table"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/schema.ts",
+    "relativePath": "src/sqlite/schema.ts",
+    "functionName": "<anonymous>",
+    "line": 74,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "table",
+        "type": "Table"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/quickpick.ts",
+    "relativePath": "src/vscodewrapper/quickpick.ts",
+    "functionName": "pickWorkspaceDatabase",
+    "line": 51,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "autopick",
+        "type": "boolean"
+      },
+      {
+        "name": "fileExtensions",
+        "type": "string[]"
+      },
+      {
+        "name": "includeMemory",
+        "type": "boolean"
+      },
+      {
+        "name": "hint",
+        "type": "string | undefined"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/quickpick.ts",
+    "relativePath": "src/vscodewrapper/quickpick.ts",
+    "functionName": "<anonymous>",
+    "line": 55,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "resolve",
+        "type": "(value: (QuickPick.DatabaseItem | QuickPick.ErrorItem | QuickPick.FileDialogItem)[] | PromiseLike<(QuickPick.DatabaseItem | QuickPick.ErrorItem | QuickPick.FileDialogItem)[]>) => void"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRefresh.test.ts",
+    "relativePath": "tests/integration/commandExplorerRefresh.test.ts",
+    "functionName": "<anonymous>",
+    "line": 16,
+    "async": false,
+    "awaits": 13,
+    "promise": false,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 4,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRefresh.test.ts",
+    "relativePath": "tests/integration/commandExplorerRefresh.test.ts",
+    "functionName": "addTableToDatabase",
+    "line": 96,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "databaseFixture",
+        "type": "Fixture.Database"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandNewQuery.test.ts",
+    "relativePath": "tests/integration/commandNewQuery.test.ts",
+    "functionName": "<anonymous>",
+    "line": 11,
+    "async": false,
+    "awaits": 2,
+    "promise": false,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 4,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandNewQuery.test.ts",
+    "relativePath": "tests/integration/commandNewQuery.test.ts",
+    "functionName": "<anonymous>",
+    "line": 22,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 4,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/matchers/treeToRepresent.ts",
+    "relativePath": "tests/matchers/treeToRepresent.ts",
+    "functionName": "objectifyTree",
+    "line": 70,
+    "async": true,
+    "awaits": 4,
+    "promise": false,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "treeDataProvider",
+        "type": "TreeDataProvider<any>"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/matchers/treeToRepresent.ts",
+    "relativePath": "tests/matchers/treeToRepresent.ts",
+    "functionName": "getChildren",
+    "line": 75,
+    "async": true,
+    "awaits": 3,
+    "promise": false,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 4,
+    "parameters": [
+      {
+        "name": "parent",
+        "type": "{ children: TreeNodeRepr[]; }"
+      },
+      {
+        "name": "element",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorerCommandsHandler.ts",
+    "relativePath": "src/explorerCommandsHandler.ts",
+    "functionName": "onExplorerRefresh",
+    "line": 112,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": true,
+    "score": 3,
+    "parameters": []
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/utils/updateTheme.ts",
+    "relativePath": "src/utils/updateTheme.ts",
+    "functionName": "updateTheme",
+    "line": 7,
+    "async": true,
+    "awaits": 2,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": true,
+    "score": 3,
+    "parameters": []
+  },
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "activate",
+    "line": 6,
+    "async": true,
+    "awaits": 2,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "context",
+        "type": "vscode.ExtensionContext"
+      }
+    ]
+  },
+  {
+    "repository": "aaron-bond-better-comments",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "line": 50,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "editor",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/clipboardCommandsHandler.ts",
+    "relativePath": "src/clipboardCommandsHandler.ts",
+    "functionName": "copyToClipboard",
+    "line": 52,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "text",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorerCommandsHandler.ts",
+    "relativePath": "src/explorerCommandsHandler.ts",
+    "functionName": "onExplorerAdd",
+    "line": 64,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "uri",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorerCommandsHandler.ts",
+    "relativePath": "src/explorerCommandsHandler.ts",
+    "functionName": "onExplorerRemove",
+    "line": 96,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "database",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/explorerCommandsHandler.ts",
+    "relativePath": "src/explorerCommandsHandler.ts",
+    "functionName": "<anonymous>",
+    "line": 115,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "db",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "activate",
+    "line": 30,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "extensionContext",
+        "type": "ExtensionContext"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/languageserver/completionProvider.ts",
+    "relativePath": "src/languageserver/completionProvider.ts",
+    "functionName": "provideCompletionItems",
+    "line": 18,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "document",
+        "type": "TextDocument"
+      },
+      {
+        "name": "position",
+        "type": "Position"
+      },
+      {
+        "name": "token",
+        "type": "CancellationToken"
+      },
+      {
+        "name": "context",
+        "type": "CompletionContext"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/languageserver/index.ts",
+    "relativePath": "src/languageserver/index.ts",
+    "functionName": "<anonymous>",
+    "line": 14,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "doc",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/runQueryCommandsHandler.ts",
+    "relativePath": "src/runQueryCommandsHandler.ts",
+    "functionName": "onRunDocumentQuery",
+    "line": 86,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/runQueryCommandsHandler.ts",
+    "relativePath": "src/runQueryCommandsHandler.ts",
+    "functionName": "onRunSelectedQuery",
+    "line": 100,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/runQueryCommandsHandler.ts",
+    "relativePath": "src/runQueryCommandsHandler.ts",
+    "functionName": "onQuickQuery",
+    "line": 160,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/runQueryCommandsHandler.ts",
+    "relativePath": "src/runQueryCommandsHandler.ts",
+    "functionName": "<anonymous>",
+    "line": 162,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "dbPath",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/runQueryCommandsHandler.ts",
+    "relativePath": "src/runQueryCommandsHandler.ts",
+    "functionName": "runQuery",
+    "line": 172,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "dbPath",
+        "type": "string"
+      },
+      {
+        "name": "query",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/index.ts",
+    "relativePath": "src/sqlite/index.ts",
+    "functionName": "query",
+    "line": 22,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "dbPath",
+        "type": "string"
+      },
+      {
+        "name": "query",
+        "type": "string"
+      },
+      {
+        "name": "options",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/index.ts",
+    "relativePath": "src/sqlite/index.ts",
+    "functionName": "schema",
+    "line": 28,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "dbPath",
+        "type": "string"
+      },
+      {
+        "name": "options",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/sqlite/queryExecutor.ts",
+    "relativePath": "src/sqlite/queryExecutor.ts",
+    "functionName": "executeQuery",
+    "line": 13,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "sqlite3",
+        "type": "string"
+      },
+      {
+        "name": "dbPath",
+        "type": "string"
+      },
+      {
+        "name": "query",
+        "type": "string"
+      },
+      {
+        "name": "options",
+        "type": "QueryExecutionOptions"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/quickpick.ts",
+    "relativePath": "src/vscodewrapper/quickpick.ts",
+    "functionName": "pickListDatabase",
+    "line": 86,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "autopick",
+        "type": "boolean"
+      },
+      {
+        "name": "dbs",
+        "type": "string[]"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/windowMessage.ts",
+    "relativePath": "src/vscodewrapper/windowMessage.ts",
+    "functionName": "showErrorMessage",
+    "line": 11,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "message",
+        "type": "string"
+      },
+      {
+        "name": "actions",
+        "type": "MessageAction[]"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/windowMessage.ts",
+    "relativePath": "src/vscodewrapper/windowMessage.ts",
+    "functionName": "showWarningMessage",
+    "line": 17,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "message",
+        "type": "string"
+      },
+      {
+        "name": "actions",
+        "type": "MessageAction[]"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/workspace.ts",
+    "relativePath": "src/vscodewrapper/workspace.ts",
+    "functionName": "createSqlDocument",
+    "line": 7,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "content",
+        "type": "string"
+      },
+      {
+        "name": "cursorPos",
+        "type": "Position"
+      },
+      {
+        "name": "show",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/workspaceTrustCommandsHandler.ts",
+    "relativePath": "src/workspaceTrustCommandsHandler.ts",
+    "functionName": "onChangeWorkspaceTrust",
+    "line": 57,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "value",
+        "type": "boolean | undefined"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 22,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 26,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 30,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 48,
+    "async": true,
+    "awaits": 2,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 76,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "quickPickItems",
+        "type": "any"
+      },
+      {
+        "name": "options",
+        "type": "any"
+      },
+      {
+        "name": "token",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 133,
+    "async": true,
+    "awaits": 4,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 148,
+    "async": true,
+    "awaits": 2,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 164,
+    "async": true,
+    "awaits": 3,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 177,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "quickPickItems",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 20,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 24,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 28,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 92,
+    "async": false,
+    "awaits": 6,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 99,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 103,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 107,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerCopy.test.ts",
+    "relativePath": "tests/integration/commandExplorerCopy.test.ts",
+    "functionName": "<anonymous>",
+    "line": 124,
+    "async": true,
+    "awaits": 3,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRefresh.test.ts",
+    "relativePath": "tests/integration/commandExplorerRefresh.test.ts",
+    "functionName": "<anonymous>",
+    "line": 21,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRefresh.test.ts",
+    "relativePath": "tests/integration/commandExplorerRefresh.test.ts",
+    "functionName": "<anonymous>",
+    "line": 42,
+    "async": true,
+    "awaits": 6,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRefresh.test.ts",
+    "relativePath": "tests/integration/commandExplorerRefresh.test.ts",
+    "functionName": "<anonymous>",
+    "line": 62,
+    "async": true,
+    "awaits": 5,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRemove.test.ts",
+    "relativePath": "tests/integration/commandExplorerRemove.test.ts",
+    "functionName": "<anonymous>",
+    "line": 15,
+    "async": false,
+    "awaits": 16,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRemove.test.ts",
+    "relativePath": "tests/integration/commandExplorerRemove.test.ts",
+    "functionName": "<anonymous>",
+    "line": 21,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRemove.test.ts",
+    "relativePath": "tests/integration/commandExplorerRemove.test.ts",
+    "functionName": "<anonymous>",
+    "line": 25,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRemove.test.ts",
+    "relativePath": "tests/integration/commandExplorerRemove.test.ts",
+    "functionName": "<anonymous>",
+    "line": 29,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRemove.test.ts",
+    "relativePath": "tests/integration/commandExplorerRemove.test.ts",
+    "functionName": "<anonymous>",
+    "line": 50,
+    "async": true,
+    "awaits": 4,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRemove.test.ts",
+    "relativePath": "tests/integration/commandExplorerRemove.test.ts",
+    "functionName": "<anonymous>",
+    "line": 67,
+    "async": true,
+    "awaits": 5,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRemove.test.ts",
+    "relativePath": "tests/integration/commandExplorerRemove.test.ts",
+    "functionName": "<anonymous>",
+    "line": 75,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "quickPickItems",
+        "type": "any"
+      },
+      {
+        "name": "options",
+        "type": "any"
+      },
+      {
+        "name": "token",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerRemove.test.ts",
+    "relativePath": "tests/integration/commandExplorerRemove.test.ts",
+    "functionName": "<anonymous>",
+    "line": 97,
+    "async": true,
+    "awaits": 4,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandNewQuery.test.ts",
+    "relativePath": "tests/integration/commandNewQuery.test.ts",
+    "functionName": "<anonymous>",
+    "line": 12,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandShowOutputChannel.test.ts",
+    "relativePath": "tests/integration/commandShowOutputChannel.test.ts",
+    "functionName": "<anonymous>",
+    "line": 9,
+    "async": false,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandShowOutputChannel.test.ts",
+    "relativePath": "tests/integration/commandShowOutputChannel.test.ts",
+    "functionName": "<anonymous>",
+    "line": 11,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/cliDatabase.skip.ts",
+    "relativePath": "tests/unit/sqlite/cliDatabase.skip.ts",
+    "functionName": "<anonymous>",
+    "line": 5,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/cliDatabase.skip.ts",
+    "relativePath": "tests/unit/sqlite/cliDatabase.skip.ts",
+    "functionName": "<anonymous>",
+    "line": 143,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": true,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/TranslationProvider.ts",
+    "relativePath": "src/TranslationProvider.ts",
+    "functionName": "<anonymous>",
+    "line": 134,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "translationGroupsResult",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "showWelcomeMessage",
+    "line": 65,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": true,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "context",
+        "type": "vscode.ExtensionContext"
+      }
+    ]
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "suggestDevDbExtension",
+    "line": 104,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "context",
+        "type": "vscode.ExtensionContext"
+      }
+    ]
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/scripts/generate-theme.ts",
+    "relativePath": "scripts/generate-theme.ts",
+    "functionName": "main",
+    "line": 14,
+    "async": true,
+    "awaits": 5,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "activate",
+    "line": 16,
+    "async": true,
+    "awaits": 2,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/helpers/message.ts",
+    "relativePath": "src/helpers/message.ts",
+    "functionName": "changelogMessage",
+    "line": 14,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/Theme.ts",
+    "relativePath": "src/themes/Theme.ts",
+    "functionName": "createEditorTokens",
+    "line": 3,
+    "async": true,
+    "awaits": 2,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "config",
+        "type": "ThemeConfiguration"
+      }
+    ]
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/Theme.ts",
+    "relativePath": "src/themes/Theme.ts",
+    "functionName": "init",
+    "line": 108,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "config",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/generator.ts",
+    "relativePath": "src/themes/generator.ts",
+    "functionName": "default",
+    "line": 6,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/themes/generator.ts",
+    "relativePath": "src/themes/generator.ts",
+    "functionName": "fromSettings",
+    "line": 9,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "themeName",
+        "type": "string | undefined"
+      }
+    ]
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/utils/updateCSS.ts",
+    "relativePath": "src/utils/updateCSS.ts",
+    "functionName": "updateCSS",
+    "line": 7,
+    "async": false,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": []
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/utils/updateCSS.ts",
+    "relativePath": "src/utils/updateCSS.ts",
+    "functionName": "<anonymous>",
+    "line": 19,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "file",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/utils/updateTheme.ts",
+    "relativePath": "src/utils/updateTheme.ts",
+    "functionName": "writeTheme",
+    "line": 8,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 2,
+    "parameters": [
+      {
+        "name": "fileName",
+        "type": "string"
+      },
+      {
+        "name": "themeName",
+        "type": "string | undefined"
+      }
+    ]
+  },
+  {
+    "repository": "aeschli-vscode-css-formatter",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aeschli-vscode-css-formatter/src/test/suite/extension.test.ts",
+    "relativePath": "src/test/suite/extension.test.ts",
+    "functionName": "<anonymous>",
+    "line": 15,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "aeschli-vscode-css-formatter",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aeschli-vscode-css-formatter/src/test/suite/extension.test.ts",
+    "relativePath": "src/test/suite/extension.test.ts",
+    "functionName": "assertFormatter",
+    "line": 17,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "content",
+        "type": "string"
+      },
+      {
+        "name": "expected",
+        "type": "string"
+      },
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "aeschli-vscode-css-formatter",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aeschli-vscode-css-formatter/src/test/suite/extension.test.ts",
+    "relativePath": "src/test/suite/extension.test.ts",
+    "functionName": "<anonymous>",
+    "line": 18,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "document",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "aeschli-vscode-css-formatter",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aeschli-vscode-css-formatter/src/test/suite/extension.test.ts",
+    "relativePath": "src/test/suite/extension.test.ts",
+    "functionName": "<anonymous>",
+    "line": 19,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "textEditor",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "line": 65,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "doc",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/index.ts",
+    "relativePath": "src/resultview/index.ts",
+    "functionName": "exportFile",
+    "line": 110,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "language",
+        "type": "string"
+      },
+      {
+        "name": "content",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/clipboard.ts",
+    "relativePath": "src/utils/clipboard.ts",
+    "functionName": "copy",
+    "line": 4,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "text",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/utils/clipboard.ts",
+    "relativePath": "src/utils/clipboard.ts",
+    "functionName": "read",
+    "line": 8,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/quickpick.ts",
+    "relativePath": "src/vscodewrapper/quickpick.ts",
+    "functionName": "<anonymous>",
+    "line": 64,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "resolve",
+        "type": "(value: unknown) => void"
+      },
+      {
+        "name": "reject",
+        "type": "(reason?: any) => void"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/quickpick.ts",
+    "relativePath": "src/vscodewrapper/quickpick.ts",
+    "functionName": "<anonymous>",
+    "line": 67,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "item",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/quickpick.ts",
+    "relativePath": "src/vscodewrapper/quickpick.ts",
+    "functionName": "<anonymous>",
+    "line": 94,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "resolve",
+        "type": "(value: unknown) => void"
+      },
+      {
+        "name": "reject",
+        "type": "(reason?: any) => void"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/quickpick.ts",
+    "relativePath": "src/vscodewrapper/quickpick.ts",
+    "functionName": "showAutoQuickPick",
+    "line": 110,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "autopick",
+        "type": "boolean"
+      },
+      {
+        "name": "items",
+        "type": "any"
+      },
+      {
+        "name": "hint",
+        "type": "string | undefined"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/quickpick.ts",
+    "relativePath": "src/vscodewrapper/quickpick.ts",
+    "functionName": "<anonymous>",
+    "line": 116,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "resolve",
+        "type": "(value: unknown) => void"
+      },
+      {
+        "name": "reject",
+        "type": "(reason?: any) => void"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/windowMessage.ts",
+    "relativePath": "src/vscodewrapper/windowMessage.ts",
+    "functionName": "executeSelectedAction",
+    "line": 23,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "selected",
+        "type": "string | undefined"
+      },
+      {
+        "name": "actions",
+        "type": "MessageAction[]"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/vscodewrapper/workspace.ts",
+    "relativePath": "src/vscodewrapper/workspace.ts",
+    "functionName": "<anonymous>",
+    "line": 10,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "sqlDocument",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/__mocks__/vscode.ts",
+    "relativePath": "tests/__mocks__/vscode.ts",
+    "functionName": "<anonymous>",
+    "line": 11,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/fixtureHelper.ts",
+    "relativePath": "tests/helpers/fixtureHelper.ts",
+    "functionName": "removeDatabase",
+    "line": 45,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "fixture",
+        "type": "Fixture.Database"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/fixtureHelper.ts",
+    "relativePath": "tests/helpers/fixtureHelper.ts",
+    "functionName": "<anonymous>",
+    "line": 47,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "resolve",
+        "type": "(value: void | PromiseLike<void>) => void"
+      },
+      {
+        "name": "reject",
+        "type": "(reason?: any) => void"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/helpers/fixtureHelper.ts",
+    "relativePath": "tests/helpers/fixtureHelper.ts",
+    "functionName": "<anonymous>",
+    "line": 48,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "err",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/integration/commandExplorerAdd.test.ts",
+    "relativePath": "tests/integration/commandExplorerAdd.test.ts",
+    "functionName": "<anonymous>",
+    "line": 87,
+    "async": true,
+    "awaits": 0,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/cliDatabase.skip.ts",
+    "relativePath": "tests/unit/sqlite/cliDatabase.skip.ts",
+    "functionName": "<anonymous>",
+    "line": 20,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/cliDatabase.skip.ts",
+    "relativePath": "tests/unit/sqlite/cliDatabase.skip.ts",
+    "functionName": "<anonymous>",
+    "line": 34,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/cliDatabase.skip.ts",
+    "relativePath": "tests/unit/sqlite/cliDatabase.skip.ts",
+    "functionName": "<anonymous>",
+    "line": 48,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/sqlite/cliDatabase.skip.ts",
+    "relativePath": "tests/unit/sqlite/cliDatabase.skip.ts",
+    "functionName": "<anonymous>",
+    "line": 64,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/vscodewrapper/quickpick.test.ts",
+    "relativePath": "tests/unit/vscodewrapper/quickpick.test.ts",
+    "functionName": "<anonymous>",
+    "line": 6,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/vscodewrapper/quickpick.test.ts",
+    "relativePath": "tests/unit/vscodewrapper/quickpick.test.ts",
+    "functionName": "<anonymous>",
+    "line": 8,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/vscodewrapper/quickpick.test.ts",
+    "relativePath": "tests/unit/vscodewrapper/quickpick.test.ts",
+    "functionName": "<anonymous>",
+    "line": 14,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/vscodewrapper/quickpick.test.ts",
+    "relativePath": "tests/unit/vscodewrapper/quickpick.test.ts",
+    "functionName": "<anonymous>",
+    "line": 27,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/vscodewrapper/quickpick.test.ts",
+    "relativePath": "tests/unit/vscodewrapper/quickpick.test.ts",
+    "functionName": "<anonymous>",
+    "line": 39,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/vscodewrapper/quickpick.test.ts",
+    "relativePath": "tests/unit/vscodewrapper/quickpick.test.ts",
+    "functionName": "<anonymous>",
+    "line": 58,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/vscodewrapper/quickpick.test.ts",
+    "relativePath": "tests/unit/vscodewrapper/quickpick.test.ts",
+    "functionName": "<anonymous>",
+    "line": 71,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "AlexCovizzi-vscode-sqlite",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/tests/unit/vscodewrapper/quickpick.test.ts",
+    "relativePath": "tests/unit/vscodewrapper/quickpick.test.ts",
+    "functionName": "<anonymous>",
+    "line": 73,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "done",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/AuthProvider.ts",
+    "relativePath": "src/AuthProvider.ts",
+    "functionName": "loadAbilities",
+    "line": 47,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/BladeProvider.ts",
+    "relativePath": "src/BladeProvider.ts",
+    "functionName": "loadCustomDirectives",
+    "line": 32,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ConfigProvider.ts",
+    "relativePath": "src/ConfigProvider.ts",
+    "functionName": "loadConfigs",
+    "line": 54,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/EloquentProvider.ts",
+    "relativePath": "src/EloquentProvider.ts",
+    "functionName": "loadModels",
+    "line": 170,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/MiddlewareProvider.ts",
+    "relativePath": "src/MiddlewareProvider.ts",
+    "functionName": "loadMiddlewares",
+    "line": 51,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/RouteProvider.ts",
+    "relativePath": "src/RouteProvider.ts",
+    "functionName": "loadRoutes",
+    "line": 91,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ViewProvider.ts",
+    "relativePath": "src/ViewProvider.ts",
+    "functionName": "loadViews",
+    "line": 94,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/ViewProvider.ts",
+    "relativePath": "src/ViewProvider.ts",
+    "functionName": "<anonymous>",
+    "line": 99,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "viewPathsResult",
+        "type": "any"
+      }
+    ]
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/helpers.ts",
+    "relativePath": "src/helpers.ts",
+    "functionName": "showErrorPopup",
+    "line": 84,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/helpers.ts",
+    "relativePath": "src/helpers.ts",
+    "functionName": "runLaravel",
+    "line": 109,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "code",
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "type": "string | null"
+      }
+    ]
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/helpers.ts",
+    "relativePath": "src/helpers.ts",
+    "functionName": "<anonymous>",
+    "line": 143,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "resolve",
+        "type": "(value: string | PromiseLike<string>) => void"
+      },
+      {
+        "name": "error",
+        "type": "(reason?: any) => void"
+      }
+    ]
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/helpers.ts",
+    "relativePath": "src/helpers.ts",
+    "functionName": "runPhp",
+    "line": 170,
+    "async": true,
+    "awaits": 0,
+    "promise": false,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "code",
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "type": "string | null"
+      }
+    ]
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/helpers.ts",
+    "relativePath": "src/helpers.ts",
+    "functionName": "getModels",
+    "line": 326,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  },
+  {
+    "repository": "amir9480-vscode-laravel-extra-intellisense",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/amir9480-vscode-laravel-extra-intellisense/src/helpers.ts",
+    "relativePath": "src/helpers.ts",
+    "functionName": "<anonymous>",
+    "line": 328,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": [
+      {
+        "name": "resolve",
+        "type": "(value: string[] | PromiseLike<string[]>) => void"
+      },
+      {
+        "name": "reject",
+        "type": "(reason?: any) => void"
+      }
+    ]
+  },
+  {
+    "repository": "Binaryify-OneDark-Pro",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/utils/reload-prompt.ts",
+    "relativePath": "src/utils/reload-prompt.ts",
+    "functionName": "promptToReload",
+    "line": 3,
+    "async": false,
+    "awaits": 0,
+    "promise": true,
+    "state": false,
+    "mutation": false,
+    "concurrent": false,
+    "score": 0,
+    "parameters": []
+  }
+]

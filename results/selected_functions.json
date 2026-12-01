@@ -1,0 +1,143 @@
+[
+  {
+    "repository": "mshr-h-vscode-verilog-hdl-support",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/mshr-h-vscode-verilog-hdl-support/src/BsvProvider.ts",
+    "relativePath": "src/BsvProvider.ts",
+    "functionName": "getInstance",
+    "functionKind": "MethodDeclaration",
+    "line": 3406,
+    "parameters": [],
+    "returnType": "BsvInfoProviderManger",
+    "async": false,
+    "exported": false,
+    "className": "BsvInfoProviderManger",
+    "isStatic": true,
+    "usesThis": true,
+    "topLevel": false,
+    "supportedParameters": true,
+    "invocationStrategy": "StaticMethod",
+    "selectionReason": "Candidate for runtime verification",
+    "score": 80
+  },
+  {
+    "repository": "mshr-h-vscode-verilog-hdl-support",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/mshr-h-vscode-verilog-hdl-support/src/commands/ModuleInstantiation.ts",
+    "relativePath": "src/commands/ModuleInstantiation.ts",
+    "functionName": "instantiateModuleInteract",
+    "functionKind": "FunctionDeclaration",
+    "line": 8,
+    "parameters": [],
+    "returnType": "void",
+    "async": false,
+    "exported": true,
+    "className": "",
+    "isStatic": false,
+    "usesThis": false,
+    "topLevel": true,
+    "supportedParameters": true,
+    "invocationStrategy": "ExportedFunction",
+    "selectionReason": "Candidate for runtime verification",
+    "score": 100
+  },
+  {
+    "repository": "mshr-h-vscode-verilog-hdl-support",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/mshr-h-vscode-verilog-hdl-support/src/ctags.ts",
+    "relativePath": "src/ctags.ts",
+    "functionName": "isContainer",
+    "functionKind": "MethodDeclaration",
+    "line": 54,
+    "parameters": [
+      {
+        "name": "type",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "boolean",
+    "async": false,
+    "exported": false,
+    "className": "Symbol",
+    "isStatic": true,
+    "usesThis": false,
+    "topLevel": false,
+    "supportedParameters": true,
+    "invocationStrategy": "StaticMethod",
+    "selectionReason": "Candidate for runtime verification",
+    "score": 80
+  },
+  {
+    "repository": "mshr-h-vscode-verilog-hdl-support",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/mshr-h-vscode-verilog-hdl-support/src/logger.ts",
+    "relativePath": "src/logger.ts",
+    "functionName": "createLogger",
+    "functionKind": "FunctionDeclaration",
+    "line": 61,
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "Logger",
+    "async": false,
+    "exported": true,
+    "className": "",
+    "isStatic": false,
+    "usesThis": false,
+    "topLevel": true,
+    "supportedParameters": true,
+    "invocationStrategy": "ExportedFunction",
+    "selectionReason": "Candidate for runtime verification",
+    "score": 100
+  },
+  {
+    "repository": "mshr-h-vscode-verilog-hdl-support",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/mshr-h-vscode-verilog-hdl-support/src/providers/CompletionItemProvider.ts",
+    "relativePath": "src/providers/CompletionItemProvider.ts",
+    "functionName": "getCompletionItemKind",
+    "functionKind": "MethodDeclaration",
+    "line": 49,
+    "parameters": [
+      {
+        "name": "type",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "vscode.CompletionItemKind",
+    "async": false,
+    "exported": false,
+    "className": "VerilogCompletionItemProvider",
+    "isStatic": false,
+    "usesThis": false,
+    "topLevel": false,
+    "supportedParameters": true,
+    "invocationStrategy": "PrototypeMethod",
+    "selectionReason": "Candidate for runtime verification",
+    "score": 70
+  },
+  {
+    "repository": "mshr-h-vscode-verilog-hdl-support",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/mshr-h-vscode-verilog-hdl-support/src/test/suite/index.ts",
+    "relativePath": "src/test/suite/index.ts",
+    "functionName": "run",
+    "functionKind": "FunctionDeclaration",
+    "line": 6,
+    "parameters": [],
+    "returnType": "Promise<void>",
+    "async": false,
+    "exported": true,
+    "className": "",
+    "isStatic": false,
+    "usesThis": false,
+    "topLevel": true,
+    "supportedParameters": true,
+    "invocationStrategy": "ExportedFunction",
+    "selectionReason": "Candidate for runtime verification",
+    "score": 100
+  }
+]

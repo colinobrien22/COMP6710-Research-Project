@@ -1,0 +1,1482 @@
+{
+  "Repository": "microsoft-vscode-hexeditor",
+  "Status": "Incomplete",
+  "Reason": "Runner exit: Failed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_1",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_2",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_3",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_4",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_5",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_6",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_7",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_8",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_9",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_10",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_11",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_12",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_13",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_14",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_15",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_16",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_17",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_18",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_19",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_20",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_21",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_22",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_23",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_24",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_25",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_26",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_27",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_28",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_29",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_30",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_31",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_32",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_33",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_34",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_35",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_36",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_37",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_38",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_39",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_40",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_41",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_42",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_43",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_44",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_45",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_46",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_47",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_48",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_49",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_50",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_51",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_52",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_53",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_54",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_55",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_56",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_57",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_58",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_59",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_60",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_61",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_62",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_63",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_64",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_65",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_66",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_67",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_68",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_69",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_70",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_71",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_72",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_73",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_74",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_75",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_76",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_77",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_78",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_79",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_80",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_81",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_82",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_83",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_84",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_85",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_86",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_87",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_88",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_89",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_90",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_91",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_92",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_93",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_94",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_95",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_96",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_97",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_98",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_99",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "TestCaseName": "parseHexOrDecInt_100",
+      "FunctionName": "parseHexOrDecInt",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: number",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/data_inspector/dataInspector.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/data_inspector/inspector.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/copyPaste.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Ambiguous source location; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/dataDisplay.tsx",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/dataDisplayContext.tsx",
+      "Status": "SetupFailure",
+      "Reason": "useIsSelected: Error: Cannot find module './dataDisplayContext.css'; useIsUnsaved: Error: Cannot find module './dataDisplayContext.css'",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/dataInspector.tsx",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/dataInspectorProperties.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/findWidget.tsx",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/hexEdit.tsx",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/hooks.ts",
+      "Status": "SetupFailure",
+      "Reason": "useUniqueId: SyntaxError: Unexpected token 'export'",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/readonlyWarning.tsx",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/scrollContainer.tsx",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/settings.tsx",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Requires instance state, closure, instrumentation or export resolution; Ambiguous source location; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/state.ts",
+      "Status": "SetupFailure",
+      "Reason": "startOfRowContainingByte: Error: Cannot find module './util.css'",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/strings.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/util.ts",
+      "Status": "SetupFailure",
+      "Reason": "getAsciiCharacter: Error: Cannot find module './util.css'; clamp: Error: Cannot find module './util.css'; isHexString: Error: Cannot find module './util.css'; parseHexDigit: Error: Cannot find module './util.css'",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/virtualScrollContainer.tsx",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/media/editor/vscodeUi.tsx",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/decorators.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/diffWorker.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/diffWorkerProtocol.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/fileAccessor.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/hexDiffModel.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/hexDocumentModel.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/protocol.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/serialization.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/strings.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/util/binarySearch.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/util/memoize.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/util/myers.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/util/once.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/util/range.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/util/uint8ArrayMap.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Generator requires specialized oracle; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/util/uri.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/backup.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/compareSelected.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/copyAs.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/dataInspectorView.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/dispose.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/fileSystemAdaptor.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/goToOffset.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDiffFS.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexDocument.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: number",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexEditorProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/hexEditorRegistry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/initWorker.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/literalSearch.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/searchProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/searchRequest.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution; Generator requires specialized oracle",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/selectBetweenOffsets.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/statusEditMode.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/statusFocus.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/statusHoverAndSelection.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/test/backup.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/test/hexDocumentModel.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/test/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/test/literalSearch.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/test/range.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/test/searchRequest.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/test/util.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/src/util.ts",
+      "Status": "NotExecuted",
+      "Reason": "Runner exit: Failed",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

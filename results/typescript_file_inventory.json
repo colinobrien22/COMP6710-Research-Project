@@ -1,0 +1,72 @@
+[
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/common/css-class-definition.ts",
+    "functionCount": 0
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "functionCount": 21
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/fetcher.ts",
+    "functionCount": 1
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/notifier.ts",
+    "functionCount": 2
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engine-gateway.ts",
+    "functionCount": 6
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/common/css-class-extractor.ts",
+    "functionCount": 5
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/common/parse-engine.ts",
+    "functionCount": 0
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/common/simple-text-document.ts",
+    "functionCount": 0
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/parse-engine-registry.ts",
+    "functionCount": 3
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/types/css-parse-engine.ts",
+    "functionCount": 1
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/types/html-parse-engine.ts",
+    "functionCount": 6
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/runTest.ts",
+    "functionCount": 1
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/suite/extension.test.ts",
+    "functionCount": 2
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/suite/index.ts",
+    "functionCount": 5
+  }
+]

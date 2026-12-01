@@ -1,0 +1,180 @@
+{
+  "Repository": "dotnet-vscode-dotnet-pack",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "TestCaseName": "scheduleAction_1",
+      "FunctionName": "scheduleAction",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "name"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "TestCaseName": "scheduleAction_1",
+      "FunctionName": "scheduleAction",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "isImmediate"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "TestCaseName": "scheduleAction_1",
+      "FunctionName": "scheduleAction",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "false",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "isOneTime"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "TestCaseName": "scheduleAction_2",
+      "FunctionName": "scheduleAction",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "name"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "TestCaseName": "scheduleAction_2",
+      "FunctionName": "scheduleAction",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "isImmediate"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "TestCaseName": "scheduleAction_2",
+      "FunctionName": "scheduleAction",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "false",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "isOneTime"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "TestCaseName": "scheduleAction_3",
+      "FunctionName": "scheduleAction",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "name"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "TestCaseName": "scheduleAction_3",
+      "FunctionName": "scheduleAction",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "isImmediate"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "TestCaseName": "scheduleAction_3",
+      "FunctionName": "scheduleAction",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<string>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "Error: COMP6710 async timeout",
+      "FailureCategory": "Timeout",
+      "InputParamater": "isOneTime"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/commands/index.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/exp/index.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/getting-started/index.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/misc/index.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/command.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/idle.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/index.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "Status": "Timeout",
+      "Reason": "Return type contract: Promise<string>",
+      "Cases": 3
+    }
+  ],
+  "counterexamples": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+      "FunctionName": "scheduleAction",
+      "seed": 6710,
+      "path": "0:0:0",
+      "counterexample": "[[\"\",\"[undefined]\",\"[undefined]\"]]",
+      "numRuns": 1,
+      "numShrinks": 2,
+      "ExpectedValue": "Return type contract: Promise<string>"
+    }
+  ]
+}

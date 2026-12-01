@@ -1,0 +1,10 @@
+
+COMP 6710 - Repository Analysis Summary
+======================================
+Total repositories: 430
+Qualifying repositories: 299
+Non-qualifying repositories: 131
+Total eligible files: 112,394
+Total TypeScript files: 35,004
+Repositories with scan errors: 0
+Repositories with package errors: 0

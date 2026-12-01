@@ -1,0 +1,3319 @@
+{
+  "Repository": "Microsoft-vscode-azureresourcegroups",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_1",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_2",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_3",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_4",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_5",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_6",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_7",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_8",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_9",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_10",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_11",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_12",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_13",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_14",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_15",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_16",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_17",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_18",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_19",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_20",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_21",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_22",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_23",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_24",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_25",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_26",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_27",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_28",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_29",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_30",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_31",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_32",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_33",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_34",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_35",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_36",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_37",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_38",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_39",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_40",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_41",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_42",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_43",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_44",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_45",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_46",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_47",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_48",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_49",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_50",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_51",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_52",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_53",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_54",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_55",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_56",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_57",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_58",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_59",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_60",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_61",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_62",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_63",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_64",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_65",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_66",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_67",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_68",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_69",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_70",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_71",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_72",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_73",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_74",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_75",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_76",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_77",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_78",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_79",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_80",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_81",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_82",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_83",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_84",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_85",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_86",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_87",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_88",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_89",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_90",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_91",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_92",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_93",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_94",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_95",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_96",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_97",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_98",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_99",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "TestCaseName": "activateWorkspaceResourceBranchDataProvider_100",
+      "FunctionName": "activateWorkspaceResourceBranchDataProvider",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "type"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_1",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_2",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_3",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_4",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_5",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_6",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_7",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_8",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_9",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_10",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_11",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_12",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_13",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_14",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_15",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_16",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_17",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_18",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_19",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_20",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_21",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_22",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_23",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_24",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_25",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_26",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_27",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_28",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_29",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_30",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_31",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_32",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_33",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_34",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_35",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_36",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_37",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_38",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_39",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_40",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_41",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_42",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_43",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_44",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_45",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_46",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_47",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_48",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_49",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_50",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_51",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_52",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_53",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_54",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_55",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_56",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_57",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_58",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_59",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_60",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_61",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_62",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_63",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_64",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_65",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_66",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_67",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_68",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_69",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_70",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_71",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_72",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_73",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_74",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_75",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_76",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_77",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_78",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_79",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_80",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_81",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_82",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_83",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_84",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_85",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_86",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_87",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_88",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_89",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_90",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_91",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_92",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_93",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_94",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_95",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_96",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_97",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_98",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_99",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "TestCaseName": "convertV1TreeItemId_100",
+      "FunctionName": "convertV1TreeItemId",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "id"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsole.ts",
+      "TestCaseName": "resetConsole_1",
+      "FunctionName": "resetConsole",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "TypeError: Failed to parse URL from /providers/Microsoft.Portal/consoles/default?api-version=2023-02-01-preview",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "accessToken"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsole.ts",
+      "TestCaseName": "resetConsole_1",
+      "FunctionName": "resetConsole",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "TypeError: Failed to parse URL from /providers/Microsoft.Portal/consoles/default?api-version=2023-02-01-preview",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "armEndpoint"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsole.ts",
+      "TestCaseName": "resetConsole_2",
+      "FunctionName": "resetConsole",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "TypeError: Failed to parse URL from /providers/Microsoft.Portal/consoles/default?api-version=2023-02-01-preview",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "accessToken"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsole.ts",
+      "TestCaseName": "resetConsole_2",
+      "FunctionName": "resetConsole",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "TypeError: Failed to parse URL from /providers/Microsoft.Portal/consoles/default?api-version=2023-02-01-preview",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "armEndpoint"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsoleUtils.ts",
+      "TestCaseName": "logAttemptingToReachUrlMessage_1",
+      "FunctionName": "logAttemptingToReachUrlMessage",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "TypeError: Cannot read properties of undefined (reading 'appendLog')",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "url"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsoleUtils.ts",
+      "TestCaseName": "logAttemptingToReachUrlMessage_2",
+      "FunctionName": "logAttemptingToReachUrlMessage",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "TypeError: Cannot read properties of undefined (reading 'appendLog')",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "url"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/tenants/registerTenantTree.ts",
+      "TestCaseName": "setUnselectedTenants_1",
+      "FunctionName": "setUnselectedTenants",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "[\"LHZ)TR=\"]",
+      "ErrorMessage": "TypeError: Cannot read properties of undefined (reading 'appendLine')",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "tenantIds"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/tenants/registerTenantTree.ts",
+      "TestCaseName": "setUnselectedTenants_2",
+      "FunctionName": "setUnselectedTenants",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<void>",
+      "ProvidedValue": "[]",
+      "ErrorMessage": "TypeError: Cannot read properties of undefined (reading 'appendLine')",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "tenantIds"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/AzExtResourceType.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/extensionApi.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/getAzExtResourceType.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/resources/azure.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/resources/base.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/resources/resourcesApi.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/resources/workspace.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/utils/apiUtils.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/utils/getApi.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/api/src/utils/wrapper.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/extension.bundle.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/gulpfile.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/AzExtWrapper.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/activityLog/ActivityLogsTreeItem.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/activityLog/ActivityTreeItem.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/activityLog/registerActivity.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/DefaultAzureResourceProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceGroupsExtensionManager.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: Promise<void>",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/ResourceProviderManagers.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/AzureResourceGroupsExtensionApi.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzExtTreeDataProvider.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: string",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleAzureAccountTreeItem.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/CompatibleBranchDataProviderBase.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/application/CompatibleApplicationResourceBranchDataProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/application/CompatibleApplicationResourceTreeItem.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/pickAppResource.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/registerApplicationResourceResolver.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/registerWorkspaceResourceProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/workspace/CompatibilityWorkspaceResourceProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/compatibility/workspace/CompatibleWorkspaceResourceBranchDataProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/createAzureResourcesHostApi.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/api/createWrappedAzureResourcesExtensionApi.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/azureExtensions.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/chat/askAgentAboutResource.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/chat/askAzure.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/chat/chatStandIn.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/CloudShellInternal.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsole.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: Promise<void>",
+      "Cases": 2
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsoleUtils.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: void",
+      "Cases": 2
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudShellChildProcess/cloudConsoleLauncher.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Ambiguous source location; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudShellChildProcess/readJSON.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/ipc.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/uploadFileToCloudShell.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/accounts/logIn.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/accounts/selectSubscriptions.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/activities/clearActivities.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/cloudShell.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/createResource.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/createResourceGroup.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/deleteResourceGroup/DeleteResourceGroupContext.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/deleteResourceGroup/DeleteResourceGroupStep.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/deleteResourceGroup/v2/deleteResourceGroupV2.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/explorer/groupBy.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/explorer/showGroupOptions.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/focus/focusGroup.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/focus/unfocusGroup.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/helpAndFeedback/getStarted.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/helpAndFeedback/reportIssue.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/helpAndFeedback/reviewIssues.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/installExtension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/openInPortal.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/registerCommands.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/revealResource.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/sovereignCloud/ConfigureSovereignCloudContext.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/sovereignCloud/SovereignCloudListStep.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/sovereignCloud/SovereignCloudSetStep.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/sovereignCloud/configureSovereignCloud.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/tags/TagFileSystem.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/tags/editTags.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/tags/getTagDiagnostics.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/tags/registerTagDiagnostics.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/commands/viewProperties.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/constants.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/extensionVariables.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/hostapi.v2.internal.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/managedIdentity/ManagedIdentityBranchDataProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/managedIdentity/ManagedIdentityItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/managedIdentity/RoleAssignmentsItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/managedIdentity/RoleDefinitionsItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/managedIdentity/loadAllSubscriptionRoleAssignments.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/nps.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/services/AzureResourcesService.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/services/VSCodeAzureSubscriptionProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/services/getSubscriptionProviderFactory.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/BranchDataItemCache.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/BranchDataItemWrapper.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/GenericItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/HelpTreeItem.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/InvalidAzureResourceItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/InvalidItem.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/OnGetChildrenBase.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/ResourceBranchDataProviderManagerBase.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/ResourceGroupsItem.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/ResourceGroupsTreeContext.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/ResourceTreeDataProviderBase.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/TreeItemState.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/AzureResourceBranchDataProviderManager.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/AzureResourceItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/AzureResourceTreeDataProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/AzureResourceTreeDataProviderBase.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/DefaultAzureResourceBranchDataProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/DefaultAzureResourceItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/FocusViewTreeDataProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/SubscriptionItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/grouping/AzureResourceGroupingManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/grouping/GroupingItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/grouping/GroupingItemFactory.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/grouping/LocationGroupingItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/grouping/ResourceGroupGroupingItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/grouping/ResourceTypeGroupingItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/idPrefix.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/registerAzureTree.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/azure/registerFocusTree.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/createTreeView.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/tenants/TenantDefaultBranchDataProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/tenants/TenantResourceBranchDataProviderManager.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/tenants/TenantResourceTreeDataProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/tenants/TenantTreeItem.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/tenants/registerTenantTree.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: Promise<void>",
+      "Cases": 2
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/tenants/tenant.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/workspace/WorkspaceDefaultBranchDataProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/workspace/WorkspaceResourceBranchDataProviderManager.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/workspace/WorkspaceResourceTreeDataProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/workspace/registerWorkspaceTree.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/wrapTreeForVSCode.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/activityUtils.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/azureClients.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/azureUtils.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/getResourceContributions.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/localize.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/logging/HttpLogger.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/logging/nodeFetch/NodeFetchNormalizer.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/logging/nodeFetch/nodeFetch.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/logging/stringifyHttp.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/settingUtils.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/treeUtils.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/v2/createPortalUrl.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/utils/wrapFunctionsInTelemetry.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/ResourceGroupGroupingItem.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/MockAzureSubscriptionProvider.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/TestBranchDataProvider.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/api.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/azureResourceBranchDataProvider.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/branchDataProvider.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/compatibility/convertV1TreeItemId.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/compatibility/findItemById.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/getAzureResourcesExtensionApi.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/hasPortalUrl.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/isWrapper.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/mockServiceFactory.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/subscription.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/v1.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/viewProperties.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/api/workspaceResourceProvider.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/getTagDiagnostics.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/global.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/grouping.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/nightly/crud.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/nightly/global.nightly.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/runTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/utils/validateSubscription.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/test/wrapFunctionsInTelemetry.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsole.ts",
+      "FunctionName": "resetConsole",
+      "seed": 6710,
+      "path": "0:0",
+      "counterexample": "[[\"\",\"\"]]",
+      "numRuns": 1,
+      "numShrinks": 1,
+      "ExpectedValue": "Return type contract: Promise<void>"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsoleUtils.ts",
+      "FunctionName": "logAttemptingToReachUrlMessage",
+      "seed": 6710,
+      "path": "0:0",
+      "counterexample": "[[\"\"]]",
+      "numRuns": 1,
+      "numShrinks": 1,
+      "ExpectedValue": "Return type contract: void"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/tenants/registerTenantTree.ts",
+      "FunctionName": "setUnselectedTenants",
+      "seed": 6710,
+      "path": "0:0",
+      "counterexample": "[[[]]]",
+      "numRuns": 1,
+      "numShrinks": 1,
+      "ExpectedValue": "Return type contract: Promise<void>"
+    }
+  ]
+}

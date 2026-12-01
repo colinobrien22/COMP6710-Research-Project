@@ -1,0 +1,676 @@
+[
+  {
+    "repository": "microsoft-vscode-cmake-tools",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts",
+    "relativePath": "src/drivers/cmakeFileApi.ts",
+    "functionName": "loadConfigurationTargetMap",
+    "line": 445,
+    "async": true,
+    "awaits": 2,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [
+      {
+        "name": "replyPath",
+        "type": "string"
+      },
+      {
+        "name": "codeModelFileName",
+        "type": "string"
+      }
+    ],
+    "status": "NoRaceObserved",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 446,
+        "expression": "loadCodeModelContent(path.join(replyPath, codeModelFileName))"
+      },
+      {
+        "line": 451,
+        "expression": "Promise.all(codeModelContent.configurations.map(\n        config => loadAllTargetsForBuildTypeConfiguration(replyPath, buildDirectory, config)))"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0,
+    "batch": "runtime_batch_v2",
+    "testMode": "ControlledConcurrency"
+  },
+  {
+    "repository": "microsoft-vscode-cmake-tools",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts",
+    "relativePath": "src/drivers/cmakeFileApi.ts",
+    "functionName": "loadToolchains",
+    "line": 569,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "filename",
+        "type": "string"
+      }
+    ],
+    "status": "NoRaceObserved",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 570,
+        "expression": "tryReadFile(filename)"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0,
+    "batch": "runtime_batch_v2",
+    "testMode": "ControlledConcurrency"
+  },
+  {
+    "repository": "Microsoft-vscode-java-debug",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-debug/src/processTree.ts",
+    "relativePath": "src/processTree.ts",
+    "functionName": "getProcessTree",
+    "line": 20,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "rootPid",
+        "type": "number"
+      }
+    ],
+    "status": "NoRaceObserved",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 27,
+        "expression": "getProcesses((pid: number, ppid: number, command: string, args: string) => {\r\n\t\t\tif (pid !== ppid) {\r\n\t\t\t\tmap.set(pid, new ProcessTreeNode(pid, ppid, command, args));\r\n\t\t\t}\r\n\t\t})"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0,
+    "batch": "runtime_batch_v2",
+    "testMode": "ControlledConcurrency"
+  },
+  {
+    "repository": "qjebbs-vscode-plantuml",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/qjebbs-vscode-plantuml/src/plantuml/intellisense/languageCompletion/index.ts",
+    "relativePath": "src/plantuml/intellisense/languageCompletion/index.ts",
+    "functionName": "LanguageCompletionItems",
+    "line": 11,
+    "async": true,
+    "awaits": 1,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [],
+    "status": "RaceCandidate",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 17,
+        "expression": "getLanguageWords()"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution",
+    "seed": 6710,
+    "path": "0:0:0",
+    "numRuns": 1,
+    "numShrinks": 2,
+    "witness": {
+      "valid": false,
+      "actual": {
+        "dictionary": [
+          "word0_0",
+          "word1_0"
+        ],
+        "cache": [
+          "word1_0"
+        ],
+        "calls": 2
+      },
+      "expected": {
+        "dictionary": [
+          "word1_0"
+        ]
+      },
+      "inputs": [
+        0,
+        0
+      ],
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "language response 1",
+          "outputValue": "[{\"name\":\"word0_0\",\"label\":\"word0_0\",\"kind\":1}]"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 2,
+          "label": "language response 2",
+          "outputValue": "[{\"name\":\"word1_0\",\"label\":\"word1_0\",\"kind\":1}]"
+        }
+      ]
+    },
+    "batch": "runtime_batch_v2",
+    "testMode": "ControlledConcurrency",
+    "location": 17,
+    "observedConsequence": "Overlapping initialization left dictionary and completion cache inconsistent."
+  },
+  {
+    "repository": "shd101wyy-vscode-markdown-preview-enhanced",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/shd101wyy-vscode-markdown-preview-enhanced/src/vscode-fs.ts",
+    "relativePath": "src/vscode-fs.ts",
+    "functionName": "wrapVSCodeFSAsApi",
+    "line": 12,
+    "async": false,
+    "awaits": 7,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "scheme",
+        "type": "string"
+      }
+    ],
+    "status": "NoRaceObserved",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 18,
+        "expression": "vscode.workspace.fs.stat(uri)"
+      },
+      {
+        "line": 30,
+        "expression": "vscode.workspace.fs.readFile(uri)"
+      },
+      {
+        "line": 39,
+        "expression": "vscode.workspace.fs.writeFile(uri, Buffer.from(data, encoding))"
+      },
+      {
+        "line": 42,
+        "expression": "vscode.workspace.fs.createDirectory(getUri(path, scheme))"
+      },
+      {
+        "line": 46,
+        "expression": "vscode.workspace.fs.readDirectory(uri)"
+      },
+      {
+        "line": 51,
+        "expression": "vscode.workspace.fs.stat(uri)"
+      },
+      {
+        "line": 62,
+        "expression": "vscode.workspace.fs.delete(getUri(path, scheme), {\r\n        recursive: true,\r\n      })"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0,
+    "batch": "runtime_batch_v2",
+    "testMode": "ControlledConcurrency"
+  },
+  {
+    "repository": "microsoft-vscode-hexeditor",
+    "relativePath": "shared/hexDiffModel.ts",
+    "functionName": "build",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/hexDiffModel.ts",
+    "status": "NoRaceObserved",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0,
+    "batch": "runtime_expansion",
+    "testMode": "ControlledConcurrency"
+  },
+  {
+    "repository": "Dart-Code-Dart-Code",
+    "relativePath": "src/extension/lsp/test_discoverer.ts",
+    "functionName": "performSuiteDiscovery",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Dart-Code-Dart-Code/src/extension/lsp/test_discoverer.ts",
+    "status": "NoRaceObserved",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0,
+    "batch": "runtime_expansion",
+    "testMode": "ControlledConcurrency"
+  },
+  {
+    "repository": "microsoft-vscode-livepreview",
+    "relativePath": "src/manager.ts",
+    "functionName": "_getServerGroupingFromWorkspace",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-livepreview/src/manager.ts",
+    "status": "RaceCandidate",
+    "seed": 6710,
+    "path": "0:0",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "witness": {
+      "actual": {
+        "same": false,
+        "created": 2,
+        "size": 1
+      },
+      "expected": {
+        "same": true,
+        "created": 1,
+        "size": 1
+      },
+      "valid": false,
+      "baseline": {
+        "actual": {
+          "same": true,
+          "created": 1,
+          "size": 1
+        },
+        "expected": {
+          "same": true,
+          "created": 1,
+          "size": 1
+        },
+        "valid": true
+      },
+      "input": 0,
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "connection",
+          "outputValue": "{\"workspace\":{\"uri\":fixture0,\"name\":\"fixture\"},\"onConnected\":onConnected(){},\"httpPort\":8000}"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 2,
+          "label": "connection",
+          "outputValue": "{\"workspace\":{\"uri\":fixture0,\"name\":\"fixture\"},\"onConnected\":onConnected(){},\"httpPort\":8000}"
+        }
+      ]
+    },
+    "batch": "runtime_expansion",
+    "testMode": "ControlledConcurrency",
+    "location": 588,
+    "observedConsequence": "Two distinct server groupings were created for the same workspace; only one map entry remained."
+  },
+  {
+    "repository": "microsoft-vscode-livepreview",
+    "relativePath": "src/manager.ts",
+    "functionName": "_getServerPicks",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-livepreview/src/manager.ts",
+    "status": "NoRaceObserved",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0,
+    "batch": "runtime_expansion",
+    "testMode": "SequentialOnly"
+  },
+  {
+    "repository": "redhat-developer-vscode-yaml",
+    "relativePath": "src/json-schema-cache.ts",
+    "functionName": "putSchema",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/json-schema-cache.ts",
+    "status": "RaceCandidate",
+    "seed": 6710,
+    "path": "0:0",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "witness": {
+      "actual": {
+        "tags": [
+          "a",
+          null
+        ],
+        "persisted": [
+          "a",
+          null
+        ],
+        "errors": []
+      },
+      "expected": {
+        "tags": [
+          "a",
+          "b"
+        ],
+        "persisted": [
+          "a",
+          "b"
+        ],
+        "errors": []
+      },
+      "valid": false,
+      "baseline": {
+        "actual": {
+          "tags": [
+            "a",
+            "b"
+          ],
+          "persisted": [
+            "a",
+            "b"
+          ],
+          "errors": []
+        },
+        "expected": {
+          "tags": [
+            "a",
+            "b"
+          ],
+          "persisted": [
+            "a",
+            "b"
+          ],
+          "errors": []
+        },
+        "valid": true
+      },
+      "input": 0,
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "ensureDir"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 2,
+          "label": "ensureDir"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 4,
+          "label": "directory snapshot",
+          "outputValue": "[]"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 5,
+          "label": "persist metadata"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 3,
+          "label": "directory snapshot",
+          "outputValue": "[]"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 6,
+          "label": "write /fixture/schemas_cache/c142573054ccb51e727b4fe176c5f08c"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 8,
+          "label": "persist metadata"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 7,
+          "label": "persist metadata"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 9,
+          "label": "write /fixture/schemas_cache/775448a861c6dcca6c061eadeb60a7e2"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 10,
+          "label": "persist metadata"
+        }
+      ]
+    },
+    "batch": "runtime_batch3",
+    "testMode": "ControlledConcurrency",
+    "location": 45,
+    "observedConsequence": "Concurrent initialization removed schema metadata; expected tags a and b, observed a and missing b."
+  },
+  {
+    "repository": "microsoft-vscode-react-native",
+    "relativePath": "src/extension/exponent/exponentHelper.ts",
+    "functionName": "lazilyInitialize",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/exponent/exponentHelper.ts",
+    "status": "RaceCandidate",
+    "seed": 6710,
+    "path": "0:0",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "witness": {
+      "actual": [
+        false,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "valid": false,
+      "baseline": {
+        "actual": [
+          true,
+          true
+        ],
+        "expected": [
+          true,
+          true
+        ],
+        "valid": true
+      },
+      "input": 0,
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "preload dependency",
+          "outputValue": "0"
+        }
+      ]
+    },
+    "batch": "runtime_batch3",
+    "testMode": "ControlledConcurrency",
+    "location": 488,
+    "observedConsequence": "Concurrent caller returned before dependency preload completed."
+  },
+  {
+    "repository": "streetsidesoftware-vscode-spell-checker",
+    "relativePath": "packages/__utils/src/logFile.ts",
+    "functionName": "close",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/streetsidesoftware-vscode-spell-checker/packages/__utils/src/logFile.ts",
+    "status": "RaceCandidate",
+    "seed": 6710,
+    "path": "2:0",
+    "numRuns": 3,
+    "numShrinks": 1,
+    "witness": {
+      "actual": {
+        "written": false,
+        "error": true
+      },
+      "expected": {
+        "written": true,
+        "error": false
+      },
+      "valid": false,
+      "baseline": {
+        "actual": {
+          "written": true,
+          "error": false
+        },
+        "expected": {
+          "written": true,
+          "error": false
+        },
+        "valid": true
+      },
+      "input": 0,
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 2,
+          "label": "close completion"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "write completion"
+        }
+      ]
+    },
+    "batch": "runtime_batch3",
+    "testMode": "ControlledConcurrency",
+    "location": 55,
+    "observedConsequence": "Pending log write failed when close completed first under controlled file-handle scheduling."
+  },
+  {
+    "repository": "misogi-vscode-ruby-rubocop",
+    "relativePath": "src/taskQueue.ts",
+    "functionName": "kick",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/misogi-vscode-ruby-rubocop/src/taskQueue.ts",
+    "status": "NoRaceObserved",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0,
+    "batch": "runtime_batch3",
+    "testMode": "ControlledConcurrency"
+  },
+  {
+    "function": "Parser.SetRegex",
+    "file": "src/parser.ts",
+    "failed": true,
+    "numRuns": 3,
+    "seed": 6710,
+    "path": "2",
+    "numShrinks": 0,
+    "witness": {
+      "actual": {
+        "expression": "(\\/\\/)+( |\t)*(TODO)+(.*)",
+        "delimiter": "\\/\\/",
+        "ignoreFirstLine": true,
+        "supportedLanguage": true,
+        "isPlainText": false,
+        "highlightJSDoc": true
+      },
+      "expected": [
+        {
+          "expression": "(#)+( |\t)*(TODO)+(.*)",
+          "delimiter": "#",
+          "ignoreFirstLine": true,
+          "supportedLanguage": true,
+          "isPlainText": false,
+          "highlightJSDoc": true
+        },
+        {
+          "expression": "(\\/\\/)+( |\t)*(TODO)+(.*)",
+          "delimiter": "\\/\\/",
+          "ignoreFirstLine": false,
+          "supportedLanguage": true,
+          "isPlainText": false,
+          "highlightJSDoc": true
+        }
+      ],
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 2,
+          "label": "python",
+          "outputValue": "{\"lineComment\":\"#\"}"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "javascript",
+          "outputValue": "{\"lineComment\":\"//\"}"
+        }
+      ]
+    },
+    "error": "Error: Property failed by returning false",
+    "repository": "aaron-bond-better-comments",
+    "relativePath": "src/parser.ts",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/parser.ts",
+    "functionName": "Parser.SetRegex",
+    "status": "RaceCandidate",
+    "batch": "parser_race_pilot",
+    "testMode": "ControlledConcurrency",
+    "location": 238,
+    "observedConsequence": "Overlapping language configuration requests left JavaScript delimiter with Python ignoreFirstLine flag."
+  }
+]

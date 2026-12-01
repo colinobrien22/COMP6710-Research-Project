@@ -1,0 +1,35 @@
+# Original research dataset
+dataset/
+
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
+
+# VS Code local settings
+.vscode/
+# Local research working files
+logs/
+*.bak
+task3_caller_review.txt
+task3_priority_sources.txt
+task3_failure_functions.txt

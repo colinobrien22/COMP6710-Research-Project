@@ -1,0 +1,262 @@
+[
+  {
+    "repository": "microsoft-vscode-cmake-tools",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts",
+    "relativePath": "src/drivers/cmakeFileApi.ts",
+    "functionName": "loadConfigurationTargetMap",
+    "line": 445,
+    "async": true,
+    "awaits": 2,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": true,
+    "score": 7,
+    "parameters": [
+      {
+        "name": "replyPath",
+        "type": "string"
+      },
+      {
+        "name": "codeModelFileName",
+        "type": "string"
+      }
+    ],
+    "status": "NoRaceObserved",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 446,
+        "expression": "loadCodeModelContent(path.join(replyPath, codeModelFileName))"
+      },
+      {
+        "line": 451,
+        "expression": "Promise.all(codeModelContent.configurations.map(\n        config => loadAllTargetsForBuildTypeConfiguration(replyPath, buildDirectory, config)))"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0
+  },
+  {
+    "repository": "microsoft-vscode-cmake-tools",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts",
+    "relativePath": "src/drivers/cmakeFileApi.ts",
+    "functionName": "loadToolchains",
+    "line": 569,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "filename",
+        "type": "string"
+      }
+    ],
+    "status": "NoRaceObserved",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 570,
+        "expression": "tryReadFile(filename)"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0
+  },
+  {
+    "repository": "Microsoft-vscode-java-debug",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-debug/src/processTree.ts",
+    "relativePath": "src/processTree.ts",
+    "functionName": "getProcessTree",
+    "line": 20,
+    "async": true,
+    "awaits": 1,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "rootPid",
+        "type": "number"
+      }
+    ],
+    "status": "NoRaceObserved",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 27,
+        "expression": "getProcesses((pid: number, ppid: number, command: string, args: string) => {\r\n\t\t\tif (pid !== ppid) {\r\n\t\t\t\tmap.set(pid, new ProcessTreeNode(pid, ppid, command, args));\r\n\t\t\t}\r\n\t\t})"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0
+  },
+  {
+    "repository": "qjebbs-vscode-plantuml",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/qjebbs-vscode-plantuml/src/plantuml/intellisense/languageCompletion/index.ts",
+    "relativePath": "src/plantuml/intellisense/languageCompletion/index.ts",
+    "functionName": "LanguageCompletionItems",
+    "line": 11,
+    "async": true,
+    "awaits": 1,
+    "promise": true,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [],
+    "status": "RaceCandidate",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 17,
+        "expression": "getLanguageWords()"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution",
+    "seed": 6710,
+    "path": "0:0:0",
+    "numRuns": 1,
+    "numShrinks": 2,
+    "witness": {
+      "valid": false,
+      "actual": {
+        "dictionary": [
+          "word0_0",
+          "word1_0"
+        ],
+        "cache": [
+          "word1_0"
+        ],
+        "calls": 2
+      },
+      "expected": {
+        "dictionary": [
+          "word1_0"
+        ]
+      },
+      "inputs": [
+        0,
+        0
+      ],
+      "schedule": [
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 1,
+          "label": "language response 1",
+          "outputValue": "[{\"name\":\"word0_0\",\"label\":\"word0_0\",\"kind\":1}]"
+        },
+        {
+          "status": "resolved",
+          "schedulingType": "promise",
+          "taskId": 2,
+          "label": "language response 2",
+          "outputValue": "[{\"name\":\"word1_0\",\"label\":\"word1_0\",\"kind\":1}]"
+        }
+      ]
+    }
+  },
+  {
+    "repository": "shd101wyy-vscode-markdown-preview-enhanced",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/shd101wyy-vscode-markdown-preview-enhanced/src/vscode-fs.ts",
+    "relativePath": "src/vscode-fs.ts",
+    "functionName": "wrapVSCodeFSAsApi",
+    "line": 12,
+    "async": false,
+    "awaits": 7,
+    "promise": false,
+    "state": true,
+    "mutation": true,
+    "concurrent": false,
+    "score": 6,
+    "parameters": [
+      {
+        "name": "scheme",
+        "type": "string"
+      }
+    ],
+    "status": "NoRaceObserved",
+    "functionKind": "FunctionDeclaration",
+    "className": null,
+    "classExported": false,
+    "staticMethod": false,
+    "topLevel": true,
+    "exported": true,
+    "constructors": [],
+    "awaitSites": [
+      {
+        "line": 18,
+        "expression": "vscode.workspace.fs.stat(uri)"
+      },
+      {
+        "line": 30,
+        "expression": "vscode.workspace.fs.readFile(uri)"
+      },
+      {
+        "line": 39,
+        "expression": "vscode.workspace.fs.writeFile(uri, Buffer.from(data, encoding))"
+      },
+      {
+        "line": 42,
+        "expression": "vscode.workspace.fs.createDirectory(getUri(path, scheme))"
+      },
+      {
+        "line": 46,
+        "expression": "vscode.workspace.fs.readDirectory(uri)"
+      },
+      {
+        "line": 51,
+        "expression": "vscode.workspace.fs.stat(uri)"
+      },
+      {
+        "line": 62,
+        "expression": "vscode.workspace.fs.delete(getUri(path, scheme), {\r\n        recursive: true,\r\n      })"
+      }
+    ],
+    "reason": "Requires reviewed dependency controls and behavioral invariant before execution",
+    "seed": 6710,
+    "path": null,
+    "numRuns": 100,
+    "numShrinks": 0
+  }
+]

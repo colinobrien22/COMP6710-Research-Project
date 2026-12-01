@@ -1,0 +1,4144 @@
+{
+  "Repository": "stylelint-vscode-stylelint",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_1",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_1",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_2",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_2",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"@^RemIB|D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_3",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_3",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"&E%x !{\\\\&'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_4",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_4",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"Su3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_5",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_5",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_6",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_6",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\":3jV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_7",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_7",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_8",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_8",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_9",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_9",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_10",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_10",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_11",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_11",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"^u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_12",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_12",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"~ri;r^tp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_13",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_13",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"kkmru4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_14",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_14",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"yrA# \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_15",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_15",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"41\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_16",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_16",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"h+x \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_17",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_17",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"LM\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_18",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_18",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"Hpq^LR3sB|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_19",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_19",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\":]~)W(d[5\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_20",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_20",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"DmL\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_21",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_21",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"N1'Avy\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_22",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_22",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"qVG{#;Ni\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_23",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_23",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"caller\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_24",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_24",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_25",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_25",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"@V9w\\\";\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_26",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_26",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_27",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_27",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"4U3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_28",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_28",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"G3Em\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_29",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_29",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"'~;b\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_30",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_30",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_31",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_31",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"}q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_32",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_32",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"Ev4PM44\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_33",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_33",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_34",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_34",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"lji\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_35",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_35",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"3WDUSc4kt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_36",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_36",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"fn6d<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_37",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_37",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_38",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_38",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_39",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_39",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"{\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_40",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_40",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"}^tm`XE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_41",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_41",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_42",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_42",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"Q%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_43",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_43",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_44",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_44",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"@42ZAe\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_45",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_45",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"FHf|t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_46",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_46",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_47",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_47",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"%t1FhMk\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_48",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_48",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"CdQxo\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_49",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_49",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"$w{59\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_50",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_50",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"V\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_51",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_51",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_52",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_52",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"b_RXb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_53",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_53",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_54",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_54",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"CA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_55",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_55",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"na0W3QS\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_56",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_56",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_57",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_57",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_58",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_58",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"4Y N)wL\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_59",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_59",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_60",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_60",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_61",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_61",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"6\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_62",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_62",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"3?^h:zt,m\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_63",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_63",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"0\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_64",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_64",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_65",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_65",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"f y?x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_66",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_66",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_67",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_67",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_68",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_68",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\".%_;P%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_69",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_69",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"J.\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_70",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_70",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"i*Qf\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_71",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_71",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"6#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_72",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_72",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"W/@lC4:&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_73",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_73",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"C[DCFf#q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_74",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_74",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"g8%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_75",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_75",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"||$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_76",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_76",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"al\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_77",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_77",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"8^q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_78",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_78",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"7kI\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_79",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_79",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"VEL\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_80",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_80",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"ur=]+(a\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_81",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_81",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"/!&!%VS?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_82",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_82",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\" toSQ#?len\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_83",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_83",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"&r\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_84",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_84",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"tvfq\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_85",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_85",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"Y^~=<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_86",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_86",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_87",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_87",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"S*f0oehO\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_88",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_88",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_89",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_89",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_90",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_90",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_91",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_91",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"S9~z3C\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_92",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_92",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"{+**=)?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_93",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_93",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"P$D*t!6&?_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_94",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_94",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"Lp95<{hI$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_95",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_95",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"HA'-+w\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_96",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_96",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\".Dcmp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_97",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_97",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"#2r\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_98",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_98",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_99",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_99",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"[undefined]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_100",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "startPath"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "TestCaseName": "findPackageRoot_100",
+      "FunctionName": "findPackageRoot",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: Promise<string | undefined>",
+      "ProvidedValue": "\"zR\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "rootFile"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_1",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_2",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_3",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_4",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_5",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_6",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_7",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_8",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_9",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_10",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_11",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_12",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_13",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_14",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_15",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_16",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_17",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_18",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_19",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_20",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_21",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_22",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_23",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_24",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_25",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_26",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_27",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_28",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_29",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_30",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_31",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_32",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_33",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_34",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_35",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_36",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_37",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_38",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_39",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_40",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_41",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_42",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_43",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_44",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_45",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_46",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_47",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_48",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_49",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_50",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_51",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_52",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_53",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_54",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_55",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_56",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_57",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_58",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_59",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_60",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_61",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_62",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_63",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_64",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_65",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_66",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_67",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_68",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_69",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_70",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_71",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_72",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_73",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_74",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_75",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_76",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_77",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_78",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_79",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_80",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_81",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_82",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_83",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_84",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_85",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_86",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_87",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_88",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_89",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_90",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_91",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_92",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_93",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_94",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_95",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_96",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_97",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_98",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_99",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "TestCaseName": "upperCaseFirstChar_100",
+      "FunctionName": "upperCaseFirstChar",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "str"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/__mocks__/child_process.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/__mocks__/fs/promises.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/__mocks__/os.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/__mocks__/path.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/__mocks__/vscode-languageserver/node.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/scripts/bundle.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/scripts/enforce-unit-tests-per-file.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/extension/__tests__/extension.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/extension/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/extension/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/extension/start-server.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/extension/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/__tests__/create-logger.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/__tests__/server.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/create-logger.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/__tests__/auto-fix.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/__tests__/code-action.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/__tests__/completion.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/__tests__/formatter.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/__tests__/old-stylelint-warning.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/__tests__/validator.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/auto-fix.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/code-action.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/completion.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/formatter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/old-stylelint-warning.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/modules/validator.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/server.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/server/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/__mocks__/processes.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/__tests__/errors.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/__tests__/iterables.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/__tests__/processes.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/__tests__/sets.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/__tests__/strings.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/documents/__tests__/create-text-edits.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/documents/__tests__/get-disable-type.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/documents/__tests__/get-fixes.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/documents/__tests__/get-workspace-folder.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/documents/create-text-edits.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/documents/get-disable-type.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/documents/get-fixes.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/documents/get-workspace-folder.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/documents/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/errors.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/functions/__tests__/get-first-return-value.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/functions/__tests__/lazy-call.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/functions/get-first-return-value.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/functions/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/functions/lazy-call.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/iterables.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/logging/__tests__/error-formatter.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/logging/__tests__/get-log-function.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/logging/__tests__/language-server-formatter.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/logging/__tests__/language-server-transport.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/logging/error-formatter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/logging/get-log-function.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/logging/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/logging/language-server-formatter.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/logging/language-server-transport.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/__tests__/command-manager.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/__tests__/create-disable-completion-item.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/__tests__/create-disable-rule-file-code-action.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/__tests__/create-disable-rule-line-code-action.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/__tests__/display-error.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/__tests__/notification-manager.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/__tests__/rule-code-actions-collection.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/command-manager.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/create-disable-completion-item.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/create-disable-rule-file-code-action.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/create-disable-rule-line-code-action.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/display-error.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/notification-manager.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/rule-code-actions-collection.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/lsp/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/objects/__tests__/is-object.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/objects/__tests__/merge-assign.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/objects/__tests__/merge-options-with-defaults.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/objects/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/objects/is-object.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/objects/merge-assign.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/objects/merge-options-with-defaults.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/__tests__/find-package-root.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/__tests__/global-path-resolver.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/__tests__/stylelint-resolver.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/find-package-root.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: Promise<string | undefined>",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/global-path-resolver.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/stylelint-resolver.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/packages/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/processes.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/sets.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/strings.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: string",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/__tests__/build-stylelint-options.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/__tests__/disable-metadata-lookup-table.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/__tests__/formatting-options-to-rules.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/__tests__/get-disable-diagnostic-rule.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/__tests__/is-disable-report-rule.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/__tests__/process-linter-result.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/__tests__/stylelint-runner.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/__tests__/types.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/__tests__/warning-to-diagnostic.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/build-stylelint-options.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/disable-metadata-lookup-table.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/formatting-options-to-rules.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/get-disable-diagnostic-rule.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/index.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/is-disable-report-rule.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/process-linter-result.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/stylelint-runner.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/types.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/stylelint/warning-to-diagnostic.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/src/utils/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/code-actions.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/config-basedir.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/config-file.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/custom-syntax.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/format.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/ignore-disables.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/ignore.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/lint.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/report-descriptionless-disables.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/report-invalid-scope-disables.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/report-needless-disables.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/restart.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/stylelint-resolution.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/__tests__/validate.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/e2e/helpers.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/integration/connection-manager.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/integration/server/__tests__/initialization.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/integration/setup.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/integration/stylelint-vscode/test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/mockSystemErrors.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/unit/server-mocks.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/stylelint-vscode-stylelint/test/unit/setup.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

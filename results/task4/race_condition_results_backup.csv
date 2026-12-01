@@ -1,0 +1,2 @@
+FilePath,Found,Location,ObservedConsequence
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/parser.ts,Y,238,Concurrent SetRegex calls produced a JavaScript comment delimiter with Python ignoreFirstLine behavior.

@@ -1,0 +1,1353 @@
+{
+  "Repository": "rust-lang-vscode-rust",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/rustup.ts",
+      "TestCaseName": "parseActiveToolchain_1",
+      "FunctionName": "parseActiveToolchain",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "Error: couldn't find active toolchains",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "rustupOutput"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/rustup.ts",
+      "TestCaseName": "parseActiveToolchain_2",
+      "FunctionName": "parseActiveToolchain",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "Error: couldn't find active toolchains",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "rustupOutput"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_1",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_2",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"^ \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_3",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"|QsTGA*:_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_4",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"UNe6{kUie1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_5",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_6",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_7",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"$L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_8",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_9",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"hO^/WDM~!-\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_10",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"NAB`G\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_11",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"+\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_12",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"9}xRz3%j}y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_13",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"UG1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_14",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"'K\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_15",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_16",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"{8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_17",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"3#Cd\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_18",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_19",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_20",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"_*R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_21",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"Jm.jUeQ\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_22",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"apply\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_23",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"u\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_24",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"+@_v]ZtMV&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_25",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"#GKC\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_26",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"T3& keQ\\\\\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_27",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"u9db(C4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_28",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"Qp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_29",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"Le@<I\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_30",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"h\\\\qymdt<F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_31",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"<zE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_32",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"cy<\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_33",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"<=%B$]l\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_34",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"G2i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_35",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\" }~#\\\\\\\"4y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_36",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"rW|Sx<,64\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_37",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"?aCc%/w?\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_38",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"u`N@]\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_39",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_40",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"rz\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_41",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"D%R\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_42",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"PE\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_43",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"V6eFgp\\\"Ix\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_44",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_45",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"yz\\\\rvKSb\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_46",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\" gFUt\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_47",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"xx \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_48",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"/(p*{O\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_49",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"tZg.%\\\"$%D\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_50",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"^HDgh.nSp\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_51",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_52",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\")\\\\4:o4\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_53",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"PZV\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_54",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"i\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_55",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"JABhj4$&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_56",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_57",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_58",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"v.&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_59",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"-'ne{m&\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_60",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_61",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"D{ t\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_62",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"AEaN>A$SA\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_63",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_64",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_65",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"92;\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_66",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"G$ETw8\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_67",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"%\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_68",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"%U\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_69",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"t'\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_70",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\" \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_71",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"~V'UZ3\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_72",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"z\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_73",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"P$\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_74",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_75",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"!\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_76",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_77",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\":|54#?}r \"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_78",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_79",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"/$N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_80",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"h{L\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_81",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"V|\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_82",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"~\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_83",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"[&RT;Q\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_84",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"5x\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_85",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"^9d:P\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_86",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"zwnw&}\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_87",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"!V0WO]Q!#\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_88",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\".@!u_\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_89",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"y\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_90",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"isProtot\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_91",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"ON%-a[(\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_92",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"y&8xi\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_93",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"P$y~@m'N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_94",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"s1\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_95",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"+2N\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_96",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_97",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"V3O-%&F\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_98",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"M\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_99",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"ELN\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "TestCaseName": "startSpinner_100",
+      "FunctionName": "startSpinner",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: void",
+      "ProvidedValue": "\"bind\"",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "message"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/ast_inspector.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported function name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/client.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/commands.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/config.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported function name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/ctx.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/debug.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/inlay_hints.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Ambiguous source location; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/lsp_ext.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/main.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Ambiguous source location; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/net.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/persistent_state.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/run.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/snippets.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/tasks.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/toolchain.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Ambiguous source location; Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/src/util.ts",
+      "Status": "SetupFailure",
+      "Reason": "assert: Error: Compiled module not found",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/tests/runTests.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/tests/unit/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/tests/unit/launch_config.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/rust-analyzer/editors/code/tests/unit/runnable_env.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/configuration.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Lifecycle or constructor requires context; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/net.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/providers/signatureHelpProvider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/rls.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/rustAnalyzer.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/rustup.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: string",
+      "Cases": 2
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/spinner.ts",
+      "Status": "Tested",
+      "Reason": "Return type contract: void",
+      "Cases": 100
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/tasks.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/utils/observable.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/utils/workspace.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/test/runTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/test/suite/extension.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/test/suite/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/test/suite/rustup.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/rustup.ts",
+      "FunctionName": "parseActiveToolchain",
+      "seed": 6710,
+      "path": "0:0",
+      "counterexample": "[[\"\"]]",
+      "numRuns": 1,
+      "numShrinks": 1,
+      "ExpectedValue": "Return type contract: string"
+    }
+  ]
+}

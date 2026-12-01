@@ -1,0 +1,22 @@
+[
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/utils.ts",
+    "FunctionName": "objectEquals",
+    "seed": 6710,
+    "path": "0:0:0:0:0",
+    "counterexample": "[{\"a\":0}]",
+    "numRuns": 1,
+    "numShrinks": 4,
+    "ExpectedValue": "Reflexivity: objectEquals(obj,obj) returns true"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Binaryify-OneDark-Pro/src/helpers/message.ts",
+    "FunctionName": "changelogMessage",
+    "seed": 6710,
+    "path": "0",
+    "counterexample": "[[]]",
+    "numRuns": 1,
+    "numShrinks": 0,
+    "ExpectedValue": "Return type contract: Promise<boolean>"
+  }
+]

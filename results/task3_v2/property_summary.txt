@@ -1,0 +1,10 @@
+Repositories processed: 115
+Test cases: 21402
+ExcludedTestSource: 1177
+NoFunction: 590
+NotExecuted: 247
+PropertyFailed: 63
+SetupFailure: 72
+Tested: 205
+Timeout: 7
+Unsupported: 2353

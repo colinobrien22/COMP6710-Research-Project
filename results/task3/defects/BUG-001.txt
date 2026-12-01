@@ -1,0 +1,20 @@
+Defect ID: BUG-001
+Repository: AlexCovizzi-vscode-sqlite
+File: src/resultview/html/src/utils.ts
+Function: objectEquals
+Fault Location: Line 7
+Testing Method: Property-Based Testing
+Property: Reflexivity
+Seed: 6710
+Configured Runs: 100
+Runs Before Failure: 1
+Shrinks: 4
+Counterexample Path: 0:0:0:0:0
+Counterexample: {"a":0}
+Expected Value: true
+Actual Value: false
+Failure Category: LogicalError
+Error: Property failed by returning false
+Root Cause: for...in iterates over array indices
+instead of actual object keys.
+Status: Confirmed

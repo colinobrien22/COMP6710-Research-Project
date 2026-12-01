@@ -1,0 +1,926 @@
+{
+  "Repository": "microsoft-vscode-cmake-tools",
+  "Status": "SetupFailure",
+  "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+  "rows": [],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/.github/actions/api/api.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/.github/actions/api/octokit.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/.github/actions/common/action.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/.github/actions/common/actionBase.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/.github/actions/common/utils.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/.github/actions/locker/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/.github/actions/locker/locker.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/.github/actions/staleCloser/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/.github/actions/staleCloser/staleCloser.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/api.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/cache.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/cmakeBuildRunner.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/cmakeExecutable.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/cmakeProject.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/cmakeTaskProvider.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/codePageTable.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/compilationDatabase.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/config.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/contextKeyExpr.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/coverage.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/cpack.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/cpptools.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/ctest.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/debug/cmakeDebugger/cmakeDebuggerTelemetry.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/debug/cmakeDebugger/debugAdapterNamedPipeServerDescriptorFactory.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/debug/cmakeDebugger/debugConfigurationProvider.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/debug/cmakeDebugger/debuggerConfigureDriver.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/debug/cmakeDebugger/debuggerScriptDriver.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/debug/debugger.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/diagnostics/build.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/diagnostics/cmake.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/diagnostics/collections.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/diagnostics/diab.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/diagnostics/gcc.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/diagnostics/ghs.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/diagnostics/gnu-ld.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/diagnostics/iar.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/diagnostics/msvc.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/diagnostics/util.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/dirty.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeDriver.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApiDriver.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeLegacyDriver.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeServerClient.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeServerDriver.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/codeModel.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/drivers.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/environmentVariables.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/expand.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/extension.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/installs/visualStudio.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/kits/kit.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/kits/kitsController.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/kits/variant.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/languageServices/languageServiceData.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/logging.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/paths.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/pr.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/presets/preset.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/presets/presetsController.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/presets/presetsParser.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/proc.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/projectController.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/prop.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/rollbar.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/schema.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/shlex.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/state.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/status.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/strand.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/telemetry.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/triple.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/ui/cacheView.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/ui/pinnedCommands.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/ui/projectOutline/projectOutline.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/ui/projectOutline/targetsViewCodeModel.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/ui/projectStatus.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/ui/util.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/util.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/workflow.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/workspace.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/multi-root-UI/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/multi-root-UI/runTest.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/multi-root-UI/test/configure-and-build.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/multi-root-UI/test/debugger.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/multi-root-UI/test/variant-envs.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/single-root-UI/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/single-root-UI/runTest.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/single-root-UI/test/configure-and-build-kits.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/single-root-UI/test/configure-and-build-presets.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/single-root-UI/test/coverage.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/single-root-UI/test/debugger-kits.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/single-root-UI/test/debugger-presets.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/single-root-UI/test/envs-kits.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/single-root-UI/test/envs-presets.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/single-root-UI/test/include-presets.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/successful-build/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/successful-build/runTest.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/successful-build/test/cmake.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/successful-build/test/configure-and-build.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/successful-build/test/debugger.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/successful-build/test/environment.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/successful-build/test/scan_kits.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/successful-build/test/toolchain.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/successful-build/test/variable-substitution.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/end-to-end-tests/successful-build/test/variant-envs.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/helpers/cmake/build-directory-helper.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/helpers/cmake/project-root-helper.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/helpers/test/default-environment.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/helpers/testprogram/test-program-result.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/helpers/vscodefake/extensioncontext.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/helpers/vscodefake/memento.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/helpers/vscodefake/quick-picker.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/integration-tests/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/integration-tests/presets/validation.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/integration-tests/runTest.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/smoke/badProject/badProject.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/smoke/badProject/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/smoke/badProject/runTest.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/smoke/goodProject/goodProject.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/smoke/goodProject/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/smoke/goodProject/runTest.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/smoke/noCtest/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/smoke/noCtest/noCtest.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/smoke/noCtest/runTest.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/smoke/smoke.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/backend/environment.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/backend/strand.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/cache.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/config.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/coverage.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/cpptools.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/ctest.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/debugger.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/diagnostics.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/dirty.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/driver/cmakeFileApiDriver.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/driver/cmakeServerDriver.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/driver/driver-codemodel-tests.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/driver/driver-test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/kit-scan.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/kitmanager.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/pii.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/presets/presets.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/runTest.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/select-debugger.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/shlex.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/unit-tests/util.test.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/test/util.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/tools/pr-creator/src/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/tools/product-icon-font-generator/src/index.ts",
+      "Status": "NotExecuted",
+      "Reason": "Failed: ['exec', '-w', '/workspace', 'comp6710-pbt-18384be83a', 'yarn']",
+      "Cases": 0
+    }
+  ]
+}

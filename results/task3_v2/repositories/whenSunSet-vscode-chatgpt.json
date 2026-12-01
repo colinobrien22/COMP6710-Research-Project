@@ -1,0 +1,57 @@
+{
+  "Repository": "whenSunSet-vscode-chatgpt",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/whenSunSet-vscode-chatgpt/src/abstract-chatgpt-api.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/whenSunSet-vscode-chatgpt/src/chatgpt-view-provider.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/whenSunSet-vscode-chatgpt/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Ambiguous source location; Requires instance state, closure, instrumentation or export resolution; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/whenSunSet-vscode-chatgpt/src/test/runTest.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/whenSunSet-vscode-chatgpt/src/test/suite/extension.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/whenSunSet-vscode-chatgpt/src/test/suite/index.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/whenSunSet-vscode-chatgpt/src/types.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/whenSunSet-vscode-chatgpt/src/utils.ts",
+      "Status": "SetupFailure",
+      "Reason": "markdownToText: Error [ERR_REQUIRE_ESM]: require() of ES Module /workspace/node_modules/remark/index.js from /workspace/.comp6710-compiled/utils.js not supported.; isRelevantRequest: Error [ERR_REQUIRE_ESM]: require() of ES Module /workspace/node_modules/remark/index.js from /workspace/.comp6710-compiled/utils.js not supported.",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

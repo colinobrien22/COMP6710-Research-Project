@@ -1,0 +1,13 @@
+FilePath,Found,Location,ObservedConsequence
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Dart-Code-Dart-Code/src/extension/lsp/test_discoverer.ts,N,NA,NA
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-debug/src/processTree.ts,N,NA,NA
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/aaron-bond-better-comments/src/parser.ts,Y,238,Overlapping language configuration requests left JavaScript delimiter with Python ignoreFirstLine flag.
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-cmake-tools/src/drivers/cmakeFileApi.ts,N,NA,NA
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-hexeditor/shared/hexDiffModel.ts,N,NA,NA
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-livepreview/src/manager.ts,Y,588,Two distinct server groupings were created for the same workspace; only one map entry remained.
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/exponent/exponentHelper.ts,Y,488,Concurrent caller returned before dependency preload completed.
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/misogi-vscode-ruby-rubocop/src/taskQueue.ts,N,NA,NA
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/qjebbs-vscode-plantuml/src/plantuml/intellisense/languageCompletion/index.ts,Y,17,Overlapping initialization left dictionary and completion cache inconsistent.
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/json-schema-cache.ts,Y,45,"Concurrent initialization removed schema metadata; expected tags a and b, observed a and missing b."
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/shd101wyy-vscode-markdown-preview-enhanced/src/vscode-fs.ts,N,NA,NA
+/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/streetsidesoftware-vscode-spell-checker/packages/__utils/src/logFile.ts,Y,55,Pending log write failed when close completed first under controlled file-handle scheduling.

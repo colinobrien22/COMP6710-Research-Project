@@ -1,0 +1,228 @@
+{
+  "Repository": "serayuzgur-crates",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/api/sparse-index-server.ts",
+      "TestCaseName": "isSparseCompatible_1",
+      "FunctionName": "isSparseCompatible",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<boolean>",
+      "ProvidedValue": "\"x\"",
+      "ErrorMessage": "TypeError: Invalid URL",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "indexServerURL"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/api/sparse-index-server.ts",
+      "TestCaseName": "isSparseCompatible_2",
+      "FunctionName": "isSparseCompatible",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: Promise<boolean>",
+      "ProvidedValue": "\"\"",
+      "ErrorMessage": "TypeError: Invalid URL",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "indexServerURL"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/providers/autoCompletion.ts",
+      "TestCaseName": "sortText_1",
+      "FunctionName": "sortText",
+      "Status": "Failed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "-7e-323",
+      "ErrorMessage": "RangeError: Invalid count value: -1",
+      "FailureCategory": "UnclassifiedException",
+      "InputParamater": "i"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/providers/autoCompletion.ts",
+      "TestCaseName": "sortText_2",
+      "FunctionName": "sortText",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "0",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "i"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/providers/autoCompletion.ts",
+      "TestCaseName": "sortText_3",
+      "FunctionName": "sortText",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "-3.5e-323",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "i"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/providers/autoCompletion.ts",
+      "TestCaseName": "sortText_4",
+      "FunctionName": "sortText",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "-5.4e-323",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "i"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/providers/autoCompletion.ts",
+      "TestCaseName": "sortText_5",
+      "FunctionName": "sortText",
+      "Status": "Passed",
+      "ExpectedValue": "Return type contract: string",
+      "ProvidedValue": "-6.4e-323",
+      "ErrorMessage": "",
+      "FailureCategory": "",
+      "InputParamater": "i"
+    }
+  ],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/api/crateMetadatas.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/api/crates-index-server.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/api/sparse-index-server.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: Promise<boolean>",
+      "Cases": 2
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/core/DecorationText.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/core/Dependency.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/core/Item.ts",
+      "Status": "NoFunction",
+      "Reason": "No function body discovered",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/core/fetcher.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/core/listener.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Lifecycle or constructor requires context",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/providers/autoCompletion.ts",
+      "Status": "PropertyFailed",
+      "Reason": "Return type contract: string",
+      "Cases": 5
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/providers/quickActions.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/providers/quickFill.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/semver/compareVersions.ts",
+      "Status": "Unsupported",
+      "Reason": "Requires instance state, closure, instrumentation or export resolution; Unsupported function name; Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/semver/semverUtils.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/test/toml/parse.test.ts",
+      "Status": "ExcludedTestSource",
+      "Reason": "Test infrastructure or fixture",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/toml/commands.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/toml/parser.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/ui/decoration.ts",
+      "Status": "Unsupported",
+      "Reason": "No supported randomized input/return oracle or side-effect-sensitive name; Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution; Ambiguous source location",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/ui/decorator.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Requires instance state, closure, instrumentation or export resolution",
+      "Cases": 0
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/ui/status-bar.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/api/sparse-index-server.ts",
+      "FunctionName": "isSparseCompatible",
+      "seed": 6710,
+      "path": "0:0",
+      "counterexample": "[[\"\"]]",
+      "numRuns": 1,
+      "numShrinks": 1,
+      "ExpectedValue": "Return type contract: Promise<boolean>"
+    },
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/providers/autoCompletion.ts",
+      "FunctionName": "sortText",
+      "seed": 6710,
+      "path": "0",
+      "counterexample": "[[-7e-323]]",
+      "numRuns": 1,
+      "numShrinks": 0,
+      "ExpectedValue": "Return type contract: string"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "function": "Parser.SetRegex",
+  "file": "src/parser.ts",
+  "failed": true,
+  "numRuns": 3,
+  "seed": 6710,
+  "path": "2",
+  "numShrinks": 0,
+  "witness": {
+    "actual": {
+      "expression": "(\\/\\/)+( |\t)*(TODO)+(.*)",
+      "delimiter": "\\/\\/",
+      "ignoreFirstLine": true,
+      "supportedLanguage": true,
+      "isPlainText": false,
+      "highlightJSDoc": true
+    },
+    "expected": [
+      {
+        "expression": "(#)+( |\t)*(TODO)+(.*)",
+        "delimiter": "#",
+        "ignoreFirstLine": true,
+        "supportedLanguage": true,
+        "isPlainText": false,
+        "highlightJSDoc": true
+      },
+      {
+        "expression": "(\\/\\/)+( |\t)*(TODO)+(.*)",
+        "delimiter": "\\/\\/",
+        "ignoreFirstLine": false,
+        "supportedLanguage": true,
+        "isPlainText": false,
+        "highlightJSDoc": true
+      }
+    ],
+    "schedule": [
+      {
+        "status": "resolved",
+        "schedulingType": "promise",
+        "taskId": 2,
+        "label": "python",
+        "outputValue": "{\"lineComment\":\"#\"}"
+      },
+      {
+        "status": "resolved",
+        "schedulingType": "promise",
+        "taskId": 1,
+        "label": "javascript",
+        "outputValue": "{\"lineComment\":\"//\"}"
+      }
+    ]
+  },
+  "error": "Error: Property failed by returning false"
+}

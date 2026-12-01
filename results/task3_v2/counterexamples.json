@@ -1,0 +1,702 @@
+[
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/AlexCovizzi-vscode-sqlite/src/resultview/html/src/utils.ts",
+    "FunctionName": "objectEquals",
+    "seed": 6710,
+    "path": "0:0:0:0:0",
+    "counterexample": "[{\"a\":0}]",
+    "numRuns": 1,
+    "numShrinks": 4,
+    "ExpectedValue": "Reflexivity: objectEquals(obj,obj) returns true"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/ChristianKohler-NpmIntellisense/src/util.ts",
+    "FunctionName": "readFilesFromDir",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string[]>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Dart-Code-Dart-Code/src/extension/analysis/analyzer_snippet_text_edits.ts",
+    "FunctionName": "compensateForVsCodeIndenting",
+    "seed": 6710,
+    "path": "0:0:2:0:0:0:0:0:3:1:0:0:0:0:0:3:0:2:0:0:0:3:0:2:0:0:0:3:0:2:0:0:0:3:0:2:0:1:0",
+    "counterexample": "[[\"\",32767]]",
+    "numRuns": 1,
+    "numShrinks": 38,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Dart-Code-Dart-Code/src/shared/utils/debug.ts",
+    "FunctionName": "getDebugAdapterPort",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: number"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/KnisterPeter-vscode-github/src/git.ts",
+    "FunctionName": "parseGitProviderUrl",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string[]"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azurecli/src/utils.ts",
+    "FunctionName": "realpath",
+    "seed": 6710,
+    "path": "0:1",
+    "counterexample": "[[\" \"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsole.ts",
+    "FunctionName": "resetConsole",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/cloudConsole/cloudConsoleUtils.ts",
+    "FunctionName": "logAttemptingToReachUrlMessage",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: void"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-azureresourcegroups/src/tree/tenants/registerTenantTree.ts",
+    "FunctionName": "setUnselectedTenants",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[[]]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-chrome-debug-core/src/chrome/chromeDebugAdapter.ts",
+    "FunctionName": "getReadonlyOrigin",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-chrome-debug-core/src/sourceMaps/sourceMapFactory.ts",
+    "FunctionName": "getInlineSourceMapContents",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-chrome-debug-core/src/transformers/eagerSourceMapTransformer.ts",
+    "FunctionName": "findSourceMapUrl",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-debug/src/languageServerPlugin.ts",
+    "FunctionName": "detectPreviewFlag",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<boolean>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-pack/src/copilot/inspect/index.ts",
+    "FunctionName": "waitUntilExtensionsActivated",
+    "seed": 6710,
+    "path": "0:1:1",
+    "counterexample": "[[[\"\"],\"[undefined]\"]]",
+    "numRuns": 1,
+    "numShrinks": 2,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-pack/src/daemon/serverLog/logUtils.ts",
+    "FunctionName": "logsForLatestSession",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-pack/src/recommendation/index.ts",
+    "FunctionName": "validateAndRecommendExtension",
+    "seed": 6710,
+    "path": "0:0:0",
+    "counterexample": "[[\"\",\"\",\"[undefined]\"]]",
+    "numRuns": 1,
+    "numShrinks": 2,
+    "ExpectedValue": "Return type contract: Promise<boolean>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-pack/src/utils/index.ts",
+    "FunctionName": "recommendExtension",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-java-pack/src/utils/scheduler.ts",
+    "FunctionName": "scheduleAction",
+    "seed": 6710,
+    "path": "0:0:0",
+    "counterexample": "[[\"\",\"[undefined]\",\"[undefined]\"]]",
+    "numRuns": 1,
+    "numShrinks": 2,
+    "ExpectedValue": "Return type contract: Promise<string>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-makefile-tools/src/configuration.ts",
+    "FunctionName": "setCurrentMakefileConfiguration",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Microsoft-vscode-spring-initializr/src/Utils/index.ts",
+    "FunctionName": "readFileFromExtensionRoot",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/NilsJPWerner-autoDocstring/src/docstring/get_template.ts",
+    "FunctionName": "getTemplate",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/NilsJPWerner-autoDocstring/src/parse/docstring_is_closed.ts",
+    "FunctionName": "docstringIsClosed",
+    "seed": 6710,
+    "path": "0:0:1:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:1:1",
+    "counterexample": "[[\"\",5e-324,0,\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 66,
+    "ExpectedValue": "Return type contract: boolean"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/NilsJPWerner-autoDocstring/src/parse/get_body.ts",
+    "FunctionName": "getBody",
+    "seed": 6710,
+    "path": "1:0:1:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0",
+    "counterexample": "[[\"\",-5e-324]]",
+    "numRuns": 2,
+    "numShrinks": 62,
+    "ExpectedValue": "Return type contract: string[]"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/NilsJPWerner-autoDocstring/src/parse/get_docstring_indentation.ts",
+    "FunctionName": "getDocstringIndentation",
+    "seed": 6710,
+    "path": "0:0:1:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:1",
+    "counterexample": "[[\"\",5e-324,\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 65,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/NilsJPWerner-autoDocstring/src/parse/guess_type.ts",
+    "FunctionName": "guessType",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/NilsJPWerner-autoDocstring/src/parse/valid_docstring_prefix.ts",
+    "FunctionName": "validDocstringPrefix",
+    "seed": 6710,
+    "path": "0:0:1:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:1:1",
+    "counterexample": "[[\"\",5e-324,0,\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 66,
+    "ExpectedValue": "Return type contract: boolean"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/REditorSupport-vscode-R/src/liveShare/shareSession.ts",
+    "FunctionName": "updateGuestRequest",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",\"[undefined]\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/REditorSupport-vscode-R/src/liveShare/virtualDocs.ts",
+    "FunctionName": "openVirtualDoc",
+    "seed": 6710,
+    "path": "1:0:1:0:1:1:1",
+    "counterexample": "[[\"\",\" \",false,false,0]]",
+    "numRuns": 2,
+    "numShrinks": 6,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/REditorSupport-vscode-R/src/rstudioapi.ts",
+    "FunctionName": "replaceTextInCurrentSelection",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/index.ts",
+    "FunctionName": "getAllClassNames",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string[]>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/clinyong-vscode-css-modules/src/utils/path.ts",
+    "FunctionName": "findImportModule",
+    "seed": 6710,
+    "path": "18:1:0:5",
+    "counterexample": "[[\"\",\"(\"]]",
+    "numRuns": 19,
+    "numShrinks": 3,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/danielpinto8zz6-c-cpp-compile-run/src/utils/prompt-utils.ts",
+    "FunctionName": "promptFlags",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/dotnet-vscode-dotnet-pack/src/utils/scheduler.ts",
+    "FunctionName": "scheduleAction",
+    "seed": 6710,
+    "path": "0:0:0",
+    "counterexample": "[[\"\",\"[undefined]\",\"[undefined]\"]]",
+    "numRuns": 1,
+    "numShrinks": 2,
+    "ExpectedValue": "Return type contract: Promise<string>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/juanfranblanco-vscode-solidity/src/client/settingsService.ts",
+    "FunctionName": "getExplorerEtherscanBasedApiKey",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/kisstkondoros-gutter-preview/src/util/fileutil.ts",
+    "FunctionName": "getFilesize",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-docker/src/debugging/netSdk/NetSdkDebugHelper.ts",
+    "FunctionName": "normalizeAppOutput",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",false]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-docker/src/debugging/netcore/AspNetSslHelper.ts",
+    "FunctionName": "exportCertificateIfNecessary",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-docker/src/scaffolding/wizard/ScaffoldFileStep.ts",
+    "FunctionName": "scanUpwardForFile",
+    "seed": 6710,
+    "path": "0:1",
+    "counterexample": "[[\" \",\"[undefined]\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-docker/src/tasks/netcore/NetCoreTaskHelper.ts",
+    "FunctionName": "isWebApp",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<boolean>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-docker/src/telemetry/surveys/SurveyManager.ts",
+    "FunctionName": "surveyOpen",
+    "seed": 6710,
+    "path": "2:1:0:1:8",
+    "counterexample": "[[\" :\"]]",
+    "numRuns": 3,
+    "numShrinks": 4,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-docker/src/tree/getThemedIconPath.ts",
+    "FunctionName": "getIconPath",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-docker/src/utils/azureUtils.ts",
+    "FunctionName": "getResourceGroupFromId",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-docker/src/utils/httpRequest.ts",
+    "FunctionName": "streamToFile",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-livepreview/src/utils/pathUtil.ts",
+    "FunctionName": "EscapePathParts",
+    "seed": 6710,
+    "path": "11:1:1:4",
+    "counterexample": "[[\"%\"]]",
+    "numRuns": 12,
+    "numShrinks": 3,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/common/downloadHelper.ts",
+    "FunctionName": "downloadExpoGo",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/common/hostPlatform.ts",
+    "FunctionName": "setEnvironmentVariable",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\",\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/common/node/request.ts",
+    "FunctionName": "request",
+    "seed": 6710,
+    "path": "0:0:0",
+    "counterexample": "[[\"\",\"[undefined]\",\"[undefined]\"]]",
+    "numRuns": 1,
+    "numShrinks": 2,
+    "ExpectedValue": "Return type contract: Promise<string>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/common/targetPlatformHelper.ts",
+    "FunctionName": "checkTargetPlatformSupport",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: void"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/appLauncher.ts",
+    "FunctionName": "getNodeModulesRootByProjectPath",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/exponent/exponentHelper.ts",
+    "FunctionName": "mapFacebookReactNativeVersionToExpoVersion",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string | null>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/exponent/xdlInterface.ts",
+    "FunctionName": "startExponentServer",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/macos/macOSPlatform.ts",
+    "FunctionName": "terminateMacOSapp",
+    "seed": 6710,
+    "path": "2:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 3,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/mobileTargetManager.ts",
+    "FunctionName": "isVirtualTarget",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<boolean>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/networkInspector/certificateProvider.ts",
+    "FunctionName": "getRelativePathInAppContainer",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/networkInspector/requestBodyFormatters/utils.ts",
+    "FunctionName": "combineBase64Chunks",
+    "seed": 6710,
+    "path": "0:5:3:6",
+    "counterexample": "[[[\"+\"]]]",
+    "numRuns": 1,
+    "numShrinks": 3,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/microsoft-vscode-react-native/src/extension/services/tipsNotificationsService/tipsNotificationService.ts",
+    "FunctionName": "getGeneralTipNotificationTextByKey",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/mrmlnc-vscode-scss/src/unsafe/utils/document.ts",
+    "FunctionName": "getDocumentPath",
+    "seed": 6710,
+    "path": "1:0",
+    "counterexample": "[[\"\",\"[undefined]\"]]",
+    "numRuns": 2,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/njqdev-vscode-python-typehint/src/typeSearch.ts",
+    "FunctionName": "classWithSameName",
+    "seed": 6710,
+    "path": "10:3:1:2",
+    "counterexample": "[[\"(\",\"\"]]",
+    "numRuns": 11,
+    "numShrinks": 3,
+    "ExpectedValue": "Return type contract: string | null"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/prettier-prettier-vscode/src/ModuleResolver.ts",
+    "FunctionName": "loadPrettierVersionFromPackageJson",
+    "seed": 6710,
+    "path": "47:7",
+    "counterexample": "[[\"/\"]]",
+    "numRuns": 48,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/prettier-prettier-vscode/src/util.ts",
+    "FunctionName": "isAboveV3",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: boolean"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/qjebbs-vscode-plantuml/src/plantuml/formatter/formatter.ts",
+    "FunctionName": "indent",
+    "seed": 6710,
+    "path": "3:1:0:0:0:2:1:1:1:1:3:7:4:13:4:3:3:3:3:4:4:5:4:5:4:7:5:4:4:5:5:3:3:4:3:3:3:3",
+    "counterexample": "[[\"!\",\" \",536870888]]",
+    "numRuns": 4,
+    "numShrinks": 37,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/qjebbs-vscode-plantuml/src/plantuml/messages.ts",
+    "FunctionName": "showUpdateMessage",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<string | undefined>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/qjebbs-vscode-plantuml/src/plantuml/urlMaker/urlDocument.ts",
+    "FunctionName": "makeDocumentURL",
+    "seed": 6710,
+    "path": "0",
+    "counterexample": "[[false]]",
+    "numRuns": 1,
+    "numShrinks": 0,
+    "ExpectedValue": "Return type contract: Promise<void>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-commons/src/extension.ts",
+    "FunctionName": "openWebPage",
+    "seed": 6710,
+    "path": "2:1:0:1:8",
+    "counterexample": "[[\" :\"]]",
+    "numRuns": 3,
+    "numShrinks": 4,
+    "ExpectedValue": "Return type contract: void"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/extension.ts",
+    "FunctionName": "logToExtensionOutputChannel",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: void"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/redhat-developer-vscode-yaml/src/paths.ts",
+    "FunctionName": "normalizePath",
+    "seed": 6710,
+    "path": "4",
+    "counterexample": "[[[]]]",
+    "numRuns": 5,
+    "numShrinks": 0,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/rust-lang-vscode-rust/src/rustup.ts",
+    "FunctionName": "parseActiveToolchain",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/api/sparse-index-server.ts",
+    "FunctionName": "isSparseCompatible",
+    "seed": 6710,
+    "path": "0:0",
+    "counterexample": "[[\"\"]]",
+    "numRuns": 1,
+    "numShrinks": 1,
+    "ExpectedValue": "Return type contract: Promise<boolean>"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/serayuzgur-crates/src/providers/autoCompletion.ts",
+    "FunctionName": "sortText",
+    "seed": 6710,
+    "path": "0",
+    "counterexample": "[[-7e-323]]",
+    "numRuns": 1,
+    "numShrinks": 0,
+    "ExpectedValue": "Return type contract: string"
+  },
+  {
+    "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/sql-formatter-org-sql-formatter/src/expandPhrases.ts",
+    "FunctionName": "expandPhrases",
+    "seed": 6710,
+    "path": "0:2:1:1:3:2:2:2:2",
+    "counterexample": "[[[\"!\"]]]",
+    "numRuns": 1,
+    "numShrinks": 8,
+    "ExpectedValue": "Return type contract: string[]"
+  }
+]

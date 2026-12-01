@@ -1,0 +1,15 @@
+{
+  "Repository": "cs50-extension-uninstaller.vsix",
+  "Status": "Completed",
+  "Reason": "Runner exit: Passed",
+  "rows": [],
+  "coverage": [
+    {
+      "FilePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/cs50-extension-uninstaller.vsix/src/extension.ts",
+      "Status": "Unsupported",
+      "Reason": "Unsupported parameter type; Unsupported function name; Lifecycle or constructor requires context",
+      "Cases": 0
+    }
+  ],
+  "counterexamples": []
+}

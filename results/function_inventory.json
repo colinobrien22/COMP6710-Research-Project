@@ -1,0 +1,998 @@
+[
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "cache",
+    "functionKind": "FunctionDeclaration",
+    "line": 40,
+    "parameters": [],
+    "returnType": "Promise<void>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 63,
+    "parameters": [
+      {
+        "name": "uri",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "Promise<void>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 79,
+    "parameters": [
+      {
+        "name": "def",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "any",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "registerCompletionProvider",
+    "functionKind": "ArrowFunction",
+    "line": 96,
+    "parameters": [
+      {
+        "name": "languageSelector",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      },
+      {
+        "name": "classMatchRegex",
+        "type": "RegExp",
+        "optional": false,
+        "rest": false
+      },
+      {
+        "name": "classPrefix",
+        "type": "string",
+        "optional": true,
+        "rest": false
+      },
+      {
+        "name": "splitChar",
+        "type": "string",
+        "optional": true,
+        "rest": false
+      }
+    ],
+    "returnType": "any",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "provideCompletionItems",
+    "functionKind": "MethodDeclaration",
+    "line": 102,
+    "parameters": [
+      {
+        "name": "document",
+        "type": "TextDocument",
+        "optional": false,
+        "rest": false
+      },
+      {
+        "name": "position",
+        "type": "Position",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "CompletionItem[]",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 117,
+    "parameters": [
+      {
+        "name": "definition",
+        "type": "CssClassDefinition",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "any",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "registerHTMLProviders",
+    "functionKind": "ArrowFunction",
+    "line": 140,
+    "parameters": [
+      {
+        "name": "disposables",
+        "type": "Disposable[]",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "any",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 143,
+    "parameters": [
+      {
+        "name": "extension",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "registerCSSProviders",
+    "functionKind": "ArrowFunction",
+    "line": 147,
+    "parameters": [
+      {
+        "name": "disposables",
+        "type": "Disposable[]",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "any",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 150,
+    "parameters": [
+      {
+        "name": "extension",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "registerJavaScriptProviders",
+    "functionKind": "ArrowFunction",
+    "line": 157,
+    "parameters": [
+      {
+        "name": "disposables",
+        "type": "Disposable[]",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "any",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 160,
+    "parameters": [
+      {
+        "name": "extension",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "registerEmmetProviders",
+    "functionKind": "FunctionDeclaration",
+    "line": 165,
+    "parameters": [
+      {
+        "name": "disposables",
+        "type": "Disposable[]",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "registerProviders",
+    "functionKind": "ArrowFunction",
+    "line": 168,
+    "parameters": [
+      {
+        "name": "modes",
+        "type": "string[]",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 169,
+    "parameters": [
+      {
+        "name": "language",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "unregisterProviders",
+    "functionKind": "FunctionDeclaration",
+    "line": 185,
+    "parameters": [
+      {
+        "name": "disposables",
+        "type": "Disposable[]",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 186,
+    "parameters": [
+      {
+        "name": "disposable",
+        "type": "Disposable",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "any",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "activate",
+    "functionKind": "FunctionDeclaration",
+    "line": 190,
+    "parameters": [
+      {
+        "name": "context",
+        "type": "ExtensionContext",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "Promise<void>",
+    "async": true,
+    "exported": true
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 192,
+    "parameters": [
+      {
+        "name": "e",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "Promise<void>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 227,
+    "parameters": [],
+    "returnType": "Promise<void>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/extension.ts",
+    "relativePath": "src/extension.ts",
+    "functionName": "deactivate",
+    "functionKind": "FunctionDeclaration",
+    "line": 264,
+    "parameters": [],
+    "returnType": "void",
+    "async": false,
+    "exported": true
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/fetcher.ts",
+    "relativePath": "src/fetcher.ts",
+    "functionName": "findAllParseableDocuments",
+    "functionKind": "MethodDeclaration",
+    "line": 4,
+    "parameters": [],
+    "returnType": "Promise<vscode.Uri[]>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/notifier.ts",
+    "relativePath": "src/notifier.ts",
+    "functionName": "notify",
+    "functionKind": "MethodDeclaration",
+    "line": 14,
+    "parameters": [
+      {
+        "name": "icon",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      },
+      {
+        "name": "autoHide",
+        "type": "boolean",
+        "optional": true,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/notifier.ts",
+    "relativePath": "src/notifier.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 23,
+    "parameters": [],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engine-gateway.ts",
+    "relativePath": "src/parse-engine-gateway.ts",
+    "functionName": "readFile",
+    "functionKind": "FunctionDeclaration",
+    "line": 10,
+    "parameters": [
+      {
+        "name": "file",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "Promise<string>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engine-gateway.ts",
+    "relativePath": "src/parse-engine-gateway.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 11,
+    "parameters": [
+      {
+        "name": "resolve",
+        "type": "(value: string | PromiseLike<string>) => void",
+        "optional": false,
+        "rest": false
+      },
+      {
+        "name": "reject",
+        "type": "(reason?: any) => void",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engine-gateway.ts",
+    "relativePath": "src/parse-engine-gateway.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 12,
+    "parameters": [
+      {
+        "name": "err",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      },
+      {
+        "name": "data",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engine-gateway.ts",
+    "relativePath": "src/parse-engine-gateway.ts",
+    "functionName": "createSimpleTextDocument",
+    "functionKind": "FunctionDeclaration",
+    "line": 21,
+    "parameters": [
+      {
+        "name": "uri",
+        "type": "vscode.Uri",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "Promise<ISimpleTextDocument>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engine-gateway.ts",
+    "relativePath": "src/parse-engine-gateway.ts",
+    "functionName": "getText",
+    "functionKind": "MethodDeclaration",
+    "line": 25,
+    "parameters": [],
+    "returnType": "string",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engine-gateway.ts",
+    "relativePath": "src/parse-engine-gateway.ts",
+    "functionName": "callParser",
+    "functionKind": "MethodDeclaration",
+    "line": 33,
+    "parameters": [
+      {
+        "name": "uri",
+        "type": "vscode.Uri",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "Promise<CssClassDefinition[]>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/common/css-class-extractor.ts",
+    "relativePath": "src/parse-engines/common/css-class-extractor.ts",
+    "functionName": "extract",
+    "functionKind": "MethodDeclaration",
+    "line": 8,
+    "parameters": [
+      {
+        "name": "ast",
+        "type": "css.Stylesheet",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "CssClassDefinition[]",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/common/css-class-extractor.ts",
+    "relativePath": "src/parse-engines/common/css-class-extractor.ts",
+    "functionName": "addRule",
+    "functionKind": "ArrowFunction",
+    "line": 14,
+    "parameters": [
+      {
+        "name": "rule",
+        "type": "css.Rule",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/common/css-class-extractor.ts",
+    "relativePath": "src/parse-engines/common/css-class-extractor.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 15,
+    "parameters": [
+      {
+        "name": "selector",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/common/css-class-extractor.ts",
+    "relativePath": "src/parse-engines/common/css-class-extractor.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 25,
+    "parameters": [
+      {
+        "name": "rule",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/common/css-class-extractor.ts",
+    "relativePath": "src/parse-engines/common/css-class-extractor.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 33,
+    "parameters": [
+      {
+        "name": "rule",
+        "type": "css.Rule",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/parse-engine-registry.ts",
+    "relativePath": "src/parse-engines/parse-engine-registry.ts",
+    "functionName": "getParseEngine",
+    "functionKind": "MethodDeclaration",
+    "line": 6,
+    "parameters": [
+      {
+        "name": "languageId",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "IParseEngine",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/parse-engine-registry.ts",
+    "relativePath": "src/parse-engines/parse-engine-registry.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 7,
+    "parameters": [
+      {
+        "name": "value",
+        "type": "IParseEngine",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "boolean",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/parse-engine-registry.ts",
+    "relativePath": "src/parse-engines/parse-engine-registry.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 19,
+    "parameters": [
+      {
+        "name": "parseEngine",
+        "type": "IParseEngine",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "string",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/types/css-parse-engine.ts",
+    "relativePath": "src/parse-engines/types/css-parse-engine.ts",
+    "functionName": "parse",
+    "functionKind": "MethodDeclaration",
+    "line": 11,
+    "parameters": [
+      {
+        "name": "textDocument",
+        "type": "ISimpleTextDocument",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "Promise<CssClassDefinition[]>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/types/html-parse-engine.ts",
+    "relativePath": "src/parse-engines/types/html-parse-engine.ts",
+    "functionName": "parse",
+    "functionKind": "MethodDeclaration",
+    "line": 14,
+    "parameters": [
+      {
+        "name": "textDocument",
+        "type": "ISimpleTextDocument",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "Promise<CssClassDefinition[]>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/types/html-parse-engine.ts",
+    "relativePath": "src/parse-engines/types/html-parse-engine.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 22,
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      },
+      {
+        "name": "value",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/types/html-parse-engine.ts",
+    "relativePath": "src/parse-engines/types/html-parse-engine.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 31,
+    "parameters": [],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/types/html-parse-engine.ts",
+    "relativePath": "src/parse-engines/types/html-parse-engine.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 39,
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/types/html-parse-engine.ts",
+    "relativePath": "src/parse-engines/types/html-parse-engine.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 42,
+    "parameters": [
+      {
+        "name": "text",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/parse-engines/types/html-parse-engine.ts",
+    "relativePath": "src/parse-engines/types/html-parse-engine.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 52,
+    "parameters": [
+      {
+        "name": "url",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "Promise<void>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/runTest.ts",
+    "relativePath": "src/test/runTest.ts",
+    "functionName": "main",
+    "functionKind": "FunctionDeclaration",
+    "line": 5,
+    "parameters": [],
+    "returnType": "Promise<void>",
+    "async": true,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/suite/extension.test.ts",
+    "relativePath": "src/test/suite/extension.test.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 8,
+    "parameters": [],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/suite/extension.test.ts",
+    "relativePath": "src/test/suite/extension.test.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 11,
+    "parameters": [],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/suite/index.ts",
+    "relativePath": "src/test/suite/index.ts",
+    "functionName": "run",
+    "functionKind": "FunctionDeclaration",
+    "line": 5,
+    "parameters": [],
+    "returnType": "Promise<void>",
+    "async": false,
+    "exported": true
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/suite/index.ts",
+    "relativePath": "src/test/suite/index.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 14,
+    "parameters": [
+      {
+        "name": "c",
+        "type": "(value: void | PromiseLike<void>) => void",
+        "optional": false,
+        "rest": false
+      },
+      {
+        "name": "e",
+        "type": "(reason?: any) => void",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/suite/index.ts",
+    "relativePath": "src/test/suite/index.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 15,
+    "parameters": [
+      {
+        "name": "err",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      },
+      {
+        "name": "files",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/suite/index.ts",
+    "relativePath": "src/test/suite/index.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 21,
+    "parameters": [
+      {
+        "name": "f",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "any",
+    "async": false,
+    "exported": false
+  },
+  {
+    "repository": "Zignd-HTML-CSS-Class-Completion",
+    "filePath": "/Users/colinobrien/Desktop/COMP6710-Research-Project/dataset/Zignd-HTML-CSS-Class-Completion/src/test/suite/index.ts",
+    "relativePath": "src/test/suite/index.ts",
+    "functionName": "<anonymous>",
+    "functionKind": "ArrowFunction",
+    "line": 25,
+    "parameters": [
+      {
+        "name": "failures",
+        "type": "any",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "returnType": "void",
+    "async": false,
+    "exported": false
+  }
+]
